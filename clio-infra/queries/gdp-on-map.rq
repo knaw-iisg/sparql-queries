@@ -1,0 +1,26 @@
+#+ summary: gdp-on-map
+#+ description: Locations on map: Africa and Asia very poor now mostly Africa:
+#+ endpoint: https://api.druid.datalegend.net/datasets/dataLegend/Clio-Infra/sparql
+#+ tags:
+#+   - druid:dataLegend
+# druid-url: https://druid.datalegend.net/dataLegend/-/queries/gdp-on-map/3
+# druid-dataset: dataLegend/Clio-Infra
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: geo
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX cliodim: <https://iisg.amsterdam/clio/dimension/>
+PREFIX sdmxdim: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?gdp ?gdpindex ?wktColor ?wkt ?wktTooltip 
+WHERE {
+  ?refarea skos:exactMatch / geo:hasGeometry / geo:asWKT ?wkt .
+  ?sub cliodim:GDP_per_Capita ?gdp .
+  ?sub sdmxdim:refArea ?refarea .
+  ?sub sdmxdim:refPeriod "2010"^^xsd:gYear .
+  bind(?gdp / 40000 as ?gdpindex ) .
+  bind(concat('viridis,', str(?gdpindex)) as ?wktColor) .
+  bind(?gdp as ?wktTooltip)
+}

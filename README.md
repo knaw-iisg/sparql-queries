@@ -22,6 +22,7 @@ One folder per dataset:
 | Folder | Dataset on Druid | Queries |
 |---|---|---:|
 | [`cedar-s/`](cedar-s/) | dataLegend/CEDAR-S | 1 |
+| [`clio-infra/`](clio-infra/) | dataLegend/Clio-Infra | 11 |
 | [`lippe-brickmakers/`](lippe-brickmakers/) | IISG/lippe-brickmakers-project-lod | 5 |
 | [`paramaribo-wijkregister-1846/`](paramaribo-wijkregister-1846/) | vanoortt/Paramaribo-wijkregister-1846 | 11 |
 

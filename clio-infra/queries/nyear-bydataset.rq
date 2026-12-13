@@ -1,0 +1,35 @@
+#+ summary: nyear-bydataset
+#+ description: nyear-bydataset
+#+ endpoint: https://api.druid.datalegend.net/datasets/dataLegend/Clio-Infra/sparql
+#+ tags:
+#+   - druid:dataLegend
+# druid-url: https://druid.datalegend.net/dataLegend/-/queries/nyear-bydataset/1
+# druid-dataset: dataLegend/Clio-Infra
+# druid-version: 1
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX qb: <http://purl.org/linked-data/cube#>
+PREFIX sdmxdim: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+select * where{
+  {
+    select (count(?sub) as ?N) ?obj ?dataset where {
+      ?sub sdmxdim:refPeriod ?obj .
+      ?sub qb:dataSet ?dataset .
+    }
+  }
+  .
+  {
+    select (max(?N) as ?N) ?dataset where{
+      {
+        select (count(?sub) as ?N) ?obj ?dataset where {
+          ?sub sdmxdim:refPeriod ?obj .
+          ?sub qb:dataSet ?dataset .
+        }
+      }
+    }
+  }
+}
+order by ?dataset

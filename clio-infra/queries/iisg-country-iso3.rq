@@ -1,0 +1,17 @@
+#+ summary: Iisg-country-iso3
+#+ description: Retrieve ISO3 country codes for 'iisg' countries...
+#+ endpoint: https://api.druid.datalegend.net/datasets/dataLegend/Clio-Infra/sparql
+#+ tags:
+#+   - druid:dataLegend
+# druid-url: https://druid.datalegend.net/dataLegend/-/queries/Iisg-country-iso3/1
+# druid-dataset: dataLegend/Clio-Infra
+# druid-version: 1
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX iisgv: <https://iisg.amsterdam/vocab/>
+SELECT distinct ?country ?code WHERE {
+  ?country iisgv:isoAlpha3 ?code .
+} LIMIT 1000
