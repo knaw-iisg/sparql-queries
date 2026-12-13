@@ -21,6 +21,7 @@ One folder per dataset:
 
 | Folder | Dataset on Druid | Queries |
 |---|---|---:|
+| [`cedar-s/`](cedar-s/) | dataLegend/CEDAR-S | 1 |
 | [`lippe-brickmakers/`](lippe-brickmakers/) | IISG/lippe-brickmakers-project-lod | 5 |
 
 Each folder holds:

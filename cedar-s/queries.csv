@@ -1,0 +1,2 @@
+file,druid_url,title,versions,created,updated,variable,default_value,result_rows,visualisation,description
+queries/total-population-inhabited-houses.rq,https://druid.datalegend.net/dataLegend/-/queries/total-population-inhabited-houses/2,total-population-inhabited-houses,2,2025-11-05,2025-11-05,,,7433,Table,Number of Inhabited Houses per municipality across the years.   Source: https://gist.github.com/AshkanA/e12202bbe5d145909429
