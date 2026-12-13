@@ -1,0 +1,24 @@
+#+ summary: query_lippe_archival_transcriptions
+#+ description: Users can find words (strings) in the transcriptions of the pages from the Lippe brickmakers project archives (converted to linked open data): https://hdl.handle.net/10622/1RNBFT.
+#+ endpoint: https://api.druid.datalegend.net/datasets/IISG/lippe-brickmakers-project-lod/sparql
+#+ tags:
+#+   - druid:IISG
+# druid-url: https://druid.datalegend.net/IISG/-/queries/query-lippe-archival-transcriptions/15
+# druid-dataset: IISG/lippe-brickmakers-project-lod
+# druid-version: 15
+# druid-access: public
+# druid-visualisation: Table
+# druid-updated: 2024-05-13T15:12:09.963Z
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX lippevoc: <https://iisg.amsterdam/vocab/data/lippe/>
+prefix sdo: <https://schema.org/>
+SELECT ?file ?file_id ?signatur ?transcription ?viewer WHERE {
+  ?file a sdo:ImageObject .
+  ?file sdo:identifier ?file_id .
+  ?file sdo:isPartOf ?signatur .
+  ?file sdo:transcript ?transcription .
+  ?file sdo:url ?viewer .
+  BIND(lcase(str(?transcription)) as ?result) .
+  FILTER(CONTAINS(?result, lcase(?search)))
+} LIMIT 20

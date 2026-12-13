@@ -1,0 +1,61 @@
+#+ summary: query-lippe-brickmakers-database-fileId
+#+ description: Query the Lippe brick-makers database as LOD. The dataset with the data can be found here: https://hdl.handle.net/10622/ZKS9BA. This query looks for the exact value of an image/scan in the column "file_Id".
+#+ endpoint: https://api.druid.datalegend.net/datasets/IISG/lippe-brickmakers-project-lod/sparql
+#+ tags:
+#+   - druid:IISG
+# druid-url: https://druid.datalegend.net/IISG/-/queries/query-lippe-brickmakers-database-fileId/6
+# druid-dataset: IISG/lippe-brickmakers-project-lod
+# druid-version: 6
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2024-04-08T12:23:19.590Z
+PREFIX iisgv: <https://iisg.amsterdam/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX lipzv: <https://iisg.amsterdam/vocab/data/lippe/>
+PREFIX sdo: <https://schema.org/>
+
+SELECT ?file ?work_event ?SignatureId ?page_scan_url ?Namen ?Vornamen ?original_source ?original_ID ?inventory_number ?Folio_original ?Folio ?Jahr ?Bezirk ?Amt ?Ortschaft ?Kataster ?Beziehung ?Colon ?Kotter ?Enrolliert ?Alter ?Wohin ?wohin_WHG_identifier ?Nachste_Stadt ?Land ?Wie_lange ?Datum ?Fabrik ?Arbeit ?Arbeit_q ?Betragen ?Gruppe ?Grosse ?Grosse_q ?Stellung ?Notiz WHERE {  
+  ?file sdo:mentions ?work_event .
+  # # # ?work_event rdf:type sdo:MoveAction .
+  # # ?work_event lipzv:original_source ?original_source .
+  # # ?work_event lipzv:original_ID ?original_ID .
+  # # ?file_Id sdo:mentions ?work_event .
+  # ?file_Id sdo:isPartOf ?Signature .
+  # # ?Signature sdo:identifier ?SignatureId .
+  # # ?file_Id sdo:url ?page_scan_url .
+  # # ?file_Id sdo:name ?file_Id .
+  # # ?work_event lipzv:inventory_number ?inventory_number .
+  # # ?work_event lipzv:Folio_original ?Folio_original .
+  # # ?work_event lipzv:Folio ?Folio .
+  # # ?work_event lipzv:Jahr ?Jahr .
+  # # ?work_event lipzv:Bezirk ?Bezirk .
+  # # ?work_event lipzv:Namen ?Namen .
+  # # ?work_event lipzv:Vornamen ?Vornamen .
+  # # ?work_event lipzv:Amt ?Amt .
+  # # ?work_event lipzv:Ortschaft ?Ortschaft .
+  # # ?work_event lipzv:Kataster ?Kataster .
+  # # ?work_event lipzv:Beziehung ?Beziehung .
+  # # ?work_event lipzv:Colon ?Colon .
+  # # ?work_event lipzv:Kotter ?Kotter .
+  # # ?work_event lipzv:Enrolliert ?Enrolliert .
+  # # ?work_event lipzv:Alter ?Alter .
+  # # ?work_event lipzv:Wohin ?Wohin .
+  # # # ?work_event lipzv:wohin_WHG_identifier ?wohin_WHG_identifier .
+  # # ?work_event lipzv:Nachste_Stadt ?Nachste_Stadt .
+  # # ?work_event lipzv:Land ?Land .
+  # # ?work_event lipzv:Wie_lange ?Wie_lange .
+  # # ?work_event lipzv:Datum ?Datum .
+  # # ?work_event lipzv:Fabrik ?Fabrik .
+  # # ?work_event lipzv:Arbeit ?Arbeit .
+  # # ?work_event lipzv:Arbeit_q ?Arbeit_q .
+  # # ?work_event lipzv:Betragen ?Betragen .
+  # # ?work_event lipzv:Gruppe ?Gruppe .
+  # # ?work_event lipzv:Grosse ?Grosse .
+  # # ?work_event lipzv:Grosse_q ?Grosse_q .
+  # # ?work_event lipzv:Stellung ?Stellung .
+  # # ?work_event lipzv:Notiz ?Notiz .
+  # # # ?work_event lipzv:person_name_redundant ?personNameRedundant .
+  BIND(lcase(str(?file)) as ?result) .
+  FILTER(CONTAINS(?result, lcase(?file)))
+} LIMIT 20

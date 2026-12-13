@@ -1,0 +1,32 @@
+#+ summary: query-lippe-brickmakers-database-sample-geo
+#+ description: Query the Lippe dataset sample with Geodata: https://hdl.handle.net/10622/MPOWES
+#+ endpoint: https://api.druid.datalegend.net/datasets/IISG/lippe-brickmakers-project-lod/sparql
+#+ tags:
+#+   - druid:IISG
+# druid-url: https://druid.datalegend.net/IISG/-/queries/query-lippe-brickmakers-database-sample-/10
+# druid-dataset: IISG/lippe-brickmakers-project-lod
+# druid-version: 10
+# druid-access: public
+# druid-visualisation: geo
+# druid-updated: 2024-04-09T07:01:17.015Z
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX sdo: <https://schema.org/>
+PREFIX iisgvoc: <https://iisg.amsterdam/vocab/>
+PREFIX lippevoc: <https://iisg.amsterdam/vocab/data/lippe/>
+PREFIX opengis: <http://www.opengis.net/ont/geosparql>
+prefix geo: <http://www.opengis.net/ont/geosparql#>
+
+
+SELECT ?placeId ?eventLocation ?placeName ?sameAs ?WHG WHERE {
+  GRAPH <https://druid.datalegend.net/IISG/lippe-brickmakers-project-lod/graphs/lippe_brickmakers_database_with_geodata_sample_as_lod>
+  {
+  ?place sdo:identifier ?placeId .
+  ?place geo:asWKT ?eventLocation .
+  ?place lippevoc:representedBy ?placeName .
+  ?place sdo:sameAs ?sameAs .
+  ?place sdo:url ?WHG .
+  }
+}
+
+LIMIT 200
