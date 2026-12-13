@@ -1,0 +1,30 @@
+#+ summary: enslaved persons per district
+#+ description: enslaved persons per district
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-6/4
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 4
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-01-14T11:58:12.276Z
+PREFIX oslo: <http://purl.org/oslo/ns/localgov#>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX oslo: <http://purl.org/oslo/ns/localgov#>
+
+SELECT ?district (COUNT(DISTINCT ?enslaved) as ?enslaved) (COUNT(DISTINCT?p) AS ?free_persons) 
+
+{
+  
+  ?enslaved dbo:status 'enslaved' .
+  ?enslaved oslo:domicile ?adrescode  .
+  ?adrescode dbo:codeDistrict ?district .
+  
+   ?p oslo:domicile ?adrescode  .
+   ?p dbo:status 'free' .
+   ?adrescode dbo:codeDistrict ?district .
+
+} GROUP BY ?district ORDER BY ASC(?district)

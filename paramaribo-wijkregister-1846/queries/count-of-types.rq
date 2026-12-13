@@ -1,0 +1,29 @@
+#+ summary: count of types
+#+ description: count of types
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-10/3
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2026-01-14T11:57:54.180Z
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Give me everything of _a_ type and count the number of instances of that specific type.
+
+SELECT (COUNT(?entity) AS ?count) ?type
+
+FROM <https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46/assertion/1072edce/2022-09-21T12:23>  
+FROM <https://www.ru.nl/slavenregisters/WR1846/locpnts/assertion/881b0d83/2022-09-21T09:55>
+FROM <https://www.ru.nl/slavenregisters/WR1846/WR46-220602/assertion/f18ee67c/2022-06-30T12:45>
+# FROM <https://www.ru.nl/slavenregisters/WR1846/WR46-220421-onbewoond/assertion/d66f30c6/2022-06-30T13:02>
+# foutje in districten
+
+WHERE 
+
+{  
+    ?entity a ?type .  #something we call 'entity' is of a specific type
+} GROUP BY ?type ORDER BY DESC(?count)

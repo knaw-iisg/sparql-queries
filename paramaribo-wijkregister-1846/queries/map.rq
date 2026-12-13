@@ -1,0 +1,55 @@
+#+ summary: map
+#+ description: map
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-12-1/3
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: geo
+# druid-updated: 2026-01-14T11:58:21.113Z
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX aos: <https://rdf.muninn-project.org/ontologies/appearances-en.html#>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX pnv: <https://w3id.org/pnv/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREfIX sdmx-code: <http://purl.org/linked-data/sdmx/2009/code#>
+PREFIX wikie: <http://www.wikidata.org/entity/>
+
+#SELECT ?f ?colour ?name ?religion ?age ?occupation ?district ?x ?xColor ?xLabel WHERE {
+
+ # selects female heads of households
+ # can we add a color code for ethnicity? show where female HoH of colour lived?
+
+SELECT ?f ?name ?religion ?age ?occupation ?district ?x ?xLabel ?xColor
+WHERE {
+?f dbo:status wikie:Q2962010 .
+?f sdmx-code:sex sdmx-code:sex-F .
+?adres dbo:residence ?f .
+?adres dbo:codeDistrict ?district  .
+?adres geo:hasGeometry ?geo .
+?geo geo:asWKT ?x .
+  
+  OPTIONAL {?f pnv:literalName  ?name}
+  OPTIONAL {?f dbp:skinColor ?colour }
+  OPTIONAL {?f dbo:religion  ?religion }
+  OPTIONAL {?f foaf:age ?age }
+  OPTIONAL {?f schema:hasOccupation ?occupation }
+
+  # create a label for the points -> click on a point to get info
+   BIND(CONCAT(STR(?name), " (", STR(?age), ")") as ?xLabel)
+  
+  # create colors for the points (these colors sort of match color-blind-friendly https://colorbrewer2.org/#type=qualitative&scheme=Dark2&n=3 )
+   BIND (
+    IF(CONTAINS(STR(?colour), STR("White")), "blue",
+      IF(CONTAINS(STR(?colour), STR("Brown")), "brown", 
+        "green")
+   ) AS ?xColor
+  )
+} LIMIT 10000

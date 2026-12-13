@@ -1,0 +1,27 @@
+#+ summary: sex free persons
+#+ description: sex free persons
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-4-1/3
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-01-14T11:58:03.380Z
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX pnv: <https://w3id.org/pnv/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREfIX sdmx-code: <http://purl.org/linked-data/sdmx/2009/code#>
+PREFIX wikie: <http://www.wikidata.org/entity/>
+
+SELECT ?sex(COUNT(?p) AS ?nr_of_free_persons) WHERE {
+
+?p dbo:status 'free' .
+?p sdmx-code:sex ?sex .
+  
+} GROUP BY ?sex

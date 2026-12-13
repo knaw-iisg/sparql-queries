@@ -1,0 +1,39 @@
+#+ summary: map: slave forces of over 20 persons
+#+ description: map: slave forces of over 20 persons
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-8/2
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 2
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX oslo: <http://purl.org/oslo/ns/localgov#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX aos: <https://rdf.muninn-project.org/ontologies/appearances-en.html#>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX pnv: <https://w3id.org/pnv/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREfIX sdmx-code: <http://purl.org/linked-data/sdmx/2009/code#>
+PREFIX wikie: <http://www.wikidata.org/entity/>
+PREFIX wr: <https://www.ru.nl/slavenregisters/WR1846/>
+
+SELECT ?household(COUNT(?slave) AS ?amount_of_enslaved) ?y ?yColor ?yLabel WHERE {
+
+?slave wr:registered_with_free_person ?household  .
+  
+?m dbo:status wikie:Q2962010 .
+?m sdmx-code:sex sdmx-code:sex-M .
+  
+?household oslo:domicile ?adres .
+?adres geo:hasGeometry ?geo .
+?geo geo:asWKT ?y
+
+}
+
+# doel: alleen die adressen met meer dan 20 mensen in slavernij op kaart tonen

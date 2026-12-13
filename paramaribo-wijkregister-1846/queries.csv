@@ -1,0 +1,12 @@
+file,druid_url,title,versions,created,updated,result_rows,visualisation,status_dec_2026,error
+queries/heads-of-households-by-skin-color-and-sex.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-3-1/3,heads of households by skin color and sex,3,2022-07-20,2026-01-14,3,table,ok,
+queries/sex-free-persons.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-4-1/3,sex free persons,3,2022-08-18,2026-01-14,3,gchart,ok,
+queries/description-of-entities-in-the-dataset.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-4-2/1,Description of entities in the dataset,1,2022-08-18,2026-01-14,36,table,ok,
+queries/free-inhabitants-by-ethnicity-per-district.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-5/17,free inhabitants by ethnicity per district,17,2022-08-18,2026-01-14,,table,http-400,The variable '?color' cannot be bound more than once.
+queries/enslaved-persons-per-district.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-6/4,enslaved persons per district,4,2022-08-18,2026-01-14,,gchart,http-400,The variable '?enslaved' cannot be bound more than once.
+queries/amount-of-slaves-per-household.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-7/5,amount of slaves per household,5,2022-08-18,2026-01-19,959,Charts,ok,
+queries/map-slave-forces-of-over-20-persons.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-8/2,map: slave forces of over 20 persons,2,2022-08-18,2022-09-25,,table,not run,
+queries/listed-occupations-of-free-females.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-9/7,Listed occupations of free females,7,2022-08-18,2026-01-14,,table,http-400,Something went wrong during query federation: Unsuccessful query operation with status code 404 (endpoint:https://api.druid.datalegend.net/datasets/HistoryOfWor
+queries/count-of-types.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-10/3,count of types,3,2022-09-21,2026-01-14,,table,http-400,A FROM clause references a graph that is not available for querying: https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46/assertion/1072edce/202
+queries/nr-of-enslaved-per-district.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-11/1,Nr of enslaved per district,1,2022-09-21,2022-09-25,,table,not run,
+queries/map.rq,https://druid.datalegend.net/vanoortt/-/queries/Query-12-1/3,map,3,2022-09-21,2026-01-14,1399,geo,ok,

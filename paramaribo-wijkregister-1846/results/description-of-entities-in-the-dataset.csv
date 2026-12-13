@@ -1,0 +1,37 @@
+entity,description
+https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46.csv/column/adres,Code for the address: combination of neighbourhood designation plus house number (without extension)
+https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46.csv/column/adult,Indicates whether the person is adult or child
+https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46.csv/column/huidskleur,"Skin colour of the person registered as living on a certain address in Paramaribo, according to the racial classification that was used at the time: white ('blank'), coloured (of mixed descent, 'kleurling') or black (of African descent, 'zwart')."
+https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46.csv/column/id_enslaved,ID provided for a persons in slavery documented in the Wijkregister Paramaribo
+https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46.csv/column/id_head,A free person (usually the head) of the household where an enslaved person is registered
+https://www.ru.nl/slavenregisters/WR1846/20220310enslavedpersonsWR46.csv/column/sex,"Whether a person is female (F) or male (M), or unknown (U)"
+https://www.ru.nl/slavenregisters/WR46-220421-onbewoond.csv/column/adrescode,Code for the address: combination of neighbourhood designation plus house number (without extension)
+https://www.ru.nl/slavenregisters/WR46-220421-onbewoond.csv/column/nw_nummer,House number
+https://www.ru.nl/slavenregisters/WR46-220421-onbewoond.csv/column/straat_norm,Located on street or square
+https://www.ru.nl/slavenregisters/WR46-220421-onbewoond.csv/column/uninhab_by_free,"Information on this parcel, that is not inhabited by free persons: either no building, empty buildings or inhabited by enslaved people"
+https://www.ru.nl/slavenregisters/WR46-220421-onbewoond.csv/column/wijk,"Neighbourhood in Paramaribo, ranging from A to F plus outer districts (EBW)"
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/ID,"unique ID per record in Wijkregister Paramaribo 1846, each record contains a free person living at a certain plot designated with an 'adrescode'"
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/aanmerking_clean,"Original remarks (in Dutch) regarding the registration of a certain plot in Paramaribo, for example relating to the ownership of certain people in slavery, or indicating the plot has no buildings on it ('bloot erf' or 'onbebouwd')"
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/adrescode,Code for the address: combination of neighbourhood designation plus house number (without extension)
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/beroep,Occupation of the free person registered as living on a certain address in Paramaribo; often only of the main resident only
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/godsd_db,Stated religious affiliation according to DBPedia
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/godsd_norm,The stated religious affilitation of the free person registered as living on a certain address in Paramaribo
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/head_household,"Whether a person is registered as head of the household (registered as the first entry per address), referred to as wikidata entity Q2962010"
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/household_id,randomly provided ID per household (per unique address)
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/huidskleur,"Skin colour of the  person registered as living on a certain address in Paramaribo, according to the racial classification that was used at the time: white ('blank'), coloured (of mixed descent, 'kleurling') or black (of African descent, 'zwart')."
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/jaar,Year when the information about the object was observed
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/meisjesnaam,Maiden name of a married woman registered as living on a certain address in Paramaribo.
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/naam_clean,Surname of free person registered as living on a certain address in Paramaribo.
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/navoegsel,"Suffix to the surname, such as 'jr.' or a patronym."
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/nw_nummer,House number
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/oud_norm,"Stated age of the free person during the year of observation, converted to years in decimal numbers (6 months is written as 0.5 years)"
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/prefix,"Prefix before the person name, such as a title"
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/sex,Whether a person is female (F) or male (M)
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/straat_norm,Located on street or square
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/volledige_naam,"Full name including titles, pre and suffixes, maiden name, etc etc"
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/voornaam_clean,Given name of free person registered at a certain address in Paramaribo
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/voorvoegsel,"The prefix that is part of the surname, in Dutch often 'van', but also 'de la', etc."
+https://www.ru.nl/slavenregisters/WR46-220602.csv/column/wijk,"Neighbourhood in Paramaribo, ranging from A to F plus outer districts (EBW)"
+https://www.ru.nl/slavenregisters/WR1846/WIJK,"City district of Paramaribo, ranging from A to F plus first outer district (EBW) and second outer district (TBW)"
+https://www.ru.nl/slavenregisters/WR1846/adres1837,address code dating from 1837 combining district code and house number
+https://www.ru.nl/slavenregisters/WR1846/locID,unique location number for Paramaribo

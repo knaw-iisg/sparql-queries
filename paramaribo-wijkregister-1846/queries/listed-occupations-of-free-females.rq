@@ -1,0 +1,42 @@
+#+ summary: Listed occupations of free females
+#+ description: Listed occupations of free females
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-9/7
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 7
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2026-01-14T11:58:30.129Z
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX pnv: <https://w3id.org/pnv/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREfIX sdmx-code: <http://purl.org/linked-data/sdmx/2009/code#>
+PREFIX wikie: <http://www.wikidata.org/entity/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?occ_nl (COUNT(?p) AS ?free_female) ?hisco ?hiscamU1 WHERE {
+  
+?p sdmx-code:sex sdmx-code:sex-F; 
+   pnv:literalName  ?name ;
+   dbp:skinColor ?colour ;
+   schema:hasOccupation ?occ  .
+BIND(STRLANG(?occ, "nl") as ?occ_nl) .
+
+SERVICE <https://api.druid.datalegend.net/datasets/HistoryOfWork/historyOfWork-all-latest/services/historyOfWork-all-latest/sparql> {
+  ?sub rdf:type schema:Occupation .
+      ?sub schema:name ?occ_nl ;
+	   schema:occupationalCategory ?hisco.
+  ?hisco rdf:type <https://iisg.amsterdam/resource/hisco/MicroGroup> .
+  ?hisco <https://iisg.amsterdam/resource/hiscam/u1>/<https://iisg.amsterdam/resource/hiscam/score> ?hiscamU1 .
+    }
+} 
+GROUP BY ?occ_nl ?hisco ?hiscamU1 
+ORDER BY DESC(?free_female)

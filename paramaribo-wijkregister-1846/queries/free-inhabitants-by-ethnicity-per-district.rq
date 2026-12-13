@@ -1,0 +1,32 @@
+#+ summary: free inhabitants by ethnicity per district
+#+ description: free inhabitants by ethnicity per district
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-5/17
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 17
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2026-01-14T11:58:08.134Z
+PREFIX schema: <http://schema.org/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX oslo: <http://purl.org/oslo/ns/localgov#>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX oslo: <http://purl.org/oslo/ns/localgov#>
+PREFIX mun: <https://rdf.muninn-project.org/ontologies/appearances-en.html#>
+
+SELECT ?district (LCASE(SUBSTR(STR(?color), 78, 5)) as ?color) (COUNT(DISTINCT ?p) as ?free_persons) {
+  
+  ?p rdf:type schema:Person . # to reduce number of relevant triples
+  ?p dbo:status 'free' .
+  ?p oslo:domicile/dbo:codeDistrict ?district;
+     dbp:skinColor ?color .
+} 
+GROUP BY ?district ?color
+ORDER BY ASC(?district) ?color 
+
+# liever: kolom per etniciteit, dus african, mixed, european.
+# zie: https://stackoverflow.com/questions/27061096/sparql-using-subquery-with-limit

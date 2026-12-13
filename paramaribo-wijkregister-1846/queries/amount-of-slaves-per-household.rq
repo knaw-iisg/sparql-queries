@@ -1,0 +1,32 @@
+#+ summary: amount of slaves per household
+#+ description: amount of slaves per household
+#+ endpoint: https://api.druid.datalegend.net/datasets/vanoortt/Paramaribo-wijkregister-1846/sparql
+#+ tags:
+#+   - druid:vanoortt
+# druid-url: https://druid.datalegend.net/vanoortt/-/queries/Query-7/5
+# druid-dataset: vanoortt/Paramaribo-wijkregister-1846
+# druid-version: 5
+# druid-access: public
+# druid-visualisation: Charts
+# druid-updated: 2026-01-19T10:52:11.569Z
+PREFIX wr: <https://www.ru.nl/slavenregisters/WR1846/>
+PREFIX aos: <https://rdf.muninn-project.org/ontologies/appearances-en.html#>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX pnv: <https://w3id.org/pnv/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREfIX sdmx-code: <http://purl.org/linked-data/sdmx/2009/code#>
+PREFIX wikie: <http://www.wikidata.org/entity/>
+PREFIX wr: <https://www.ru.nl/slavenregisters/WR1846/>
+
+SELECT ?household(COUNT(?slave) AS ?amount_of_enslaved) WHERE {
+
+?slave wr:registered_with_free_person ?household  .
+
+}  GROUP BY ?household
+ORDER BY DESC(?amount_of_enslaved)
+
+# dit als grafiek weergeven: x-as aantal huishoudens Y-as aantal slaafgemaakten
