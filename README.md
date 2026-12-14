@@ -10,9 +10,14 @@ The data itself is archived on DataverseNL, and datasets with
 `https://iisg.amsterdam/` IRIs are also loaded into LDMax, under the IISG
 organisation. Each folder's README names where its data is.
 
+Queries on dataLegend datasets from early CLARIAH work that did not belong to
+IISG, such as the Amsterdam Time Machine pilot, are in
+https://github.com/CLARIAH/datalegend-sparql-queries.
+
 Queries that belong to a data story are kept with that story instead, in the
 `datalegend-<name>` repositories of the CLARIAH organisation, for example
-https://github.com/CLARIAH/datalegend-strikes. The stories themselves are at
+https://github.com/CLARIAH/datalegend-strikes, or in
+https://github.com/CLARIAH/datalegend-stories. The stories themselves are at
 https://stories.datalegend.net.
 
 ## Folders
