@@ -1,0 +1,31 @@
+#+ summary: loman-examiner-where-mapped
+#+ description: Trial query: attempting to link ANDB to Adamlink streets. This example looks at the residencies of students that had their internship at a specific Diamond factory
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/loman-examiner-where-mapped/3
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: geo
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX org: <http://www.w3.org/ns/org#>
+prefix geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX hg: <http://rdf.histograph.io/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix schema: <https://schema.org/>
+prefix org: <http://www.w3.org/ns/org#>
+
+select ?shape ?shapeLabel 
+{
+  [ vocab:aboutEducation/vocab:internship/org:organization/schema:name ?factory;
+    vocab:aboutResidency/schema:address/vocab:street/schema:name ?shapeLabel ].
+  filter regex(?factory, "^Konz$")
+  service <https://api.druid.datalegend.net/datasets/adamnet/all/services/endpoint/sparql> {
+    [ a hg:Street;
+      geo:hasGeometry/geo:asWKT ?shape;
+      rdfs:label ?shapeLabel ].
+  }
+}

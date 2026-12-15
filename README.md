@@ -6,9 +6,8 @@ druid.datalegend.net. That TriplyDB instance ended on 2026-12-31, when Druid
 moved to LDMax. The queries were exported before then, and are kept here with
 the result each returned in December 2026.
 
-The data itself is archived on DataverseNL, and datasets with
-`https://iisg.amsterdam/` IRIs are also loaded into LDMax, under the IISG
-organisation. Each folder's README names where its data is.
+The data itself is archived on DataverseNL. Each folder's README names where
+its data is.
 
 Queries on dataLegend datasets from early CLARIAH work that did not belong to
 IISG, such as the Amsterdam Time Machine pilot, are in
@@ -26,6 +25,7 @@ One folder per dataset:
 
 | Folder | Dataset on Druid | Queries |
 |---|---|---:|
+| [`andb/`](andb/) | andb/ANDB-ADB-all, andb/andb | 39 |
 | [`cedar-s/`](cedar-s/) | dataLegend/CEDAR-S | 1 |
 | [`clio-infra/`](clio-infra/) | dataLegend/Clio-Infra | 11 |
 | [`lippe-brickmakers/`](lippe-brickmakers/) | IISG/lippe-brickmakers-project-lod | 5 |
@@ -47,7 +47,7 @@ Only public queries on public datasets are included.
 On Druid, a query's variable was filled in through a form. To run a query
 elsewhere, replace the variable by a value, and load the data from the
 DataverseNL deposit named in the folder's README into any SPARQL store (for
-example QLever), or use LDMax where the data is loaded there.
+example QLever).
 
 ## Licence
 

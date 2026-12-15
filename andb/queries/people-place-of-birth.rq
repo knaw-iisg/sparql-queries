@@ -1,0 +1,16 @@
+#+ summary: people-place-of-birth
+#+ description: # Task: Create a pie chart that visualizes the distribution of people by their place of birth
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/people-place-of-birth/2
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 2
+# druid-access: public
+# druid-visualisation: Table
+# druid-updated: 2025-04-03T14:27:58.821Z
+prefix schema: <https://schema.org/>
+select * where {
+ ?person a schema:Person;
+    schema:birthPlace ?place.
+} limit 10

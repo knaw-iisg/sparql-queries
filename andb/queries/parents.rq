@@ -1,0 +1,38 @@
+#+ summary: parents
+#+ description: Apprentices in the diamond industry who's father or mother was also a diamond worker with their specialisation, master(s) and the occupation of the parent.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/parents/14
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 14
+# druid-access: public
+# druid-visualisation: Table
+# druid-updated: 2026-01-26T11:20:01.804Z
+# druid-story: andb/querying-andb-1
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix sdo: <https://schema.org/>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+prefix id: <https://iisg.amsterdam/id/adb-andb/>
+
+select distinct ?student ?name ?education (group_concat(distinct ?mast;separator=", ") as ?master) ?parent ?parentOccupation {
+  ?student schema:name ?name ;
+           schema:parent ?par.
+  filter regex(?name, ?input, "i")
+  OPTIONAL{ ?student vocab:education/vocab:occupation/rdfs:label ?education }
+  OPTIONAL{ ?student vocab:education/vocab:internship/vocab:master/schema:name ?mast }
+  ?par org:hasMembership ?membership;
+          rdfs:label ?parent.
+  ?membership org:organization/org:unitOf/rdfs:label ?parentMembership
+  FILTER( !regex(?parentMembership,"Onbekende vakbond","i"))
+  OPTIONAL { ?membership org:organization/vocab:occupation/rdfs:label ?parentOccupation }
+
+  FILTER(LANG(?parentMembership) = "" || LANGMATCHES(LANG(?parentMembership), "nl"))
+  
+}
+GROUP BY ?student ?name ?education ?parent ?parentOccupation

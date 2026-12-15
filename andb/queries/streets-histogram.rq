@@ -1,0 +1,19 @@
+#+ summary: streets-histogram
+#+ description: Get an overview of the streets that diamond workers used to live in, ordered by the frequency they appear on the cards
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/streets-histogram/8
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 8
+# druid-access: public
+# druid-visualisation: Charts
+# druid-updated: 2026-01-27T12:05:56.305Z
+# druid-story: andb/querying-andb-1
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+select ?street (count (*) as ?count) {
+  [ vocab:street/rdfs:label ?street ].
+}
+GROUP BY ?street
+order by desc(?count)

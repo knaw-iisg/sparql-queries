@@ -1,0 +1,49 @@
+#+ summary: Personen-en-lidmaatschap-zoeker
+#+ description: Zoek naar personen op (een deel van) de naam of het ANDB lidmaatschapsnummer. Combinaties van naam en nummer zijn ook mogelijk.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/Personen-en-lidmaatschap-zoeker/5
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 5
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2025-12-17T09:55:15.946Z
+# druid-story: andb/ANDB-personenzoeker
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix sdo: <https://schema.org/>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+prefix id: <https://iisg.amsterdam/id/adb-andb/>
+
+select distinct ?person ?name ?address ?mmb {
+  { select distinct ?address ?person ?name ?mmb where
+    {
+    ?person schema:name ?name ;
+            org:hasMembership/dct:identifier ?mmb ;
+            org:hasMembership/org:organization/org:unitOf/rdfs:label ?vakbond .
+      filter regex(?vakbond, "andb", "i")
+      filter regex(?name, ?naam, "i")
+      ?person vocab:inhabits/schema:address/rdfs:label ?address. 
+    }
+  }
+  
+  UNION
+  
+  { select distinct ?address ?person ?name ?mmb where
+    {
+    ?person schema:name ?name ;
+            org:hasMembership/dct:identifier ?mmb ;
+            org:hasMembership/org:organization/org:unitOf/rdfs:label ?vakbond .
+      filter regex(?vakbond, "andb", "i")
+      filter regex(?mmb, ?nummer, "i")
+      ?person vocab:inhabits/schema:address/rdfs:label ?address.
+    }
+  }
+}
+order by asc(?name)

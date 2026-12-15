@@ -1,0 +1,26 @@
+#+ summary: student-occupations
+#+ description: Students in the diamond industry divided by the occupation they are trained for (1890-1910)
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/student-occupations/3
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-01-14T12:02:19.902Z
+# druid-story: andb/querying-andb-1
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX schema: <https://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+
+select ?occupation (count(distinct ?p) as ?n) {
+  ?p vocab:education/vocab:occupation/rdfs:label ?occupation;
+     vocab:education/vocab:duration/time:hasBeginning/time:inXSDDate ?startDate.
+  BIND(REPLACE(STR(?startDate), "(\\d{4})(-\\d{2}-\\d{2})", "$1") AS ?year)
+  FILTER(xsd:integer(?year) <= 1910 && xsd:integer(?year) >= 1895 )
+}
+group by ?occupation
+order by desc(?n)

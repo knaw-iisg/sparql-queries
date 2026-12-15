@@ -1,0 +1,26 @@
+#+ summary: place-names
+#+ description: Get an overview of the cities and other places that diamond workers used to live in, ordered by the frequency they appear on the cards
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/place-names/5
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 5
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-01-14T12:03:41.262Z
+# druid-story: andb/querying-andb-1
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix schema: <https://schema.org/>
+prefix geo: <http://www.opengis.net/ont/geosparql#>
+
+select ?placeName (count(distinct ?s) as ?n) {
+  ?place a schema:Place;
+    rdfs:label ?placeName.
+  ?s vocab:inhabits/schema:address/vocab:street/geo:sfWithin ?place.
+  FILTER(LANG(?placeName) = "")
+
+}
+group by ?placeName
+order by desc(?n)

@@ -1,0 +1,816 @@
+student,name,examinationDate,membershipDate
+https://iisg.amsterdam/id/adb-andb/240d8dd6-955e-4f4d-bb6f-38b8e3bed4b8,Salomon Aronson,1916-12-02,1917-01-26
+https://iisg.amsterdam/id/adb-andb/3dee5526-dc2d-4532-8568-9b80e21e1eaf,Salomon Willem Busnach,1917-04-28,1917-05-05
+https://iisg.amsterdam/id/adb-andb/4773c632-834d-43c3-8806-e8ad83d817b0,Jozef Cohen,1911-05-05,1911-05-12
+https://iisg.amsterdam/id/adb-andb/80cca62e-e730-4d67-9ad9-de0520522ae4,Rachel Bos,1914-10-08,1914-10-09
+https://iisg.amsterdam/id/adb-andb/14c2a2a3-9579-4419-8d68-3fccbb167930,Jacob Lopes Cardozo,1908-03-08,1909-03-08
+https://iisg.amsterdam/id/adb-andb/f975c40d-44eb-4933-ac1a-8b9e2cb18a9e,Leendert Cohen,1914-08-19,1915-06-05
+https://iisg.amsterdam/id/adb-andb/41d6f6d3-ac30-4f10-b5da-5b551ff81053,Abraham Bril,1912-05-21,1912-05-22
+https://iisg.amsterdam/id/adb-andb/5bcc01a8-e79f-4693-82b1-60eb03055d22,Joseph de Brave,1908-08-26,1908-08-28
+https://iisg.amsterdam/id/adb-andb/25d09f66-1e65-452f-8c73-8afed95cfab8,Abraham Boas,1942-02-08,1942-02-05
+https://iisg.amsterdam/id/adb-andb/3592324a-60b0-4988-81c6-376ffe86ea7b,Mozes Jessurum Cardozo,1909-06-25,1909-07-07
+https://iisg.amsterdam/id/adb-andb/c9b98f3a-bfc9-4186-9802-fe7a782c4525,Gerrit Broekman,1914-08-25,1916-05-22
+https://iisg.amsterdam/id/adb-andb/cf6aedae-888c-4b9f-9497-c3c7fa503f06,Samuel van Colle,1920-03-20,1920-09-15
+https://iisg.amsterdam/id/adb-andb/d6535698-3ce1-4cc0-9e9b-e475ec277c5b,Maria Philippina Bödeker,1913-10-15,1913-10-16
+https://iisg.amsterdam/id/adb-andb/3e2a8026-be62-4a14-967c-9b043838aee4,Vrouwtje Barend,1909-04-23,1912-04-23
+https://iisg.amsterdam/id/adb-andb/aaba52ea-ac62-4632-b5ba-8efe01d60001,Aron Brilleslijper,1914-10-16,1915-04-23
+https://iisg.amsterdam/id/adb-andb/840c780e-8889-436f-b83b-2e761fc503db,Jacob Boas,1914-10-28,1915-12-28
+https://iisg.amsterdam/id/adb-andb/d20bd74b-c6b2-43c0-bada-33f9f170d5b6,Isaac Cohen,1910-05-04,1910-05-06
+https://iisg.amsterdam/id/adb-andb/623292ea-537e-441d-833b-ea3ccc3d3f14,Vrouwtje Boas,1914-09-05,1914-09-22
+https://iisg.amsterdam/id/adb-andb/6d43ec16-0e11-4456-9f06-7b31e11468f4,David Levie Buitenkant,1914-07-25,1914-07-27
+https://iisg.amsterdam/id/adb-andb/84c28447-1be7-4713-a7ab-a4b3b460b916,Sara Coezijn,1913-04-08,1913-04-09
+https://iisg.amsterdam/id/adb-andb/2cbcf535-ab08-4c8f-b9b5-517e19891588,Philip Cohen Rodriques,1932-05-19,1932-08-30
+https://iisg.amsterdam/id/adb-andb/74499397-60ce-4321-bdf2-00ae7785ed0d,Hartog Barnstein,1908-06-12,1908-06-13
+https://iisg.amsterdam/id/adb-andb/3e13869d-ce55-4d20-b55c-13b4a23d8ec8,Samuel Bromet,1919-05-16,1919-05-19
+https://iisg.amsterdam/id/adb-andb/fc9ca36c-9c52-4e59-ae89-1d1e527f8224,Janna Bourgonje,1913-03-20,1913-03-21
+https://iisg.amsterdam/id/adb-andb/eff8978d-3cc8-4ee9-b345-f571e5f90fe8,Lambertus Breeland,1940-04-29,1940-05-16
+https://iisg.amsterdam/id/adb-andb/209f5d2e-1293-4920-a6b2-fec3b2966cf5,Philippus Stephanus Dordregter,1914-08-31,1916-03-24
+https://iisg.amsterdam/id/adb-andb/69eeb29f-5448-42fd-b001-a7f8845cadac,Karel Cohen,1913-05-23,1913-05-24
+https://iisg.amsterdam/id/adb-andb/9b4e32c1-8ef2-44da-b4fb-eb70c4c741b9,Salomon Louis Cohen,1911-11-07,1910-11-08
+https://iisg.amsterdam/id/adb-andb/ec02dbac-584e-4b68-8206-712e382bcb97,Izak Vreeland,1938-11-04,1938-11-21
+https://iisg.amsterdam/id/adb-andb/dbfcdd0a-d01b-412c-a30d-6a7f9a1315d1,Jacob Katwijk,1940-04-02,1940-05-06
+https://iisg.amsterdam/id/adb-andb/8f56c410-9b2f-40f9-9ba2-e6e12fc16b79,Adriaan Coelman,1917-04-21,1919-05-07
+https://iisg.amsterdam/id/adb-andb/41b961b8-8523-4b69-a11b-ad5ff5bfcd9d,Joseph van Kleef,1936-12-11,1936-05-11
+https://iisg.amsterdam/id/adb-andb/6d778bf4-f017-4bc3-9231-c6ad70c154ed,Cornelis Christiaan van Breemen,1906-02-22,1906-02-24
+https://iisg.amsterdam/id/adb-andb/96aa4a2f-f4d4-42e0-af27-823dabbc03ed,Jacobus Coezijn,1910-09-01,1910-09-03
+https://iisg.amsterdam/id/adb-andb/63d1de5e-d6e8-45db-90f7-0e4a41309856,Leonard Barend,1933-10-06,1933-10-09
+https://iisg.amsterdam/id/adb-andb/d9984b23-7308-41a2-a14e-ccc5be101aa6,Lambertus Marinus Beekman,1912-02-07,1912-02-08
+https://iisg.amsterdam/id/adb-andb/76d1d126-e4e5-4772-8da4-ea09c709fbe8,Jacob Bons,1910-03-18,1910-03-21
+https://iisg.amsterdam/id/adb-andb/2594cd72-3df1-4ef2-9a5b-54662a12a496,Haim Joseph Cardozo,1920-04-14,1920-04-19
+https://iisg.amsterdam/id/adb-andb/cd1231a4-91a6-434d-a5b7-e0964940e819,Siegfried Courant,1915-06-03,1915-06-04
+https://iisg.amsterdam/id/adb-andb/1a28637a-2cca-42ff-96ec-4a832259e49f,Julius Cohen,1913-05-23,1913-05-24
+https://iisg.amsterdam/id/adb-andb/f7b87be0-102e-4e2b-b79a-66ff9397c326,Lea Fieyra,1908-09-29,1909-09-29
+https://iisg.amsterdam/id/adb-andb/2da0e39c-f621-4aa4-9c7d-c79cca403e20,Johannes Chr. Drabbe,1937-03-26,1937-04-12
+https://iisg.amsterdam/id/adb-andb/429190e7-f28a-4bfb-acfd-a51683f298cf,Carolina S. Davids,1920-09-24,1922-06-08
+https://iisg.amsterdam/id/adb-andb/d1351617-2e2e-4b81-a048-1bac4e12352e,Abraham Vas Dias,1914-08-01,1915-02-26
+https://iisg.amsterdam/id/adb-andb/26b7043e-323f-4546-b2b9-1e8677f92dad,Alexander Dreese,1917-07-20,1917-07-23
+https://iisg.amsterdam/id/adb-andb/2c58873e-025e-40c2-bf92-9df866203aa7,Wolf Dingsdag,1910-01-04,1910-01-05
+https://iisg.amsterdam/id/adb-andb/6c71316f-566b-43ff-be94-dbe8cca347e6,Mozes Dotsch,1924-02-02,1924-04-02
+https://iisg.amsterdam/id/adb-andb/6c71316f-566b-43ff-be94-dbe8cca347e6,Mozes Dotsch,1924-02-02,1914-06-13
+https://iisg.amsterdam/id/adb-andb/fc48ad65-c1cc-4b05-b330-f6131d1cd43a,Juda Delmonte,1916-12-22,1919-04-02
+https://iisg.amsterdam/id/adb-andb/0ac74063-45ac-4fd8-8261-e943f2e5b4a7,Debora Frank,1909-04-24,1909-08-02
+https://iisg.amsterdam/id/adb-andb/e546a926-6229-4a4d-82a6-d6f032983343,Juda Erwteman,1920-10-01,1928-10-01
+https://iisg.amsterdam/id/adb-andb/3bbd149a-4fcc-4b2c-a504-82be9d1a558a,Rosa Bartels,1939-05-15,1939-05-30
+https://iisg.amsterdam/id/adb-andb/f9046e87-7315-4c4c-aa3a-0f633ce04ee4,Catharina Dreese,1919-12-08,1919-12-10
+https://iisg.amsterdam/id/adb-andb/798a1bdd-280f-4d83-9797-2e819454dea6,Hendrina Druijf,1913-06-17,1913-06-18
+https://iisg.amsterdam/id/adb-andb/15d4455c-456a-4de6-84bc-9ffa083e343c,Grietje Dreese,1911-10-11,1911-10-12
+https://iisg.amsterdam/id/adb-andb/81028764-465a-49ca-908f-d495fbab44c3,Wilhelmina Fr. M. Douwes,1913-11-08,1913-11-10
+https://iisg.amsterdam/id/adb-andb/e198c228-a021-4e9a-9845-17182d82fbd9,Johanna Dohé,1912-09-28,1912-09-30
+https://iisg.amsterdam/id/adb-andb/5e71b2ee-d387-4647-a43c-a80f141f2709,Betty Dresden,1937-10-22,1937-11-08
+https://iisg.amsterdam/id/adb-andb/9cc36ae7-9933-4fd4-8fce-5285c0797a81,Sientje Engelander,1915-12-22,1916-03-13
+https://iisg.amsterdam/id/adb-andb/927b5180-6902-4240-a643-292e37397e9d,Nanette Finsie,1909-08-10,1909-09-01
+https://iisg.amsterdam/id/adb-andb/e3346c9b-ea7c-4b3c-9a1d-920526700649,Johannes Hendrikus Dietz,1912-03-23,1912-03-25
+https://iisg.amsterdam/id/adb-andb/c4b6c463-5e45-45c8-888b-8c660453ada4,Jozeph Frankfoorder,1934-03-08,1934-05-11
+https://iisg.amsterdam/id/adb-andb/4e128056-6557-49b8-9feb-93966b0b6d36,Jansje Farro,1909-10-27,1909-11-06
+https://iisg.amsterdam/id/adb-andb/53add2e1-c619-4030-ad69-95c79a7ff13e,Abraham Englander,1914-10-24,1915-11-10
+https://iisg.amsterdam/id/adb-andb/3229bbaf-2de2-404a-9967-dc75b4f8eac3,Hendrik W. Dankelman,1910-04-11,1910-04-12
+https://iisg.amsterdam/id/adb-andb/fb8b3353-d353-4f0e-8436-6488ce10f629,Johanna Flick,1913-11-11,1913-11-12
+https://iisg.amsterdam/id/adb-andb/775ea893-0d17-45ae-9ad8-ecf6df6a4d23,Godefridus Daame,1909-08-24,1908-08-28
+https://iisg.amsterdam/id/adb-andb/c7c34123-90b6-4900-b228-5a762d592937,Margaretha Eljon,1914-09-02,1915-06-21
+https://iisg.amsterdam/id/adb-andb/8e0485dc-6a17-48ff-93ab-76e2cd8c0205,Johannes Jacobus Carolus Bos,1909-08-25,1909-09-25
+https://iisg.amsterdam/id/adb-andb/d2f6ad23-6d89-411a-ada9-2b872c8a6404,Salomon Duijts,1940-04-08,1940-08-26
+https://iisg.amsterdam/id/adb-andb/65f28d9d-e6d1-403a-8711-e93158088bf5,Meijer Frank,1939-12-08,1939-12-11
+https://iisg.amsterdam/id/adb-andb/288e5019-8cc9-416c-8704-df03c07ad056,Eliazer Eljon,1912-02-15,1912-02-16
+https://iisg.amsterdam/id/adb-andb/b0769bef-2b97-4156-be9a-2f632c7d3fe5,Heinrich E. Diekmann,1920-10-21,1920-10-30
+https://iisg.amsterdam/id/adb-andb/472005a9-ca12-47d6-84c6-a786d3e1aa61,Meijer Broekman,1906-12-00,1907-01-14
+https://iisg.amsterdam/id/adb-andb/a1633b0d-905b-4ce9-8815-d3541d05ced2,Hendrik Willem ten Brink,1916-11-09,1918-04-02
+https://iisg.amsterdam/id/adb-andb/5512c9c7-1489-4d54-be19-8e8c1307c61d,Jacob Coster,1940-04-02,1940-04-29
+https://iisg.amsterdam/id/adb-andb/677fe18e-b9b8-4a7b-9c5d-dc81beb7d7ab,Hartog Blits,1936-12-19,1937-01-07
+https://iisg.amsterdam/id/adb-andb/77b99b60-e3c8-4451-b18f-086730107c9a,Hermina J. Biginski,1913-06-04,1913-06-06
+https://iisg.amsterdam/id/adb-andb/117cbf9b-9f62-4d04-95dc-bc34f20d59c8,Abraham Druif,1914-03-12,1914-03-13
+https://iisg.amsterdam/id/adb-andb/1775b521-af2a-4530-b2b3-10d6849969af,Frans Ebbeling,1942-11-12,1942-11-22
+https://iisg.amsterdam/id/adb-andb/cfc94839-c077-44eb-aaa0-c4f831b63033,Leendert Dingsdag,1914-08-22,1919-03-17
+https://iisg.amsterdam/id/adb-andb/d4810de6-40e3-485d-942d-c654d0b14b8c,Willem Hendrik Euwe,1909-02-09,1909-02-08
+https://iisg.amsterdam/id/adb-andb/25a4b57a-dd93-4384-aa30-1d2ce2250cec,Jan Piet la Croix,1917-11-04,1916-12-19
+https://iisg.amsterdam/id/adb-andb/3f81480e-7b51-4bab-99c3-3118bbe6383c,Barend Degen,1919-12-23,1919-12-24
+https://iisg.amsterdam/id/adb-andb/305e0038-048e-49d1-abda-fdf74dad3c81,Hartog Emanuel,1937-02-26,1937-03-01
+https://iisg.amsterdam/id/adb-andb/386b0d65-67a8-4b71-83db-d37459801cd9,Jacob Engelsman,1914-04-22,1914-04-23
+https://iisg.amsterdam/id/adb-andb/5f7cda53-6691-47ab-9e27-846145460e8c,Nathan Dekker,1915-08-28,1915-09-04
+https://iisg.amsterdam/id/adb-andb/8c831b08-111c-4c4e-bd1b-8c543ac8510a,Hendricus Bernardus Eweg,1912-08-23,1913-08-23
+https://iisg.amsterdam/id/adb-andb/cfa318f1-f87a-4ac9-9483-0d8cb42fc206,Elisabeth Frankfort,1913-10-21,1913-10-23
+https://iisg.amsterdam/id/adb-andb/733e032c-dc56-49b5-9b42-aa9d18c9bdc1,Rachel Ferares,1913-08-18,1913-08-19
+https://iisg.amsterdam/id/adb-andb/5ef65823-e319-4011-9eb5-8faa9541ff69,Henri Bak,1909-09-19,1909-08-19
+https://iisg.amsterdam/id/adb-andb/ba094800-06c8-4a13-b8df-ceb9cb4ddb36,Henriëtte Frank,1939-03-20,1939-07-19
+https://iisg.amsterdam/id/adb-andb/c0b9e37e-99ff-4791-bdd9-a93d829c0624,Johannes Elfrink,1919-08-01,1919-08-06
+https://iisg.amsterdam/id/adb-andb/0214cf64-2932-491b-b8d7-21c47e4ebc5c,Arie Jac. Eerbeek,1914-09-16,1916-06-05
+https://iisg.amsterdam/id/adb-andb/85ba877c-1267-43dc-a315-2ad0a64c870a,Catharina Dreese,1908-10-27,1908-10-00
+https://iisg.amsterdam/id/adb-andb/9a4ef706-a3a9-4021-8b3b-bb31e77331f4,Jacob Dreese,1904-08-28,1906-08-28
+https://iisg.amsterdam/id/adb-andb/39a238c8-984a-4103-8bee-137691078377,Leo Drukker,1920-10-12,1920-10-19
+https://iisg.amsterdam/id/adb-andb/2d09dce4-15cb-4898-a056-6f9cf398a867,Maurits Frankfort,1920-02-04,1920-02-11
+https://iisg.amsterdam/id/adb-andb/e8e035c5-5902-4da3-b062-6d281f18acdc,Louise Druk,1912-09-11,1912-09-13
+https://iisg.amsterdam/id/adb-andb/11df8c8f-261a-4a25-aad1-c104e9feb8da,Keetje Dreese,1939-10-17,1939-10-30
+https://iisg.amsterdam/id/adb-andb/b78953b0-1502-4eeb-b54a-ea6d7668f68b,Lehman Frankfort,1940-03-18,1940-03-26
+https://iisg.amsterdam/id/adb-andb/e56b7384-22c0-422d-b659-af4e8e60175c,Levie van Amerongen,1913-06-19,1913-06-20
+https://iisg.amsterdam/id/adb-andb/dd91dd5b-b7da-44e8-acb1-306f6f0fe094,Alexander Dikker,1922-09-06,1925-12-01
+https://iisg.amsterdam/id/adb-andb/6668eff6-3c05-4864-b0ab-9fc92bca3d87,Adrianus van Dijk,1914-07-26,1914-07-28
+https://iisg.amsterdam/id/adb-andb/d30e3882-6092-4fcc-97d7-2bfee3cf421f,Bernard Gans,1940-04-24,1940-04-20
+https://iisg.amsterdam/id/adb-andb/6c71316f-566b-43ff-be94-dbe8cca347e6,Mozes Dotsch,1914-06-13,1924-04-02
+https://iisg.amsterdam/id/adb-andb/34923a20-1114-43f0-82b5-e64ca822bfc5,Keetje van Dam,1914-08-22,1915-03-13
+https://iisg.amsterdam/id/adb-andb/480ed673-579c-4e98-96a1-a2e04f454c1e,Catharina Haringman,1910-12-31,1911-01-30
+https://iisg.amsterdam/id/adb-andb/bfb3251e-55c5-4daa-b566-ec6cad5bc7b0,David Gaarkeuken,1912-10-11,1912-10-12
+https://iisg.amsterdam/id/adb-andb/f6cdfd21-30a3-4940-ac9d-ff7e18604f74,Barend Hartlooper,1915-12-22,1916-01-07
+https://iisg.amsterdam/id/adb-andb/bc9e0819-3039-4c6a-9ac3-906a237640e0,Juda Gans,1914-08-22,1914-11-01
+https://iisg.amsterdam/id/adb-andb/59a127af-4adf-4e73-9e66-70c7e9fd3b2a,Zacharias Hakker,1909-01-18,1909-01-19
+https://iisg.amsterdam/id/adb-andb/308c91d5-0fb9-40e7-8c7b-b7260a3b9ba2,Antonius Maria Gude,1910-03-21,1910-03-22
+https://iisg.amsterdam/id/adb-andb/5ecb0916-c417-44cc-97d9-e5c3d8383b76,Johannes Jacobus Gaarenstroom,1914-10-10,1916-01-18
+https://iisg.amsterdam/id/adb-andb/0037525d-b44f-4449-8a2f-89e8891e1fc1,Hendrika Hamel,1920-01-19,1920-01-21
+https://iisg.amsterdam/id/adb-andb/0b1193b4-6ea2-417a-ae72-79abb902a398,Marianna Grushaber,1920-03-02,1920-03-08
+https://iisg.amsterdam/id/adb-andb/8be939b9-43ec-477c-848c-90dcd2b77c33,Louis Groen,1914-08-18,1915-09-27
+https://iisg.amsterdam/id/adb-andb/ff73f9e8-8075-4515-a34d-ea9eeaca33b0,Aäron de Groot,1936-10-15,1936-10-26
+https://iisg.amsterdam/id/adb-andb/f1263f43-3a34-4f9b-a319-438d4420638d,Alida Sara Heidman,1913-12-30,1914-01-03
+https://iisg.amsterdam/id/adb-andb/2eaf550b-a14c-41fd-91c2-b4fd7ebd8c7e,Abraham Hekster,1919-10-03,1919-10-13
+https://iisg.amsterdam/id/adb-andb/ca43b255-f9f7-4a61-972a-20f44432a80e,Jacob Raphael Groen,1915-12-22,1916-01-05
+https://iisg.amsterdam/id/adb-andb/6f307434-3afe-4afe-b12c-25bf54e04836,Lena Goudeketting,1920-02-10,1920-02-11
+https://iisg.amsterdam/id/adb-andb/5b7b7f3d-7730-47bf-a987-0769c4bc9ddb,Jean Lambert Bakels,1917-01-30,1919-01-08
+https://iisg.amsterdam/id/adb-andb/442fc42c-3ed3-495d-8c08-570061fb2398,Catharina Godefroi,1909-11-10,1909-11-30
+https://iisg.amsterdam/id/adb-andb/3b8cc30c-6d31-478a-820d-328c4c4ceaa8,Cornelis Gies,1914-07-25,1914-07-27
+https://iisg.amsterdam/id/adb-andb/5c66aa95-cb1a-44a5-9546-d93b5f40bd7e,Cornelis Gill,1912-02-16,1912-02-17
+https://iisg.amsterdam/id/adb-andb/5af1b617-cdd6-4985-8f99-0688655bf53d,Heinrich Wilhelmus Aurik,1912-06-10,1912-06-12
+https://iisg.amsterdam/id/adb-andb/0134adb8-6acb-4c69-9fd0-cdd1be36f610,Mirjam Hekster,1909-10-30,1909-11-06
+https://iisg.amsterdam/id/adb-andb/ef4c9fdf-f3c5-4bf7-9105-02b5e1f4f1a4,Emma Maria Gepkens,1938-11-28,1939-01-01
+https://iisg.amsterdam/id/adb-andb/c365e1fe-c2be-4d7e-853c-1423fcaab30d,Wilhelm Heinrich Johan Gagel,1914-10-16,1919-05-07
+https://iisg.amsterdam/id/adb-andb/c767eb74-7b32-49fa-b4a2-1448fddc77c5,Marianna Grünwald,1913-10-15,1913-10-16
+https://iisg.amsterdam/id/adb-andb/d9a331bf-fd23-4b6a-be26-e8726e6597d1,Maria Anthonia Weinsius,1910-10-12,1910-10-14
+https://iisg.amsterdam/id/adb-andb/9bda35f4-b4fe-48a4-be3f-c9a7d75dc3db,Roelof Glasbeek,1914-07-25,1914-07-27
+https://iisg.amsterdam/id/adb-andb/dd5f8c88-3617-457a-8b37-e50d3ca194bb,Hartog Granade,1910-03-15,1910-03-05
+https://iisg.amsterdam/id/adb-andb/2d633880-97b0-4b69-8985-bd78128b747c,Gabriël Blanes,1937-02-08,1937-02-22
+https://iisg.amsterdam/id/adb-andb/4833acfa-deef-432c-b149-1e939c8a454c,Joseph Hartog,1939-10-16,1939-10-30
+https://iisg.amsterdam/id/adb-andb/b18765f5-fb55-4d30-a6b6-81b60bb9f762,Philip Green,1917-09-01,1917-12-21
+https://iisg.amsterdam/id/adb-andb/0ad13ff0-3f56-47b8-a13e-5c5cef2b3255,Jansje Genot,1911-07-01,1911-07-03
+https://iisg.amsterdam/id/adb-andb/64a2c313-a3e0-4a50-85f4-91538e13cab2,Eliazer Hijman Hamburger,1917-06-07,1917-06-08
+https://iisg.amsterdam/id/adb-andb/76936a22-e710-4b2a-b93e-6c968d84e6cc,Elisabeth Granade,1909-06-08,1909-06-28
+https://iisg.amsterdam/id/adb-andb/ccb39135-d1d1-44f0-84fd-36291cd37e6a,Levie Groenstad,1914-10-02,1915-05-25
+https://iisg.amsterdam/id/adb-andb/d978cdfa-1e63-46ff-9788-c5dd752b932c,Heronymus Franciscus Helsloot,1915-12-22,1916-02-09
+https://iisg.amsterdam/id/adb-andb/1f2e5cc5-2112-4a96-a8bc-abf8822c67a5,Carl Theodoor G. Hester,1910-04-02,1910-04-04
+https://iisg.amsterdam/id/adb-andb/65d61618-f1cd-494d-b757-1763835e93ad,Nettert Hendriksen,1916-11-11,1916-12-20
+https://iisg.amsterdam/id/adb-andb/55c6da85-46ec-4bd2-b600-f247f8a423db,Isaac de Haan,1940-02-26,1940-08-08
+https://iisg.amsterdam/id/adb-andb/51adf91f-eec3-4dc4-9bba-5a38007f9786,Adriaan Pieter Hasselman,1914-09-05,1916-04-19
+https://iisg.amsterdam/id/adb-andb/92d51262-45fe-43c7-97df-256dfb08de92,Elise Barnstein,1912-06-21,1912-07-01
+https://iisg.amsterdam/id/adb-andb/cdc39e6e-f5b5-4417-902a-2f6af8c6abe1,Branca Gassan,1912-08-09,1912-08-12
+https://iisg.amsterdam/id/adb-andb/dd3018b5-8742-4a04-9a72-286763d1c0b6,Alexander Goudsmit,1914-10-16,1915-04-24
+https://iisg.amsterdam/id/adb-andb/3e2eb25c-40ba-41a1-8758-5627eb400446,Frederika Hakker,1912-02-17,1912-02-19
+https://iisg.amsterdam/id/adb-andb/71f1b9f1-81d3-4df3-a85d-edf551d59bd9,Philip Groen,1919-09-29,1919-08-29
+https://iisg.amsterdam/id/adb-andb/fb1cec91-8bfe-4690-ad22-7ce2b7feede0,Leo Samuel Goedel,1939-10-17,1939-10-30
+https://iisg.amsterdam/id/adb-andb/354aa821-289a-4831-9c72-2bfb85982192,Benjamin de Haan,1914-08-31,1915-02-24
+https://iisg.amsterdam/id/adb-andb/57acb2f0-21b6-47e9-9ca0-54aa7aae6b0a,Meijer de Haas,1911-11-07,1911-11-10
+https://iisg.amsterdam/id/adb-andb/4a0fad99-0faf-4dce-aa2a-e5d132761970,Barend Bernardus Petrus Hendriksen,1933-10-30,1933-11-06
+https://iisg.amsterdam/id/adb-andb/4098714d-05a5-4caf-b6d1-a4c870aa4eb1,Sara Hartlooper,1914-06-16,1914-06-17
+https://iisg.amsterdam/id/adb-andb/ceb8eade-36ee-4f1d-8141-85ef188c338e,Abraham Groen,1920-02-15,1920-02-16
+https://iisg.amsterdam/id/adb-andb/4a30b979-f2c8-452f-8cb3-c6a29ab80a25,Meijer Goudeket,1920-02-04,1920-02-06
+https://iisg.amsterdam/id/adb-andb/7fbd45a3-9c46-48c5-8828-152b42188b1e,Isaac Gobes,1914-09-03,1915-05-17
+https://iisg.amsterdam/id/adb-andb/8b7bf5c5-2db3-4d98-a91b-1f40b94c4860,Benjamin Jacob Heertje,1912-07-19,1912-07-20
+https://iisg.amsterdam/id/adb-andb/c5b253e2-ddfc-471f-b91b-397d4a03dea4,Abraham Hamburger,1914-09-20,1915-07-16
+https://iisg.amsterdam/id/adb-andb/b18b3b5d-942d-447e-ab48-1e771dab3bea,Hartog Willem,1935-04-25,1935-11-25
+https://iisg.amsterdam/id/adb-andb/fc47058d-67cf-407f-b987-820df3ea6116,Johan Hartlooper,1939-11-27,1940-02-12
+https://iisg.amsterdam/id/adb-andb/8b59a514-78a6-4afa-acbf-857f9f46ad02,Rachel van Gelder,1914-08-21,1915-04-23
+https://iisg.amsterdam/id/adb-andb/79a87a30-fb95-4a02-a764-f4c037f9f42f,Sem Harschel,1913-05-23,1913-05-26
+https://iisg.amsterdam/id/adb-andb/1c7a7373-6fe8-46a9-a84c-5ceb6d287d25,Marinus Johannes Harms,1913-04-03,1913-04-04
+https://iisg.amsterdam/id/adb-andb/a5b27678-ca9b-4615-9f29-33a1d335daf6,Pieter Johannes v.d. Graft,1917-03-10,1918-11-18
+https://iisg.amsterdam/id/adb-andb/df5f5be0-8521-4066-b312-dc32026fd64b,Abraham Gobes,1915-12-22,1916-08-04
+https://iisg.amsterdam/id/adb-andb/e387bc8b-8e38-42f9-87b6-d88d9ffcc0e1,Jacob de Haan,1914-09-20,1915-03-09
+https://iisg.amsterdam/id/adb-andb/bfef62b4-6724-4bf9-a8c8-f590020197df,Louis Halberstadt,1919-10-22,1919-11-03
+https://iisg.amsterdam/id/adb-andb/af12e710-5410-48c2-90ee-1bebb7b3545c,Isaac Titus Timotheus Gill,1914-09-08,1918-09-17
+https://iisg.amsterdam/id/adb-andb/969427c5-a6ed-4a66-a0d5-acb3c8681d7c,Willem Karel Bakels,1916-08-05,1918-01-04
+https://iisg.amsterdam/id/adb-andb/bc95dc65-678b-4202-87d8-68aa2cf825f5,Abraham Gobits,1940-04-17,1940-04-22
+https://iisg.amsterdam/id/adb-andb/626c2986-fd64-45c0-8488-25f12ae42d6b,Heintje van der Ham,1911-11-24,1911-11-25
+https://iisg.amsterdam/id/adb-andb/ebaacb19-13e0-4bc7-9c4e-07136c074570,David Goudsmit,1917-04-07,1917-04-10
+https://iisg.amsterdam/id/adb-andb/76b3a50d-8931-4d74-9a8d-2df02b9c5443,Cornelis B.F. Helsloot,1943-02-01,1943-02-02
+https://iisg.amsterdam/id/adb-andb/74fcf186-da78-42f0-8220-81d42881bda6,Elisabeth Hammel,1913-08-31,1913-09-01
+https://iisg.amsterdam/id/adb-andb/7ea9bce7-852b-4bfb-a0ea-2b8a7ef0d15e,Benjamin Halberstadt,1912-07-19,1912-07-20
+https://iisg.amsterdam/id/adb-andb/ed6e40a9-f998-44c7-bf54-f205c8d700ab,Lion Kinsbergen,1916-12-15,1916-12-16
+https://iisg.amsterdam/id/adb-andb/d020711c-296a-409c-8f86-4041d0f52dc1,Martinus Johannes Jurgens,1917-02-03,1917-02-05
+https://iisg.amsterdam/id/adb-andb/e2d4391f-feb7-492b-9f8c-5a9a05ec9427,Bertha Jacobs,1913-01-04,1913-01-14
+https://iisg.amsterdam/id/adb-andb/d51ff1ef-e18c-4125-8436-35f1fb8b37f9,Marianna Keizer,1912-08-25,1912-08-26
+https://iisg.amsterdam/id/adb-andb/3bd46313-86ec-4527-b409-822940df2a1b,Levie Hoost,1910-09-07,1910-08-07
+https://iisg.amsterdam/id/adb-andb/1378b41d-c536-47b2-8b5f-2183a0543eb4,Maurits de Jong,1916-07-24,1916-07-25
+https://iisg.amsterdam/id/adb-andb/7c76df7c-c76e-43c4-b666-a41a9aaaf30a,Johanna C.M. Hoogland,1911-06-10,1911-06-12
+https://iisg.amsterdam/id/adb-andb/2d420926-1a9a-44eb-81b0-580ef7344df5,Anna M. de Joode,1907-08-19,1911-10-24
+https://iisg.amsterdam/id/adb-andb/9a1ee015-146f-4e37-bf8d-ae17a9f3d283,Marianna Kloot,1920-10-13,1920-10-25
+https://iisg.amsterdam/id/adb-andb/70289703-daa4-42d9-925e-f4cf4841c797,Dirk van Jaarsveld,1912-05-25,1912-05-28
+https://iisg.amsterdam/id/adb-andb/2e84eff8-020b-430c-bf0b-e44bcadbf153,Salomon Keizer,1914-03-30,1914-04-01
+https://iisg.amsterdam/id/adb-andb/bf0aad67-4f5f-4e13-95a1-d20ce2db8666,Salomon Kloos,1911-05-03,1911-05-05
+https://iisg.amsterdam/id/adb-andb/21dc51e2-924e-41cd-8e7a-4e28e502a8eb,Anton Hendrik Hooning,1908-08-14,1908-08-15
+https://iisg.amsterdam/id/adb-andb/9f9d8044-ceac-43cb-b834-e4ad8a58e6d1,Marianna Ketellapper,1939-12-29,1940-01-08
+https://iisg.amsterdam/id/adb-andb/e070471f-6986-4688-91c3-a8b91c2d5862,Jacob Houtkruyer,1914-10-14,1915-05-22
+https://iisg.amsterdam/id/adb-andb/a699b040-feb2-4d1d-853c-13b38b602443,Cornelis Klaasen,1924-11-10,1924-11-11
+https://iisg.amsterdam/id/adb-andb/46e1bb9c-95b3-4206-aeff-9f08cb1523cf,Abraham J. de Hoop,1913-11-04,1913-01-06
+https://iisg.amsterdam/id/adb-andb/e8cf0b54-a824-44d3-bfdc-7c99e330a371,Izak Izaks,1917-04-04,1917-04-06
+https://iisg.amsterdam/id/adb-andb/1dfac071-ba2c-44f9-a581-d7c3f6900848,Pieter Hoveman,1917-03-12,1918-01-16
+https://iisg.amsterdam/id/adb-andb/d1d20ac1-b8f9-4189-b5bd-74b4434e12f3,Johan de Jong,1914-03-20,1915-03-20
+https://iisg.amsterdam/id/adb-andb/fcd98c0d-aa81-4258-8ad5-243164640f84,Isaac Hillesum,1909-10-14,1909-10-16
+https://iisg.amsterdam/id/adb-andb/45c2f9d9-1c87-46e9-aa9b-b9965dd8c57c,Philip van der Kar,1914-04-23,1914-04-24
+https://iisg.amsterdam/id/adb-andb/0ebf8ac6-61e2-4402-aa31-5cd03be27af7,Adolf de Jong,1921-04-28,1921-04-29
+https://iisg.amsterdam/id/adb-andb/0844d545-827d-473d-a854-2f138d69563d,Simon de Jong,1915-12-22,1916-01-07
+https://iisg.amsterdam/id/adb-andb/a2692352-2214-40fe-97e4-ee3801d47667,Henri van der Kar - 27,1936-12-25,1936-12-28
+https://iisg.amsterdam/id/adb-andb/6f5ae2a5-cb88-4e5d-8474-8df8b6107114,Pieter Cornelis Huntelaar,1916-08-12,1917-09-17
+https://iisg.amsterdam/id/adb-andb/8552f92b-69c5-45d7-a563-3b2b75b0bfd3,Isaäc Hogendorp,1906-03-27,1906-03-17
+https://iisg.amsterdam/id/adb-andb/cb82084f-9d40-42b0-94de-71836b6189a6,Hartog Barnstein,1911-07-20,1911-07-21
+https://iisg.amsterdam/id/adb-andb/ba244117-08ca-43c0-b5d7-36706d64f39c,Franciscus Janmaat,1937-03-09,1937-03-10
+https://iisg.amsterdam/id/adb-andb/edd589a3-f615-403f-b466-df960a3f40ff,Aron Beek,1917-04-07,1918-06-03
+https://iisg.amsterdam/id/adb-andb/fcfe803a-daba-4214-a83c-3b997e116918,Louis Katwijk,1940-06-03,1940-08-19
+https://iisg.amsterdam/id/adb-andb/7b50e099-ba9e-4d7f-af65-2f9f4f586aa4,Henry Emanuel Jacobs,1919-06-24,1909-06-24
+https://iisg.amsterdam/id/adb-andb/6a89bab4-adf7-4608-84cd-3ded3f0cb43a,Karel Grelinger,1911-03-17,1911-03-18
+https://iisg.amsterdam/id/adb-andb/b86e4c02-93b8-466e-a900-bca86d17e2f9,Jilles Heijmans,1919-12-18,1919-12-19
+https://iisg.amsterdam/id/adb-andb/2c496624-d10c-4fdf-adb7-06be38cb4ee8,Elisabeth de Jong,1920-03-18,1920-03-20
+https://iisg.amsterdam/id/adb-andb/53c06061-a9fd-4e2e-ae8d-dbda4c880909,Levie de Jong,1915-04-30,1915-05-03
+https://iisg.amsterdam/id/adb-andb/68c70320-58f8-45bd-b519-16751aa6114e,Thomas Theodoor Houtman,1910-05-02,1910-05-03
+https://iisg.amsterdam/id/adb-andb/3e0353b6-9074-481a-b8df-7a4aa8752580,Coenraad Huijsman,1912-04-27,1912-04-29
+https://iisg.amsterdam/id/adb-andb/f671390e-6d07-4e95-b540-72c7b9a32867,Hartog Kapper,1914-03-05,1914-03-06
+https://iisg.amsterdam/id/adb-andb/07bbe1db-e850-4f0c-96d1-3926b437250b,Abraham de Jong,1913-03-21,1912-03-22
+https://iisg.amsterdam/id/adb-andb/80f1e7d4-11d6-4269-9221-d89363c9752b,Esther Elisabeth van Jaarsveld,1912-09-28,1912-09-30
+https://iisg.amsterdam/id/adb-andb/e736b6a4-1b69-44c1-a32d-ef6c41e94625,Hermanus Joanknecht,1916-12-30,1917-01-23
+https://iisg.amsterdam/id/adb-andb/6545c7eb-50e6-43e9-8b93-77be2fbb3348,Jan Ambrosius jr. Kerkhoff,1917-11-13,1917-11-14
+https://iisg.amsterdam/id/adb-andb/2d56e080-7ba6-4f95-9c14-e2d86ae79a1e,Engelina Keizer,1915-09-16,1919-09-16
+https://iisg.amsterdam/id/adb-andb/bc48c8a6-63ed-47d8-be4f-634b4ed25c92,Hendrik Jan Arend Hooning,1909-09-23,1909-09-24
+https://iisg.amsterdam/id/adb-andb/2aa4d225-4ab5-4ee2-9c55-87675695a3c4,Manus Hond,1911-04-28,1911-04-29
+https://iisg.amsterdam/id/adb-andb/f866571d-d1a4-4ca0-85da-b1857535b853,Willem Hooning,1917-01-27,1917-01-29
+https://iisg.amsterdam/id/adb-andb/6e0b9d11-0c03-4413-9b1c-9c366a031254,Albert v.d. Horst,1933-10-07,1933-10-09
+https://iisg.amsterdam/id/adb-andb/6a194b3b-e94f-4fc7-9c72-b24c0bd6d559,Bernardus Kat,1937-11-29,1938-04-27
+https://iisg.amsterdam/id/adb-andb/944f5f7f-0214-4bd4-8b13-a5b64a325918,Eduard James Jurrjens,1914-09-04,1915-08-17
+https://iisg.amsterdam/id/adb-andb/03a30092-4bb5-4e4c-9467-aeb44f5fb168,Abraham Ketellapper,1905-07-15,1909-07-15
+https://iisg.amsterdam/id/adb-andb/8d1cb68d-2c58-48a0-ad6a-08dc87f4ccd1,Johan Bernardus Kat,1940-06-03,1940-10-21
+https://iisg.amsterdam/id/adb-andb/96bc9048-cd20-4a3f-923e-318c1396f4f2,Meyer Klatzer,1910-05-02,1910-05-03
+https://iisg.amsterdam/id/adb-andb/55f5e412-549d-4314-8ea9-c8221f3334b4,Bernardus Hendrik Hogendorp,1935-11-07,1937-04-16
+https://iisg.amsterdam/id/adb-andb/a85a0d9e-0228-4880-bfe7-f6429617d81d,Johannes Isaac Marie Hoogendorp,1917-01-10,1917-01-15
+https://iisg.amsterdam/id/adb-andb/fb5f8592-f5cf-4ffe-ac43-5658deae47b3,Jacob Kaiser,1912-02-29,1913-05-03
+https://iisg.amsterdam/id/adb-andb/8fd5126c-d137-40f2-9b23-8d480429764a,Frederik Andries Kelder,1916-07-08,1916-07-10
+https://iisg.amsterdam/id/adb-andb/f37bc71d-0d6f-4a69-ac57-477a54261fe8,Rosette van der Hoek,1920-03-19,1920-03-22
+https://iisg.amsterdam/id/adb-andb/cf51598c-d92f-41a0-99a2-aad1a7edc13b,Catherina Kleerekoper,1912-02-17,1912-02-20
+https://iisg.amsterdam/id/adb-andb/9746ec28-f9d8-4ef9-a43a-56d664790d98,Bernardus A. Heyst,1914-09-22,1916-07-18
+https://iisg.amsterdam/id/adb-andb/ed7bb3f3-eeee-491e-afcc-9b836aefca01,Maria B. Jasper,1917-12-05,1918-03-12
+https://iisg.amsterdam/id/adb-andb/383e82ca-e143-4645-a8b2-9d41283f8f07,Karel Antoon Bernard Kat,1919-10-06,1919-10-13
+https://iisg.amsterdam/id/adb-andb/a4c81223-580b-4215-85db-9257378d2d6d,Rachel Katwijk,1911-12-28,1912-12-29
+https://iisg.amsterdam/id/adb-andb/59116aef-9f10-4b30-acb1-16c0dad08da9,Jan Hendrik Höhle,1916-07-08,1916-07-10
+https://iisg.amsterdam/id/adb-andb/c71e279a-a185-4de7-b1f8-91ea2e96953c,Salomon Izaaks,1914-06-05,1914-06-06
+https://iisg.amsterdam/id/adb-andb/6ef0d61d-56d1-4965-9cea-1dafb140d118,Johan Adam Kaster,1936-05-08,1936-05-11
+https://iisg.amsterdam/id/adb-andb/5dea04c7-a28f-4291-a481-73be16a6c811,Hendrik Klaasen,1914-08-22,1916-01-04
+https://iisg.amsterdam/id/adb-andb/94e83a35-34d7-45b2-8aa7-4af50839a2b6,Joseph de Jong,1912-08-13,1913-08-13
+https://iisg.amsterdam/id/adb-andb/f83224ba-5168-4612-8ab6-bf76339e3491,Dirk Keune,1919-05-16,1919-05-23
+https://iisg.amsterdam/id/adb-andb/3eda8f9e-3c20-49b6-9bbb-c6ba5b973f81,Pieter Heijnings,1917-09-01,1917-09-04
+https://iisg.amsterdam/id/adb-andb/81383f3e-ffda-4029-8527-71d9366c763c,Gezina Klok,1914-09-04,1919-06-28
+https://iisg.amsterdam/id/adb-andb/ebb7ba64-a720-4586-bd60-54a83e74141b,Godfried de Jong,1908-08-28,1908-08-29
+https://iisg.amsterdam/id/adb-andb/e18e7ae1-ba08-4fea-ba3b-e8462baf6a09,Louis Franciscus Kerstens,1917-12-13,1918-10-28
+https://iisg.amsterdam/id/adb-andb/fcfa2a53-9dd3-4bc5-978a-c43df33de6da,Johan Hendrik van Kesteren,1914-08-15,1915-06-07
+https://iisg.amsterdam/id/adb-andb/f71e7a45-95cc-4258-9b31-fe482a697b29,Hendrik Hoogeweg,1920-10-24,1920-10-26
+https://iisg.amsterdam/id/adb-andb/1a5163c4-8d96-4e9d-999b-422fd41453b5,Meijer Kool,1914-07-25,1914-07-27
+https://iisg.amsterdam/id/adb-andb/58a40f7d-fa7f-4170-8a71-260296ac0898,Rebecca Krant,1909-06-23,1909-07-02
+https://iisg.amsterdam/id/adb-andb/76cc6fc2-5a40-4e7f-a383-b4301f840d7e,Juda Loonstijn,1909-12-17,1909-12-18
+https://iisg.amsterdam/id/adb-andb/f722ece6-c754-4662-992e-015dc7e667fa,Willem Lefeber,1909-12-23,1909-12-24
+https://iisg.amsterdam/id/adb-andb/6f303adb-55e9-4ab7-bd13-0735d024bd03,Jacob Lakmaker,1914-08-20,1917-10-05
+https://iisg.amsterdam/id/adb-andb/ced595b0-88e3-4706-96a8-6306d72772e7,Johan Pieter de Leth,1917-07-27,1917-07-28
+https://iisg.amsterdam/id/adb-andb/cf830904-5ac2-495c-9135-d5ad061fdb23,Elisabeth Lakmaker,1912-01-11,1912-01-12
+https://iisg.amsterdam/id/adb-andb/2dae724d-f0b9-4f3f-9b82-621c4871453d,Abraham Lelie,1917-07-21,1917-07-23
+https://iisg.amsterdam/id/adb-andb/4a072c5d-3048-415a-8943-66b0ba9249a6,Pieter Ludriks,1920-11-16,1920-11-17
+https://iisg.amsterdam/id/adb-andb/be962b50-cb8b-4b8b-a1b1-d960429ee076,Willem Alexander Koppijn,1916-07-08,1916-07-10
+https://iisg.amsterdam/id/adb-andb/16f53296-37ac-4c05-8c31-e3230aee68c0,Geertruida E van Kuik,1919-09-13,1919-12-01
+https://iisg.amsterdam/id/adb-andb/2a0a2c0a-4a65-4808-bb19-de923bf0cd32,Hendrik Johannes Koster,1919-01-17,1919-01-31
+https://iisg.amsterdam/id/adb-andb/be5393cb-e1f4-4cce-b35f-28f5183bb238,Elisabeth van Loggem,1938-10-28,1939-10-28
+https://iisg.amsterdam/id/adb-andb/5d5cfa61-dd7a-462e-b3f2-d07f9d0172e6,Leendert Leuiken,1918-05-17,1918-05-22
+https://iisg.amsterdam/id/adb-andb/23ec8f45-8b9e-4822-97cd-0a5d8717f402,David Leefsma,1916-12-15,1916-12-16
+https://iisg.amsterdam/id/adb-andb/fd3c2959-3068-4cd4-876d-78d162fa0647,Benjamin de Leeuw,1939-01-20,1939-03-06
+https://iisg.amsterdam/id/adb-andb/e6599222-b181-40ab-a145-711a9c8df03b,Jacques Lam,1933-12-01,1933-12-04
+https://iisg.amsterdam/id/adb-andb/e2fd3934-7781-4c05-b3d4-b4eb8eabc9f6,Hendricus J. Hasseling,1911-11-06,1911-11-07
+https://iisg.amsterdam/id/adb-andb/ff53ef8d-c8b4-4a40-9ba5-bae30a298cef,Jacob Levie,1907-04-25,1909-04-27
+https://iisg.amsterdam/id/adb-andb/5b5b0ae0-3533-4fc6-936b-02f9b6622f61,Sara Lisser,1912-08-25,1912-08-26
+https://iisg.amsterdam/id/adb-andb/75250a36-2c64-4a6e-87c7-20b14492762f,Samuel Loopuit,1913-11-10,1913-11-11
+https://iisg.amsterdam/id/adb-andb/1afcfc17-bfed-4fcd-b2d6-f0c3c108807f,Henin Koe,1940-08-14,1940-08-26
+https://iisg.amsterdam/id/adb-andb/ec332276-d37d-402e-af89-9feaa5ca5710,Sara Lap,1913-06-26,1913-06-27
+https://iisg.amsterdam/id/adb-andb/336523fc-366f-4d1e-87bc-b73a5dca70b7,Gerardus Johannes Loohuis,1914-08-22,1915-10-05
+https://iisg.amsterdam/id/adb-andb/d0854478-cfb2-4d8c-8b5f-023361a50be1,Mathilda van Beem,1913-12-28,1913-12-29
+https://iisg.amsterdam/id/adb-andb/0c186d34-836c-48c4-8df7-c2d711084520,Branca van Lochum,1912-09-10,1912-09-11
+https://iisg.amsterdam/id/adb-andb/ec46c34d-a6b4-4a6b-9378-f913fee72d2c,Nicolaas Lamperjee,1914-08-22,1915-03-15
+https://iisg.amsterdam/id/adb-andb/3954cab7-d741-42f4-a304-159800be775c,Sander de Lange,1920-11-01,1920-11-02
+https://iisg.amsterdam/id/adb-andb/08060152-dbf1-4b9d-9724-949a9a39766d,Jan Gerardus van Leeuwen,1919-10-21,1919-11-07
+https://iisg.amsterdam/id/adb-andb/911bb5d3-b890-4943-b2b4-b519328d9472,Jonas de Jongh,1913-07-20,1913-07-23
+https://iisg.amsterdam/id/adb-andb/1b64f7aa-2018-4efa-acfb-785a7e45051e,Marcus Lever,1907-02-08,1910-02-09
+https://iisg.amsterdam/id/adb-andb/902adb55-6e6a-480b-9c87-b531c4a7e59f,Clara Koom,1909-04-05,1909-08-17
+https://iisg.amsterdam/id/adb-andb/12ab0ee9-069d-4353-927e-f788ccac0dd9,Casper Christiaan Maurer,1918-06-15,1918-07-24
+https://iisg.amsterdam/id/adb-andb/16e44d4f-a50a-45a9-ba42-15b924a13dfd,Esther Barber,1913-07-21,1913-07-22
+https://iisg.amsterdam/id/adb-andb/feed6511-6bb0-4f26-b15c-72ebd735d5bf,Herman Reinier Karel Klupper,1916-07-15,1919-01-31
+https://iisg.amsterdam/id/adb-andb/7e697599-3382-436b-8697-4100f2ccada4,Wijnand Kuiper,1920-07-08,1920-07-10
+https://iisg.amsterdam/id/adb-andb/406da127-ef50-4998-84f9-5eaffb05fc90,Jan Petrus Gerardus van Lewe,1914-04-17,1914-04-18
+https://iisg.amsterdam/id/adb-andb/890e95e7-e97b-4449-b466-303c2ac22f41,Pieter Albert Lever,1918-11-09,1918-11-12
+https://iisg.amsterdam/id/adb-andb/0c1d4453-7f22-4d8a-a0e5-3361cc04dbfa,Hendrik van Leeuwen,1919-10-21,1919-11-07
+https://iisg.amsterdam/id/adb-andb/9804f9f4-7d98-4565-a73b-746b03e2368b,Abraham Baune,1917-05-11,1917-10-05
+https://iisg.amsterdam/id/adb-andb/a3d08371-2598-4d0c-a47c-7a511202228b,Mozes van Kollem,1914-10-29,1916-06-20
+https://iisg.amsterdam/id/adb-andb/f48f9421-5593-4507-aeb6-a8b7152dbfd4,Juste Christiaan Lang,1916-09-30,1917-06-12
+https://iisg.amsterdam/id/adb-andb/85ea04c9-d8c6-4ced-a6ad-434756f1084c,Cornelis Kok,1910-03-23,1913-03-23
+https://iisg.amsterdam/id/adb-andb/c29de130-a688-44cf-a9a8-3eac70e03331,Hermanus Hendrik Maas,1907-12-29,1918-02-15
+https://iisg.amsterdam/id/adb-andb/d47a1477-6d12-417b-bafc-4796153fd610,David Cohen de Lara,1904-09-10,1906-09-10
+https://iisg.amsterdam/id/adb-andb/244169ec-4ef4-468d-bf8e-0661a7bacbc9,Joseph van Kollem,1913-06-19,1913-06-20
+https://iisg.amsterdam/id/adb-andb/f8f96978-eea3-4280-bd00-5fbb29cb108d,Cornelis Baan,1914-09-09,1915-11-01
+https://iisg.amsterdam/id/adb-andb/2b0d06ed-006f-4b84-b8af-87d8a2df101f,Asser van Leeuwen,1909-06-21,1909-07-21
+https://iisg.amsterdam/id/adb-andb/7d9ec1e0-e3c1-4e73-aa2c-531390fc62bc,Bernardus Johannes Liscaljet,1919-10-01,1923-10-01
+https://iisg.amsterdam/id/adb-andb/13baf84f-7d34-46d9-835e-8ccf94204c25,Suzanna Leuw,1913-09-09,1913-09-10
+https://iisg.amsterdam/id/adb-andb/441f5894-b7d7-479e-96df-239c0f6ba519,David van Kollem,1912-08-31,1912-09-02
+https://iisg.amsterdam/id/adb-andb/38dda4b1-24ce-4ae1-9958-306d9bc5ed15,Karel Marinus Krop,1916-06-20,1916-06-21
+https://iisg.amsterdam/id/adb-andb/780fb678-20dc-4ab8-a0e2-e5ce75373215,Mozes Koren,1909-12-13,1909-02-13
+https://iisg.amsterdam/id/adb-andb/398c3981-15de-4cae-9d64-3d60fd9ec352,Jacob Kuit,1916-11-11,1917-10-15
+https://iisg.amsterdam/id/adb-andb/ef43a1e5-002e-4702-b8de-781c30eb0588,Barend Linnewiel,1917-05-30,1917-07-03
+https://iisg.amsterdam/id/adb-andb/39153f99-c422-4120-ae02-a0010a5457f3,Nathan Kool,1919-12-10,1919-12-12
+https://iisg.amsterdam/id/adb-andb/d4801882-4f67-41b8-8972-90cacd3d5155,Albertus Loenen,1914-08-18,1915-07-17
+https://iisg.amsterdam/id/adb-andb/58f56b49-ec1b-4322-952c-523d8a59bd99,Maria C. de Kruijff,1913-03-10,1913-03-11
+https://iisg.amsterdam/id/adb-andb/674797cf-bc36-48e8-9a45-b68052584eb6,Hijman Luza,1916-07-22,1916-07-24
+https://iisg.amsterdam/id/adb-andb/76966d2f-e36a-4ede-a991-b80168aaaf6e,Rachel Sara Konijn,1938-12-12,1939-03-20
+https://iisg.amsterdam/id/adb-andb/4f1d2096-53bb-4abb-b103-ad17f9661f6e,Johannes Korver,1910-03-22,1910-03-23
+https://iisg.amsterdam/id/adb-andb/1a331c3e-e3f9-4ba0-a07b-2e7a5c931c46,Leonardus Karel Lugten,1917-10-23,1919-03-21
+https://iisg.amsterdam/id/adb-andb/bf375110-a3de-423c-b2f8-39883093105c,Wijnand Kuiper,1939-09-18,1939-10-23
+https://iisg.amsterdam/id/adb-andb/be8d3a1d-ec03-44aa-8198-3dd17b0a0a86,Antonius H. v.d. Kort,1920-01-10,1920-09-15
+https://iisg.amsterdam/id/adb-andb/35ca2f1d-afb0-464f-a189-f7e609635fd1,Jansje Leuw,1919-05-14,1919-05-15
+https://iisg.amsterdam/id/adb-andb/4fe4f3b7-60ea-4eaa-b2cc-32c24b32dd2a,Johannes Hendrikus Wilhelmus Kraaij,1911-06-09,1911-07-09
+https://iisg.amsterdam/id/adb-andb/1d0c80cc-66d3-4ead-bd92-50b875cc107a,Joseph Konijn,1913-06-21,1913-06-25
+https://iisg.amsterdam/id/adb-andb/225fed98-7dff-4e3e-b325-99f1017f67e1,Isaac de Leeuwe,1914-08-25,1916-07-01
+https://iisg.amsterdam/id/adb-andb/6f9173d4-7950-4d99-9dd4-655cbf9936f4,Johannes Petrus Kok,1914-09-03,1919-09-06
+https://iisg.amsterdam/id/adb-andb/1fb914c9-7bd4-4a21-af98-f5dbc652e3d0,Willem Koster,1906-07-24,1906-07-25
+https://iisg.amsterdam/id/adb-andb/158d7a49-c403-48e4-8d8a-21fdff5487f7,Willem Könz,1910-03-24,1910-03-25
+https://iisg.amsterdam/id/adb-andb/d69077e0-564b-4382-8536-84c126fbab57,Mietje van Kolm,1909-12-31,1910-01-15
+https://iisg.amsterdam/id/adb-andb/849735d5-9dac-47a7-97c1-14bbc42c4c39,Josef Bierman,1910-11-10,1910-11-12
+https://iisg.amsterdam/id/adb-andb/7c3f8e9a-4d52-45d8-8e0a-120be44891d7,Nathan Lisser,1917-02-11,1917-02-12
+https://iisg.amsterdam/id/adb-andb/640978de-7a06-4c69-979d-530da6e8b031,Isaac Lever,1917-05-09,1917-05-11
+https://iisg.amsterdam/id/adb-andb/d8ec92cf-fccd-4069-a91c-21b68e0b0e57,Hartog Lisser,1917-04-28,1917-05-07
+https://iisg.amsterdam/id/adb-andb/6ac0069c-6902-4bc5-a911-82561bfa0fd9,Gerrit Mars,1912-02-16,1912-02-19
+https://iisg.amsterdam/id/adb-andb/69695cf1-f73d-4758-af73-eb8447d37c94,Clara Anna Knaap,1913-07-02,1913-07-04
+https://iisg.amsterdam/id/adb-andb/17a334dd-e78b-48b6-8e38-c1a34254ec75,Nathan van der Linden,1919-05-10,1910-05-11
+https://iisg.amsterdam/id/adb-andb/02f45cd5-eac4-40dc-a8b7-666205826404,Johannes Wilhelmus Maurer,1917-02-03,1917-02-05
+https://iisg.amsterdam/id/adb-andb/50e906c8-eae1-45cd-85e2-297de740f577,Mozes Koster,1917-03-24,1917-09-03
+https://iisg.amsterdam/id/adb-andb/ec3ee581-01c5-479b-a5e9-41fd9f17779a,Paulus Mann,1914-06-04,1914-06-05
+https://iisg.amsterdam/id/adb-andb/1f2df308-bccc-4b18-9a17-d04c70640e2e,Meijer Lisser,1924-03-29,1934-03-29
+https://iisg.amsterdam/id/adb-andb/ee131ae2-660f-469b-95cf-2fbd4099b900,Jacob Koopman,1919-04-21,1909-04-21
+https://iisg.amsterdam/id/adb-andb/743036a7-96f7-4dc8-8100-5846778e068e,Abraham Maarsen,1918-09-26,1918-09-27
+https://iisg.amsterdam/id/adb-andb/df323cb1-6de1-4210-8511-4665704ba064,Rachel Knoek,1920-02-19,1920-02-20
+https://iisg.amsterdam/id/adb-andb/0c3c3838-63a0-41af-ba08-18e567d1bfc1,Barend Konijn,1911-05-19,1911-05-09
+https://iisg.amsterdam/id/adb-andb/22da2853-6cf0-4e53-98a6-d4d9d14b57f8,Jacob de Leeuwe,1914-10-14,1916-02-28
+https://iisg.amsterdam/id/adb-andb/4b7012fd-8f6f-487e-83f4-9c14b02dc6ae,Mina Koopman,1943-01-15,1943-01-25
+https://iisg.amsterdam/id/adb-andb/f20445b4-fdcf-4029-94f6-fb0c69dafc80,Martinus de Lugt,1909-06-17,1909-06-19
+https://iisg.amsterdam/id/adb-andb/0d5e88fa-9772-4bd8-bf30-b18add3cb466,Izaak van Kollem,1909-01-25,1909-08-25
+https://iisg.amsterdam/id/adb-andb/0742c41f-a677-46dc-a5d5-86da15e0f8b4,Samson Koe,1909-06-11,1910-06-26
+https://iisg.amsterdam/id/adb-andb/8151801b-d32c-4056-a496-0505dc89ea77,Jeanette Leuw,1909-09-29,1910-04-26
+https://iisg.amsterdam/id/adb-andb/1e509fe3-47bd-447e-ba2d-0899b3d99589,Christoph Kroonenberg,1916-09-26,1916-09-27
+https://iisg.amsterdam/id/adb-andb/963d7822-226a-42cd-81e0-3925da26099d,Marcus Max Krieker,1938-12-06,1939-01-27
+https://iisg.amsterdam/id/adb-andb/4399080d-b642-42d3-89ce-cb445e9055c6,Mozes Kyzer,1908-08-08,1908-08-15
+https://iisg.amsterdam/id/adb-andb/faa28c25-ae7e-474a-b748-80b18e9461a9,Marie Knoop,1913-07-21,1913-07-22
+https://iisg.amsterdam/id/adb-andb/eeb3e1b1-27e1-449f-a074-2fda2604b5cf,Hartog Lap,1914-09-18,1915-11-19
+https://iisg.amsterdam/id/adb-andb/e24e5238-0c8d-49b3-a792-1d2969ffc555,Elsje van Asdonk,1913-11-10,1913-11-11
+https://iisg.amsterdam/id/adb-andb/4664195d-e3ec-45b5-a5a2-d066587095ee,Flora de Lange,1932-09-21,1932-09-24
+https://iisg.amsterdam/id/adb-andb/91ba2de2-6ef4-479e-958d-0c1bcd561f77,Jacobus Kroese,1916-09-09,1916-09-13
+https://iisg.amsterdam/id/adb-andb/0cdfa71a-919e-4fc1-85c4-af524752affa,Leon Leger,1909-09-27,1909-10-16
+https://iisg.amsterdam/id/adb-andb/0dee913c-9b72-458f-8375-64b68c373617,Simon Mathyse,1919-12-14,1919-12-25
+https://iisg.amsterdam/id/adb-andb/60ac124b-9973-4570-82c0-2e8a92c76e9c,Samuel Lissing,1939-11-01,1939-11-13
+https://iisg.amsterdam/id/adb-andb/42de8e71-a3fd-494d-bbba-a619ee7581a8,Alida M. Lathouwers,1916-08-11,1916-08-12
+https://iisg.amsterdam/id/adb-andb/b71ec219-89da-41a1-a3d5-fd629e5e7d97,Abraham v.d. Linden,1906-10-21,1909-10-23
+https://iisg.amsterdam/id/adb-andb/b9eb75be-1cb1-498d-b8af-c7f2d07685ce,Bernard Lap,1911-11-12,1911-11-13
+https://iisg.amsterdam/id/adb-andb/2c63f223-33c7-4eac-8d32-2a4fb074516b,Morris Melkman,1932-01-27,1932-02-16
+https://iisg.amsterdam/id/adb-andb/68611852-61c9-4025-893f-6d1192e8cda6,Mietje Mok,1911-01-27,1913-01-27
+https://iisg.amsterdam/id/adb-andb/8f1dae90-c3f1-4231-b2a8-664cb1a1d663,Sophia Mendels,1911-10-28,1911-10-30
+https://iisg.amsterdam/id/adb-andb/45b9800b-0b1b-44b2-b0c6-e06cee536c72,Esther Okker,1920-09-21,1920-09-25
+https://iisg.amsterdam/id/adb-andb/4b46a4f3-a97a-4924-aeef-872a58b030ca,Petronella Niederbremer,1912-02-02,1912-02-03
+https://iisg.amsterdam/id/adb-andb/bdd2804c-dc0b-4aec-8e01-4c8b65fbcf97,Johannes H W Meijer,1917-01-16,1917-01-29
+https://iisg.amsterdam/id/adb-andb/ae989337-7ba9-4557-b7e6-3d1c83e06345,Isaac Mouwes,1907-07-30,1907-06-30
+https://iisg.amsterdam/id/adb-andb/41cd4f3c-aaa2-44fa-8bdf-009a473a1256,Jacob van Beetz,1914-10-16,1915-10-30
+https://iisg.amsterdam/id/adb-andb/98fc0825-9d5d-443d-8294-bfc42a8b95b4,Salomon van Aalst,1913-09-03,1913-09-05
+https://iisg.amsterdam/id/adb-andb/567655f3-d922-4424-98f1-95ec1a842a8e,Hijman Beesemer,1930-07-07,1930-08-11
+https://iisg.amsterdam/id/adb-andb/5163401c-bc23-40b1-afc2-c3246878840a,Leendert Overste,1914-06-06,1914-06-08
+https://iisg.amsterdam/id/adb-andb/0581b17c-eda0-4668-95e2-10301ebca48d,Abraham Ossendrijver,1911-06-18,1911-06-19
+https://iisg.amsterdam/id/adb-andb/69e461fd-d367-4edc-a0d8-1e235916120e,Albert Monden,1913-02-05,1913-02-03
+https://iisg.amsterdam/id/adb-andb/ef8fe382-cd12-43f7-afcc-cbeba36ecff9,Samuel Mok,1919-12-12,1919-12-13
+https://iisg.amsterdam/id/adb-andb/c566c20b-8385-4ce7-952f-e5e5ea1ff1e5,Isidore Blik,1918-05-13,1918-05-14
+https://iisg.amsterdam/id/adb-andb/d965bdd8-fcd0-4712-a4c8-9e27237f7b19,Jan Mourits,1919-08-18,1919-08-08
+https://iisg.amsterdam/id/adb-andb/3a8598d1-abbb-48fd-93be-671333937cb3,Isaac Melhado,1910-05-12,1910-05-13
+https://iisg.amsterdam/id/adb-andb/43dd615b-60a9-4773-8d94-756154ef1cf8,Salomon Mendes,1914-08-29,1915-10-04
+https://iisg.amsterdam/id/adb-andb/91a26625-ff95-4004-a35f-304b2304d05c,Samuel Neeter,1910-08-28,1910-08-29
+https://iisg.amsterdam/id/adb-andb/1ee7a3c4-3aa3-4831-b821-39489731a838,Frederik Lamb. Meerhoff,1918-03-16,1918-05-22
+https://iisg.amsterdam/id/adb-andb/0123837c-2c76-4d15-af04-ccea932d05d1,Simon Alexander Menist,1911-04-26,1911-04-29
+https://iisg.amsterdam/id/adb-andb/5b25c9e2-071f-4aed-a5d2-07ba77824b7a,Salomon Nabarro,1917-05-03,1917-02-05
+https://iisg.amsterdam/id/adb-andb/c7b03f65-e29a-40e3-bfbc-ea03f40efc17,Salomon Blitz,1917-01-03,1917-01-04
+https://iisg.amsterdam/id/adb-andb/d88a0bfb-b6ad-4d26-a1c1-823f3b97fd65,Bernard van der Molen,1914-07-07,1914-07-08
+https://iisg.amsterdam/id/adb-andb/7b87519c-943c-469c-a6fb-57b322f1e8c5,Gustaaf Fr. H. Meier,1916-09-30,1917-07-04
+https://iisg.amsterdam/id/adb-andb/f4b33b3c-87ad-4cf5-ba1e-8ad630ad3bbf,Pieter Eelke van Ouwerkerk,1914-07-24,1918-07-16
+https://iisg.amsterdam/id/adb-andb/fa1d1a1b-7734-4e42-850c-c77a394375ea,Leo Metzelaar,1936-10-15,1936-11-02
+https://iisg.amsterdam/id/adb-andb/6dc2c26d-e26c-4040-be98-34f9b3881a18,Leonardus Meier,1916-10-21,1917-12-24
+https://iisg.amsterdam/id/adb-andb/1c2551bb-b546-4457-bef0-c75988c90fd8,Jacob Meijer,1911-09-23,1907-09-23
+https://iisg.amsterdam/id/adb-andb/288cbf6b-6952-4a39-b59e-6ff31a7bc568,Jeannette C.H. Nickel,1909-07-10,1909-08-02
+https://iisg.amsterdam/id/adb-andb/a4bb6d3c-5f85-4fe5-aea9-d2910ce24a59,Meijer Nunes Nabarro,1912-08-20,1912-08-21
+https://iisg.amsterdam/id/adb-andb/428298db-d47e-4e23-8889-9f68c0cbd5c8,Hermanus Julius Cornelis Meinhardt,1916-08-05,1916-08-07
+https://iisg.amsterdam/id/adb-andb/3932e99e-4f6a-4f49-a085-3f0c3bd27caf,Anna Maria Mersman,1914-09-01,1916-07-07
+https://iisg.amsterdam/id/adb-andb/204e7ddd-60c7-4f1f-a604-5f02ea2534c0,Mordechai Nerden,1909-12-30,1909-12-31
+https://iisg.amsterdam/id/adb-andb/87c5bf6e-a949-4fad-9eb0-70a03e618f2c,Wilhelm Ludwig Nollkämper,1909-05-03,1909-05-08
+https://iisg.amsterdam/id/adb-andb/719c3965-0ea0-4812-a6b7-dd562ecdb51e,Isaac Orchudesch,1912-12-22,1912-12-23
+https://iisg.amsterdam/id/adb-andb/1c93ee24-856b-4cdf-bc14-5fe29bff906d,Jacob Monnickendam,1907-10-19,1907-10-12
+https://iisg.amsterdam/id/adb-andb/29836349-7d29-4f50-8cd2-8b2142cc1dac,Abraham Arbeid,1906-09-28,1910-01-26
+https://iisg.amsterdam/id/adb-andb/6961be2a-0c4f-4cfc-b629-2cf32f98a9d0,Johannes Servatius August van der Meijden,1914-10-10,1918-12-30
+https://iisg.amsterdam/id/adb-andb/f46fa8bc-0603-4f32-898b-4b540ad9d8a0,Johannes Albertus Molling,1938-11-14,1938-11-15
+https://iisg.amsterdam/id/adb-andb/e0f6bd15-2bbf-4c6a-95c2-ce0625c1127c,Sara Mouwes,1908-12-22,1908-12-29
+https://iisg.amsterdam/id/adb-andb/350539fd-8ff0-4d48-ac9e-82de3ca4275a,Pieter Mulder,1917-03-30,1917-11-05
+https://iisg.amsterdam/id/adb-andb/21537cdb-3278-4e18-8b8d-491b90c4ec12,Johannes Hendr. Pachter,1909-11-08,1909-11-10
+https://iisg.amsterdam/id/adb-andb/6342e6c8-e4ee-45f7-963b-599b9ba6b93c,Andries Ottens,1912-10-11,1912-10-12
+https://iisg.amsterdam/id/adb-andb/659d1aed-b0d4-43a9-a590-4ea970f7cf20,Johanna Hendrika Wilhelma Meijer,1911-02-24,1911-02-22
+https://iisg.amsterdam/id/adb-andb/8f184970-29d0-4d1a-9874-4aa7ce3b3e9e,Jacob Simon Moscoviter,1916-07-28,1916-07-29
+https://iisg.amsterdam/id/adb-andb/be4d4fef-c773-47fd-aec4-8f66f2209b0f,Philip de Paauw,1909-08-13,1910-01-26
+https://iisg.amsterdam/id/adb-andb/3acc0f4e-0afa-46cd-8668-133278b5f44e,Zacharias Nerden,1914-09-02,1915-01-23
+https://iisg.amsterdam/id/adb-andb/c70e22ed-1396-4764-9198-cd5ec51f3afb,Jacques d' Oliveyra,1923-08-24,1923-08-25
+https://iisg.amsterdam/id/adb-andb/2fe58884-26fa-4804-939b-91de6c39ad67,Jeanette Oesterman,1910-04-18,1910-04-22
+https://iisg.amsterdam/id/adb-andb/ab1c9198-b590-4b51-bfae-d51a9716729c,Jacob de Paauw,1914-07-23,1915-12-24
+https://iisg.amsterdam/id/adb-andb/ef7cbff2-ba96-4832-98f6-9b7ba06472f8,Nico Ockersen,1910-05-09,1910-05-10
+https://iisg.amsterdam/id/adb-andb/44fcfb5b-2c3d-4531-9be8-90417e04e16e,Jacques Mok,1940-07-24,1940-08-19
+https://iisg.amsterdam/id/adb-andb/8d940063-b3fb-4e46-bebf-195478cf0d00,Anton George Otminghuijs,1915-12-22,1918-01-22
+https://iisg.amsterdam/id/adb-andb/91cd3988-ad37-44a5-ba01-99f9dc50e749,Sara Nabarro,1914-09-25,1916-05-12
+https://iisg.amsterdam/id/adb-andb/2506feef-5f95-43aa-9cd0-f23138726365,Annie Natkiel,1937-02-04,1937-02-15
+https://iisg.amsterdam/id/adb-andb/4d0bf2fd-527d-45dd-acf7-74578212a894,Nicolaas van der Noen,1913-07-12,1913-07-14
+https://iisg.amsterdam/id/adb-andb/11b4a86b-fdc0-4cad-ab26-a30cdbba64bf,Abraham Nikkelsberg,1904-03-14,1905-03-14
+https://iisg.amsterdam/id/adb-andb/8ac86649-bd7e-461a-b854-a7d3ce5ba0a6,Jan Jacob Meijer,1918-05-15,1919-02-04
+https://iisg.amsterdam/id/adb-andb/bd5b51d2-e5ab-48a1-9355-da4775e54a52,David Mendes Monteiro,1914-05-21,1914-02-21
+https://iisg.amsterdam/id/adb-andb/e34e7638-1eac-4b0b-83ec-8bd5f35bb31c,Albert Otto,1937-03-08,1937-03-09
+https://iisg.amsterdam/id/adb-andb/0e45b9cb-9722-4f1e-83d5-40fd15f0ad59,Jacob Meijer,1910-04-11,1910-04-12
+https://iisg.amsterdam/id/adb-andb/105332d7-1e74-41c1-9360-1503bb2049ef,Frederik Hendrik Mulder,1919-12-05,1919-12-08
+https://iisg.amsterdam/id/adb-andb/6bb91ec8-7bdd-4f31-a573-3c137245177b,Johannes Fredericus van der Meijden,1940-05-06,1940-06-03
+https://iisg.amsterdam/id/adb-andb/ff98c58e-e11b-4d0f-82ee-6f421c52b411,Hijman Nabarro,1916-09-15,1917-04-06
+https://iisg.amsterdam/id/adb-andb/f6422e41-0a84-40c4-b3d6-bd882b038bc8,Jacob van der Molen,1918-11-17,1918-11-18
+https://iisg.amsterdam/id/adb-andb/3a93cfd3-0539-4d32-9957-8060a648f320,Johannes Berkhout,1910-03-25,1910-04-01
+https://iisg.amsterdam/id/adb-andb/cfe40a38-4f30-4bf8-8a34-21b9c88ae863,Johannis Franciscus Mosman,1918-10-05,1918-10-28
+https://iisg.amsterdam/id/adb-andb/fd17ed94-358d-4a2a-9045-add43a3e7dba,Esther Neeter,1910-08-25,1910-08-26
+https://iisg.amsterdam/id/adb-andb/f9420cb8-b2bb-4ed1-b95d-cf31ba93f837,Siegfried Pakter,1937-08-22,1940-04-15
+https://iisg.amsterdam/id/adb-andb/371ee4f2-c6ff-40d7-ba76-11cf2bd8b612,Esther Ossendrijver,1912-08-09,1912-08-12
+https://iisg.amsterdam/id/adb-andb/541ec58a-4a41-4ba1-8c48-6ed0213a0992,Emanuel Neeter,1909-11-17,1909-11-19
+https://iisg.amsterdam/id/adb-andb/6ef788af-471e-422c-bcb4-592e1b115de3,Willem Mol,1917-10-20,1918-11-30
+https://iisg.amsterdam/id/adb-andb/fb8302c6-5582-40dc-8f15-0d04e59df613,Toosje A. Mooy,1914-08-22,1915-03-09
+https://iisg.amsterdam/id/adb-andb/e3e4d732-4111-4794-853a-b691fc193470,Johannes Hendrikus v.d. Moolen,1914-09-19,1915-06-01
+https://iisg.amsterdam/id/adb-andb/77f61169-d8ff-4242-b243-a634da354515,Wilhelmus Frederikus van Rheenen,1906-03-18,1906-03-19
+https://iisg.amsterdam/id/adb-andb/46a4b98a-7f4c-4fb4-bfae-95e275518431,Coenraad Polak,1937-02-26,1937-03-01
+https://iisg.amsterdam/id/adb-andb/a42fed6c-55e4-43e0-881e-28e64a9a292c,Levie Peekel,1915-12-22,1916-01-05
+https://iisg.amsterdam/id/adb-andb/320b3032-1344-4395-86fc-248b347fc8f7,Johannes Petrus Peyra,1910-05-20,1910-05-21
+https://iisg.amsterdam/id/adb-andb/4c2914d4-75c2-475e-bbe4-cdf6b2a372a7,Philip Pool,1930-06-10,1936-12-11
+https://iisg.amsterdam/id/adb-andb/578cb5dd-244c-48ca-a45c-29d98a90f8c8,Sara Polak,1913-05-14,1913-05-15
+https://iisg.amsterdam/id/adb-andb/76a590e4-53db-4c1d-b577-eca1e59548cd,Marianna Reiss,1913-07-06,1913-07-07
+https://iisg.amsterdam/id/adb-andb/39ba9121-dae6-4aa2-ab20-b09e94726186,Salomon Polak,1915-12-22,1916-01-21
+https://iisg.amsterdam/id/adb-andb/2948c51c-ee62-4591-a734-decca67734d1,Emanuel Polak,1916-10-31,1916-10-21
+https://iisg.amsterdam/id/adb-andb/5d6b3ed8-ca44-43d5-8778-3d63c47ad7f4,Elza Engelina van Praag,1914-02-04,1914-02-05
+https://iisg.amsterdam/id/adb-andb/47465363-2ac8-4cf9-9b0b-aafe3276ef13,Nicolaas Hendricus van der Raaij,1909-12-09,1909-12-10
+https://iisg.amsterdam/id/adb-andb/3d2362b0-d323-4f12-82a1-5aa61e788a51,George Frans Pastor,1939-03-06,1939-03-27
+https://iisg.amsterdam/id/adb-andb/32d139a6-84ed-4913-83c2-0416f48ad7db,Benjamin Philips,1913-03-21,1913-03-22
+https://iisg.amsterdam/id/adb-andb/86dea9a9-998a-463b-932a-9538fade0f19,Mozes Prins,1932-07-18,1932-07-20
+https://iisg.amsterdam/id/adb-andb/a136888b-ab9b-4875-af71-6d366f5c5423,Marietje Polak,1939-03-06,1939-12-16
+https://iisg.amsterdam/id/adb-andb/9a856273-4ef3-4fce-af0f-bab8b1547f9c,Julius Bennink,1916-11-11,1916-11-13
+https://iisg.amsterdam/id/adb-andb/a2708459-bd53-4f99-83b2-30c3bdb0fb56,Ezechiël Pauer,1914-10-12,1915-06-04
+https://iisg.amsterdam/id/adb-andb/424b741a-e656-4996-b5cd-401988d77ce2,Jacob Ritmeester,1911-11-07,1910-11-07
+https://iisg.amsterdam/id/adb-andb/defe7b7d-af5b-48af-96c8-bd4fa3000124,Eliazer Parijs,1912-03-15,1913-03-15
+https://iisg.amsterdam/id/adb-andb/6f70858c-fd10-495f-af92-d141a188b71e,Mozes Pijnappel,1916-09-09,1916-09-11
+https://iisg.amsterdam/id/adb-andb/ce98c40e-5173-4e33-a2b4-ae51fdab3e8d,Mozes Pimentel,1909-01-06,1910-01-07
+https://iisg.amsterdam/id/adb-andb/2f39e3fb-3216-43a1-95dc-de0bd3aedc53,Jacob van Praag,1917-06-09,1917-06-11
+https://iisg.amsterdam/id/adb-andb/c6529cc2-619c-4878-ad19-f2e1314c0864,Hijman Pool,1916-07-29,1916-08-19
+https://iisg.amsterdam/id/adb-andb/33cab64e-ed70-4232-9a6c-9070ac77b9fe,Reinier Cornelis Joseph Pouw,1913-06-19,1913-06-20
+https://iisg.amsterdam/id/adb-andb/ee8c9aec-5ed4-451d-8360-c1fb1d36c8dd,Cornelia Relk,1917-05-21,1917-05-12
+https://iisg.amsterdam/id/adb-andb/7b40a0ce-26b7-4d20-82f5-b6c7f30ed5a1,Alexander Bing,1919-10-24,1919-11-01
+https://iisg.amsterdam/id/adb-andb/81fbfba7-c086-4cf4-a701-db888b20619e,Joseph Reijs,1915-12-01,1919-12-02
+https://iisg.amsterdam/id/adb-andb/2ff57585-f2eb-4155-8263-b2f9f121d907,Willem Altink,1919-05-05,1919-06-21
+https://iisg.amsterdam/id/adb-andb/6dfb605e-67d7-41f5-b428-a929211e1432,Betty Peeper,1938-09-21,0000-02-06
+https://iisg.amsterdam/id/adb-andb/e087bd39-a477-4adf-ac2d-1490e771e1a6,Hendrik v.d. Meyden,1940-05-06,1940-06-03
+https://iisg.amsterdam/id/adb-andb/666d49ec-8c3c-4122-9f02-c1f39b6812e4,Jozef Peper,1936-12-07,1936-12-04
+https://iisg.amsterdam/id/adb-andb/d925f896-f98b-4a27-871e-6a023c5b5623,Nathan Ben Polak,1930-03-22,1930-03-26
+https://iisg.amsterdam/id/adb-andb/a0b9bfad-a3b9-4c3b-ab90-b42222cf5511,Abraham Rabbie,1920-07-07,1920-09-01
+https://iisg.amsterdam/id/adb-andb/63910f8e-2be4-4168-82af-88452818cb9c,Johannes van Raamsdonk,1913-12-01,1913-12-02
+https://iisg.amsterdam/id/adb-andb/b6a7f0a9-c11c-4c54-88d4-83c977db0649,Meijer Polak,1914-11-05,1915-11-17
+https://iisg.amsterdam/id/adb-andb/bf94e46b-4671-4088-96cb-7e361caa4c7f,Josua den Arend,1919-05-15,1919-05-16
+https://iisg.amsterdam/id/adb-andb/e1b6bed1-e83f-489a-bd33-5933eb0c7679,Jacob Presser,1913-12-20,1913-12-23
+https://iisg.amsterdam/id/adb-andb/d39828be-aa33-4d36-b277-dcb92b0c42a2,Hartog van Amerongen,1915-12-22,1916-01-04
+https://iisg.amsterdam/id/adb-andb/a367c7cb-539c-4a9e-909c-d227ef784c30,Celina de Raay,1911-10-11,1911-10-12
+https://iisg.amsterdam/id/adb-andb/d43353f6-9fad-4499-a089-02c4efa517d9,Salomon Presser,1913-04-18,1913-04-19
+https://iisg.amsterdam/id/adb-andb/8646913e-5380-4d45-aede-5f50aa7421a8,Isaac Parsser,1910-05-18,1910-05-19
+https://iisg.amsterdam/id/adb-andb/af5b1254-3863-4d4e-be33-0a600b94d829,Abraham Polak,1910-05-02,1910-05-03
+https://iisg.amsterdam/id/adb-andb/d6f0c878-0bc1-42bf-a4a4-ecc3e74fab60,Abram Posener,1909-09-28,1909-10-04
+https://iisg.amsterdam/id/adb-andb/aab74c46-b4aa-41a7-a764-473f07581332,Henriette Gerarda Pieterse,1917-01-03,1917-02-09
+https://iisg.amsterdam/id/adb-andb/423ab135-e343-47be-9edf-b3b2482f72b9,Samuel Polak,1913-05-23,1913-05-24
+https://iisg.amsterdam/id/adb-andb/8258b10f-8275-4591-a5ba-5ca11ac9ca2a,Bernardus Franciscus Cornelis Peelen,1913-12-11,1913-12-12
+https://iisg.amsterdam/id/adb-andb/69f0d349-b1d5-4707-ab43-6d9396c51ed0,David Polak,1913-04-11,1913-04-12
+https://iisg.amsterdam/id/adb-andb/001f392b-ea78-4959-9ea7-9ca1d4170df8,Bloeme de Raay,1913-08-26,1913-08-27
+https://iisg.amsterdam/id/adb-andb/27e82724-127f-4c5d-a5d2-1771b513669c,Margaretha C. van Raalte,1917-10-20,1917-10-22
+https://iisg.amsterdam/id/adb-andb/7e049a93-1d3c-4a36-baea-bf6c3b024256,Jacob Rimini,1910-06-10,1910-06-11
+https://iisg.amsterdam/id/adb-andb/fba74af3-5a1f-420a-a6d2-4488fbb2ca83,Eliazar Posener,1911-11-28,1912-02-12
+https://iisg.amsterdam/id/adb-andb/d3d5f2d4-3e4b-4452-b149-2c0f464b5ac2,Hartog Porcelein,1906-07-02,1909-04-00
+https://iisg.amsterdam/id/adb-andb/79543c95-67ad-49db-ac43-e60e48ac9627,Jacob Pront,1919-05-05,1919-05-06
+https://iisg.amsterdam/id/adb-andb/d725dc5b-2014-442d-a0d7-3d3dec4bad13,Naatje Pool,1913-05-23,1913-06-04
+https://iisg.amsterdam/id/adb-andb/09babc95-670b-407f-80fd-20c35b5f5c0c,Flora Polak,1914-01-11,1914-01-12
+https://iisg.amsterdam/id/adb-andb/e021b3f9-2263-4545-8f02-80c9a8084bd3,Meijer Polak,1912-12-03,1913-02-19
+https://iisg.amsterdam/id/adb-andb/68b52068-3581-4fce-bceb-af67a562884b,Simon Polak,1933-12-24,1933-12-21
+https://iisg.amsterdam/id/adb-andb/a0a48bf4-1c51-4048-9042-3c5e86e5c80d,Johannes Lambertus Pront,1914-09-07,1915-05-07
+https://iisg.amsterdam/id/adb-andb/ddaa0b5a-1461-453f-87e3-3d7ca8543e8a,Leendert Polak,1914-11-03,1911-11-03
+https://iisg.amsterdam/id/adb-andb/f06901eb-257a-4646-95b6-b894f8cf11af,Marcus Blog,1936-10-31,1936-11-02
+https://iisg.amsterdam/id/adb-andb/3e902e40-cbb4-4664-b78d-7a30340a69d7,Isidore Pinheiro,1939-04-26,1939-06-26
+https://iisg.amsterdam/id/adb-andb/66b8cb0a-9018-41d2-b9a4-aaaf8b68e84a,Rebecca Ritmeester,1939-06-19,1939-10-02
+https://iisg.amsterdam/id/adb-andb/8fa7acab-92e5-402a-a47c-a8fee26494ce,Daniel Hendrikus Passet,1913-12-01,1913-12-02
+https://iisg.amsterdam/id/adb-andb/40ce6b32-a1ae-4882-bdab-b5b4d15fc628,Naatje Pruijm,1914-07-08,1914-07-09
+https://iisg.amsterdam/id/adb-andb/5ded66ed-298e-49bd-a0ed-600b5ed09cbc,Hijman Polak,1910-08-27,1910-10-27
+https://iisg.amsterdam/id/adb-andb/ab159b34-3a32-4115-93d4-cc6eabf8e6b1,Jacob Polak,1909-09-27,1909-09-28
+https://iisg.amsterdam/id/adb-andb/3b1dcc8b-6fce-43b4-a5ee-c77a14252358,Elias Rine,1937-02-23,1937-02-24
+https://iisg.amsterdam/id/adb-andb/02421d04-eaf1-4a7d-ae76-072c2c75f744,Rachel Polak,1910-05-20,1910-05-30
+https://iisg.amsterdam/id/adb-andb/31220b5c-4aee-4349-9644-c0e27c64ba61,Cornelis Hendrikus Robijns,1912-10-18,1912-10-19
+https://iisg.amsterdam/id/adb-andb/4394a859-8b34-4594-b1e5-bd28034513b9,Mirjam Rimini,1912-06-21,1912-07-01
+https://iisg.amsterdam/id/adb-andb/720e8f6f-a516-4026-a755-7d842226107f,Dorothea S. van Raamsdonk,1910-01-27,1912-01-27
+https://iisg.amsterdam/id/adb-andb/01400221-f46a-45c1-b8d2-df80ff434a19,Jean Henri Pootjes,1917-05-12,1917-06-04
+https://iisg.amsterdam/id/adb-andb/6c04d7fc-77d8-43f3-8fe7-523e28467239,Louis Premseler,1931-03-11,1931-03-24
+https://iisg.amsterdam/id/adb-andb/5a2c2bc1-aef0-41de-9331-3d144c37f847,Pieter Anthonie Beek,1910-01-03,1910-01-04
+https://iisg.amsterdam/id/adb-andb/a9ffc914-0160-491e-932d-0978e241b89f,Salomon Peereboom,1909-06-22,1909-01-22
+https://iisg.amsterdam/id/adb-andb/04fc55a0-0a81-4534-a674-f746385fa2fb,Vrouwtje Presser,1909-04-05,1909-05-07
+https://iisg.amsterdam/id/adb-andb/283e5293-dc4d-454f-9b01-940e154b769a,Hendrik Pruimboom,1916-09-28,1917-07-23
+https://iisg.amsterdam/id/adb-andb/016e3bef-7375-4953-b672-f9b9997e688b,Salomon Posener,1914-09-07,1915-03-13
+https://iisg.amsterdam/id/adb-andb/47cfa8da-cc0e-48e6-9503-fd28fef6d0bb,David Rebi,1906-09-21,1906-09-22
+https://iisg.amsterdam/id/adb-andb/a717c8d8-099c-4e21-9677-d086ba3e3554,Isidore Polak,1909-01-02,1909-04-03
+https://iisg.amsterdam/id/adb-andb/dd778ac1-c560-46e4-87d8-f62f4308cab6,Maria Peelen,1913-04-02,1913-04-04
+https://iisg.amsterdam/id/adb-andb/56c3f99c-04a9-4589-9c4f-a7b78cb090da,Dirk van Rietschoten,1914-10-10,1920-02-11
+https://iisg.amsterdam/id/adb-andb/0586486b-770a-469b-9a55-3948c0b34c8f,Levie van Praag,1909-11-12,1909-11-23
+https://iisg.amsterdam/id/adb-andb/621c062b-2c67-428f-8e4c-556c70e92329,Frederik Rabbie,1915-12-22,1916-01-28
+https://iisg.amsterdam/id/adb-andb/d07e57a5-e721-4436-b9ad-b8d174af6849,Abraham Polak,1919-11-17,1919-12-03
+https://iisg.amsterdam/id/adb-andb/330987c0-a911-4174-b40a-c48b936dd4a2,Elisabeth Riene,1920-10-02,1920-10-06
+https://iisg.amsterdam/id/adb-andb/9d3089f6-1695-4bc9-b55f-119e280ff973,Johannes Petrus Antonius Pols,1920-04-08,1921-11-23
+https://iisg.amsterdam/id/adb-andb/1afe2916-db84-4a27-b6b4-2396eafdc156,Dirk Posno,1914-10-10,1915-07-19
+https://iisg.amsterdam/id/adb-andb/f1f218e2-b923-4064-ba2a-f02d68885ad1,Albertha Maria Cath. Posno,1915-00-00,1920-06-16
+https://iisg.amsterdam/id/adb-andb/069f1b09-8ad9-46cd-9192-356033ed7e5e,Femmie Presser,1914-09-02,1915-10-16
+https://iisg.amsterdam/id/adb-andb/ee3a5952-3a4b-462d-9312-d52ac18e0f64,Hartog Pimentel,1914-10-16,1915-10-16
+https://iisg.amsterdam/id/adb-andb/4b83c08b-7b26-4064-8e72-3d4b3e5fd65e,Paulus Philips,1916-09-26,1916-10-11
+https://iisg.amsterdam/id/adb-andb/108834ce-5087-4878-a644-ec7df476041f,David Polak,1916-03-29,1916-11-29
+https://iisg.amsterdam/id/adb-andb/5e286e35-4417-4f30-8c99-6d1734746383,Marinus Petersen,1920-02-06,1920-02-10
+https://iisg.amsterdam/id/adb-andb/1858ac73-811d-47ba-932f-9c445b70cbea,Willem Frederik Philips,1909-01-17,1909-12-17
+https://iisg.amsterdam/id/adb-andb/28f32ed2-d01c-4656-8378-6d2d8500456f,Hijman Pool,1904-02-02,1907-02-02
+https://iisg.amsterdam/id/adb-andb/9d79d804-37f7-4af8-bb18-45f824d85c26,Johannes Pootjes,1914-09-26,1916-01-28
+https://iisg.amsterdam/id/adb-andb/075cba5e-7f6e-4460-935b-eb1cc44c3601,Eduard Polak,1913-05-23,1913-05-27
+https://iisg.amsterdam/id/adb-andb/d1a2871b-8ba6-4272-b0d1-e1048a015daa,Alida Reindorp,1916-07-15,1916-07-19
+https://iisg.amsterdam/id/adb-andb/f449fed3-20dd-4012-a668-545f090d66f2,Frederika Parsser,1939-05-01,1939-05-15
+https://iisg.amsterdam/id/adb-andb/b96869e3-dc8d-4951-b205-91041042facd,Bertha Pijnappel,1912-04-27,1912-10-05
+https://iisg.amsterdam/id/adb-andb/93f16de0-bba9-4f75-b573-9e2371c7da09,Louis Premselaar,1911-11-06,1911-11-07
+https://iisg.amsterdam/id/adb-andb/2678a135-f7cc-482b-b038-a00ab5572b03,Meijer Slier,1909-11-02,1909-11-08
+https://iisg.amsterdam/id/adb-andb/ec1f9dac-05ac-4e22-94a4-071bd69bd58a,Arend Smit,1931-03-28,1934-03-23
+https://iisg.amsterdam/id/adb-andb/c6b7d1f6-4619-49af-b2ca-91c14e244798,Simon Coenraad de Ruiter,1912-05-23,1912-05-24
+https://iisg.amsterdam/id/adb-andb/4c2c37d6-f07b-44ce-bbd9-65b7e31440a5,Salomon Schoutenvoerder,1906-06-06,1907-10-15
+https://iisg.amsterdam/id/adb-andb/f6489e3f-bafe-4e95-864f-12aa8392e8ed,Levie Roe,1906-12-17,1906-09-17
+https://iisg.amsterdam/id/adb-andb/b6f4fdc8-6dbd-4f3e-84b5-7c8082f7f819,Mozes Rood,1920-05-02,1920-05-03
+https://iisg.amsterdam/id/adb-andb/3629b6ba-b4c0-49ec-b8fa-fea1fca776e7,Andries Roelofs,1910-03-15,1910-03-16
+https://iisg.amsterdam/id/adb-andb/253e2aa3-0dc5-4db0-9ee4-88a927a869b1,Mozes Sarfaty,1913-10-22,1913-10-23
+https://iisg.amsterdam/id/adb-andb/89f7a5f4-d580-4444-9c19-d35169979f52,Cornelia Schuit,1912-01-05,1912-01-06
+https://iisg.amsterdam/id/adb-andb/79ce0c2c-e2c4-4a92-9a96-ed1bfbeb8379,Aäron Salomons,1914-08-27,1914-11-30
+https://iisg.amsterdam/id/adb-andb/8bbb9adb-c695-46da-8e4b-d7016e97f459,Bernard Romijn,1933-03-25,1939-06-06
+https://iisg.amsterdam/id/adb-andb/6e95ea08-1e5a-4479-be40-3498477d6d3b,Eduard Sjouwerman,1917-02-04,1917-02-19
+https://iisg.amsterdam/id/adb-andb/0e0648cd-cf87-4bda-b660-80355b32ae87,Catharina Blitz,1914-09-05,1914-10-05
+https://iisg.amsterdam/id/adb-andb/9f481d73-4c95-4e99-aed3-6521929198fa,Marianna Barend,1919-12-19,1919-12-22
+https://iisg.amsterdam/id/adb-andb/561fc35c-f097-4bf1-b512-d100ed181e92,Alexander Sealtiel,1912-10-02,1912-10-04
+https://iisg.amsterdam/id/adb-andb/8530e8e4-5818-41da-897d-3deeee364b1f,Louis Schenkkan,1906-08-11,1906-10-11
+https://iisg.amsterdam/id/adb-andb/ea527685-5a9c-4dc0-a781-607c6a9a9b2f,Hendrika Elisabeth Seur,1912-07-05,1912-07-08
+https://iisg.amsterdam/id/adb-andb/2900626e-c97d-478f-ba43-cb83b891e9d7,Pieter Corn. v.d. Smagh,1934-05-07,1936-06-08
+https://iisg.amsterdam/id/adb-andb/fc5d5c3a-affd-48c4-b122-ec7c7dbeb6ca,Betje Slomper,1913-01-28,1913-01-29
+https://iisg.amsterdam/id/adb-andb/43539835-5740-4c91-96e0-9307709034d8,Abraham Assou,1914-09-02,1919-09-02
+https://iisg.amsterdam/id/adb-andb/9634bf33-3a40-48d1-9893-40ddaa5420e2,Seliena Park,1916-09-15,1916-09-16
+https://iisg.amsterdam/id/adb-andb/31bc1d73-4533-4629-9758-08296347129e,Isaac Smit,1917-01-20,1918-11-15
+https://iisg.amsterdam/id/adb-andb/08584a70-b099-4e88-9662-13dbefdb1ba4,Abraham Altenberg,1909-09-20,1909-10-04
+https://iisg.amsterdam/id/adb-andb/f0647775-fe4a-4070-9b56-190ec1376046,Gerardus Hermanus Johannes Sluijter,1919-07-24,1919-07-23
+https://iisg.amsterdam/id/adb-andb/ba309fd4-8eee-40a8-ab01-602cd831bf71,Benjamin Rodrigues Garcia,1912-08-16,1912-08-17
+https://iisg.amsterdam/id/adb-andb/fc5f0996-b62f-459a-9a59-8d28526dbf3e,Leonard Smit,1912-02-15,1912-02-16
+https://iisg.amsterdam/id/adb-andb/a4a86866-8c87-497b-9ceb-7f7a579d2d6b,Max Salomons,1939-08-14,1939-08-21
+https://iisg.amsterdam/id/adb-andb/1f76ecf5-7d05-45a2-8e2d-445b61af2bf4,Johan Casper Siebenlist,1914-09-22,1916-01-11
+https://iisg.amsterdam/id/adb-andb/a3f5dfd3-9b34-4d29-bdab-58242e7dbfca,Theodorus Schrimpf,1920-06-26,1920-08-16
+https://iisg.amsterdam/id/adb-andb/66ca1c01-2bea-4e96-85ef-8ee87f7d29e7,Jacques Schenkkan,1937-02-10,1937-02-11
+https://iisg.amsterdam/id/adb-andb/13152ccc-5659-47d2-9431-8dcbb907ee68,Calman Scheffer,1914-10-16,1915-11-30
+https://iisg.amsterdam/id/adb-andb/116c3bfd-2f10-4347-a171-a6e513919c7b,Jozeph Slier,1910-01-07,1910-01-10
+https://iisg.amsterdam/id/adb-andb/0e5d40af-3db7-4e82-9efb-931dc5125cff,Abondius F.J. Ronchetti,1906-11-04,1906-11-05
+https://iisg.amsterdam/id/adb-andb/d090bad2-40a2-4a0e-8356-d0ed83ae0482,Hartog M. Schuitenvoerder,1906-02-14,1906-02-17
+https://iisg.amsterdam/id/adb-andb/0c56ed87-9a6d-48f5-93e8-69acce450714,Louis Schuitevoerder,1909-11-12,1909-11-13
+https://iisg.amsterdam/id/adb-andb/6def3469-eafb-4249-a22a-be504a13d7f2,Abraham Rood - 31,1919-12-25,1919-12-29
+https://iisg.amsterdam/id/adb-andb/687d1edf-e060-490c-9fbc-0216b5d6e6b3,Mozes Barend,1909-12-30,1910-01-03
+https://iisg.amsterdam/id/adb-andb/2d0f9f8b-3108-49fb-bf91-e9bad54d95a2,Elisabeth Wilhelmina Christina Rohde,1912-08-20,1912-08-21
+https://iisg.amsterdam/id/adb-andb/ccbb13dc-5a03-4a03-9026-81960654796e,Herman Salomon,1917-02-04,1917-02-05
+https://iisg.amsterdam/id/adb-andb/2e9b9bdd-8259-4190-b9e3-6002a833c9c9,Catharina Wilhelmina Serno,1913-11-06,1913-11-07
+https://iisg.amsterdam/id/adb-andb/c10e644b-e4f5-45dc-becb-f66524275345,Levie Smit,1907-10-26,1907-12-18
+https://iisg.amsterdam/id/adb-andb/eadf599d-6284-43a4-af26-727a80f3e64e,Mietje Sammes,1909-10-08,1909-10-23
+https://iisg.amsterdam/id/adb-andb/f7bec959-63ab-4623-9de0-e82d86b2ef43,Cornelis Wilhelmus Rijmers,1940-08-22,1940-10-07
+https://iisg.amsterdam/id/adb-andb/8885652d-5ae8-454f-9856-b49158461688,Alexander Salomon,1912-05-06,1912-05-08
+https://iisg.amsterdam/id/adb-andb/1a891d76-6dff-438f-b690-a1fdf531126c,Elisabeth Sarphatie,1913-10-15,1913-10-16
+https://iisg.amsterdam/id/adb-andb/8fb4d81b-42d5-4c0d-9164-ae737f5a0b99,Willem George Smit,1914-08-22,1915-11-30
+https://iisg.amsterdam/id/adb-andb/bda73991-3130-4066-a2f1-0caf9071a33c,Emanuel Sajet,1913-07-12,1913-07-14
+https://iisg.amsterdam/id/adb-andb/ffe69d92-57f0-4575-afaa-f053c74c10ed,Maurits Rootveldt,1919-09-12,1919-09-13
+https://iisg.amsterdam/id/adb-andb/19d9e6e3-dde9-452f-b7af-de67c6c937fb,Barend Sluis,1940-05-06,1940-06-10
+https://iisg.amsterdam/id/adb-andb/c303180c-5342-4af9-ad65-ef9bccd1681e,Hyman Abraham Roodenburg,1909-12-18,1909-12-31
+https://iisg.amsterdam/id/adb-andb/b50b4318-af9a-4ab8-b9a0-dc1182f48c1f,Hartog Sacksionie,1940-11-00,1942-01-12
+https://iisg.amsterdam/id/adb-andb/88645305-40c2-44bd-89ec-0f85271a3c9e,Louis Sjouwerman,1910-05-04,1910-05-07
+https://iisg.amsterdam/id/adb-andb/e9a97e7d-7f58-438a-b8d1-1e3e0933cf6d,Johanna Wilhelmina Smit,1914-04-29,1914-04-30
+https://iisg.amsterdam/id/adb-andb/e831e38e-c1d3-41f0-8305-cfc66abb2a24,Maurits Schoolmeester,1912-08-20,1912-04-21
+https://iisg.amsterdam/id/adb-andb/d4bbb048-421e-4154-a921-5c2fa06892e4,Joseph Roeg,1932-07-15,1932-07-19
+https://iisg.amsterdam/id/adb-andb/bfffe2f5-36d5-4a31-934b-dbd8e7e6125e,Gerardus E. de Ruiter,1914-08-00,1915-05-04
+https://iisg.amsterdam/id/adb-andb/c3804c37-34f1-44f1-9108-c541e3b46883,Salomon de Rood,1917-07-27,1917-07-28
+https://iisg.amsterdam/id/adb-andb/8ec651cf-545c-421f-87d9-f70246854a5c,Hendrik Anton Schulein,1937-01-19,1937-01-25
+https://iisg.amsterdam/id/adb-andb/035e02d9-2b5e-4c8f-be0d-4916d8b9ba88,Johannes Bernardus Schoos,1929-05-13,1929-05-17
+https://iisg.amsterdam/id/adb-andb/7d4638bf-9f3e-4acd-98f7-b7ef559ba40e,Cornelis Segaar,1912-05-29,1912-05-31
+https://iisg.amsterdam/id/adb-andb/175ca478-d3a6-4645-b899-10a003e54e6e,Maurits Rodriques Cohen,1918-10-18,1918-10-19
+https://iisg.amsterdam/id/adb-andb/b210cc8c-0c33-4faf-92ee-ab6d21fd78f7,Lea Schaap,1908-11-20,1909-01-20
+https://iisg.amsterdam/id/adb-andb/23dcc1a3-391c-4a94-b292-6538be1db2a3,Hijman Smalhout,1910-01-12,1910-01-14
+https://iisg.amsterdam/id/adb-andb/58a3824a-745e-4597-8b60-fa4a3d20757b,Johanna Gerdina Hendrika Alida Everdina Smit,1913-12-09,1913-12-10
+https://iisg.amsterdam/id/adb-andb/cc24553d-5a35-4e8c-bace-2858843119fa,Johannes M. Fr. van Rooij,1912-11-06,1912-11-07
+https://iisg.amsterdam/id/adb-andb/430f1f65-e2e4-4864-8e59-e831db812a1b,Philip Schrijver,1916-06-27,1916-07-27
+https://iisg.amsterdam/id/adb-andb/71866527-cd77-44bf-b3e1-482248f48fa3,Samuel Abram,1917-01-10,1917-01-12
+https://iisg.amsterdam/id/adb-andb/cc02dc4e-0142-44f3-af48-c9e02633b653,Sara Roodenburg,1913-03-25,1913-03-26
+https://iisg.amsterdam/id/adb-andb/2cfe4a19-ec8f-42f4-b2a6-83e3f2690d6b,Johanna Jacoba Sloot,1920-09-20,1920-09-21
+https://iisg.amsterdam/id/adb-andb/62fd84fb-4635-453b-8e35-c4c0f5d30df9,David Vieyra,1930-07-15,1930-09-20
+https://iisg.amsterdam/id/adb-andb/1ae48968-ce00-4cc0-9c95-29211dc6760a,Hendrik Verweij,1910-10-12,1912-10-12
+https://iisg.amsterdam/id/adb-andb/77fa1577-3362-495f-94db-732ceb557c77,Abraham Swaap,1924-01-25,1925-01-25
+https://iisg.amsterdam/id/adb-andb/810e2cb8-e56b-4c07-9051-f903cf712788,Frederik Bernardus Söhne,1936-12-11,1936-12-14
+https://iisg.amsterdam/id/adb-andb/7385b5f5-76fa-4633-bd22-fe6e8664d4e6,Sophie Trompetter,1912-12-30,1912-08-30
+https://iisg.amsterdam/id/adb-andb/4ca28487-c8ce-40ec-acde-8540dc9da9b9,Maria Jacob Herman Beek,1914-06-30,1914-07-01
+https://iisg.amsterdam/id/adb-andb/c3782f0c-4e96-46ad-8d43-777bfea47fe6,Arnold Blitz,1916-12-23,1919-02-15
+https://iisg.amsterdam/id/adb-andb/f10ba80b-12b2-49e4-b28f-a3e073854773,Rebecca Veerman,1910-10-20,1910-10-21
+https://iisg.amsterdam/id/adb-andb/b5a739d5-27b2-4fac-b7a2-7e74cad2c7f9,Bernardus Antonius van Tilburg,1910-03-04,1910-03-07
+https://iisg.amsterdam/id/adb-andb/ab54a24b-918e-443e-82e3-8c9ab66756d1,Isaac Trompetter,1915-12-21,1916-01-08
+https://iisg.amsterdam/id/adb-andb/81d5f00f-3743-4730-9156-52e60c36770b,Jan Cornelis Tiest,1910-05-11,1912-05-11
+https://iisg.amsterdam/id/adb-andb/3dc9c2b9-6a19-4890-b2d8-59610a4a8605,Wilhelmus Johannes Gerardus Veerman,1915-11-04,1915-11-08
+https://iisg.amsterdam/id/adb-andb/7543564c-c964-4d69-a5b1-15b322be82ce,Jacob Martinus Swagerman,1908-09-19,1908-09-16
+https://iisg.amsterdam/id/adb-andb/1eb6f690-233d-417b-bd52-2c592acb6df1,Gerrit van der Velde,1914-10-09,1918-11-12
+https://iisg.amsterdam/id/adb-andb/a7fa828b-7159-43ae-a1ed-5caf7f763f0d,Isaac Sternefeld,1913-05-23,1913-06-27
+https://iisg.amsterdam/id/adb-andb/21a20594-05c5-4054-b149-4d0713f70f20,Suze Berlyn,1920-10-12,1920-10-13
+https://iisg.amsterdam/id/adb-andb/d5ba8135-8ccc-4f04-ad51-10dd2ae116d9,Salomon Theeboom,1913-10-15,1913-10-16
+https://iisg.amsterdam/id/adb-andb/a9114f92-2c2b-4352-a2fe-8baee4a7d3f5,Aaltje Speyer,1920-10-02,1920-10-06
+https://iisg.amsterdam/id/adb-andb/47269c6d-8d38-4e77-9d8d-bcfafcfe43e2,Hermanus Johannes Vahrmeijer,1911-08-04,1911-08-14
+https://iisg.amsterdam/id/adb-andb/d470bcd8-7fdb-4d96-9316-776dffa93c95,Eliazer Michel Speelman,1914-10-06,1915-05-07
+https://iisg.amsterdam/id/adb-andb/307d7826-1c56-4e24-abd4-08f1a0f8dbac,Jonas Stork,1914-10-30,1919-06-20
+https://iisg.amsterdam/id/adb-andb/3b745967-441d-41b7-a85c-414c6e2e0ad1,Eliazar Blog,1907-08-13,1909-08-13
+https://iisg.amsterdam/id/adb-andb/f66374c2-64c0-4dbc-aa6c-ccc8fda51d2a,Simon Verduin,1909-09-30,1909-08-30
+https://iisg.amsterdam/id/adb-andb/f94bdf8b-789d-4504-b85d-109b9e9568df,Benjamin Urbach,1913-11-10,1913-11-11
+https://iisg.amsterdam/id/adb-andb/9bb8c55d-31af-4464-ac57-b2154d951941,Salomon L. Fas,1914-08-18,1915-11-23
+https://iisg.amsterdam/id/adb-andb/dec3ee4f-a281-4389-bcab-f2d89b4ef10f,Lena Stodel,1920-10-29,1920-10-30
+https://iisg.amsterdam/id/adb-andb/7aec139d-3fbb-4f43-8d31-feaa5e83b6b9,Jacob Joseph Tas,1914-03-12,1914-03-13
+https://iisg.amsterdam/id/adb-andb/04d7590f-718b-40de-b611-c9173094e688,Henriette Veerejong,1920-03-17,1920-03-19
+https://iisg.amsterdam/id/adb-andb/1c7da151-5701-46ea-860c-956ff496e1a9,Sara Valencia,1913-05-12,1913-05-00
+https://iisg.amsterdam/id/adb-andb/c7a7b542-2efb-4536-bc9e-022183793ebe,Helena Swaap,1913-11-10,1913-11-11
+https://iisg.amsterdam/id/adb-andb/7837a1bf-3dc3-498e-95d8-27f648c73b04,Willempje P. van Schijndel,1938-09-19,1938-09-30
+https://iisg.amsterdam/id/adb-andb/da183b04-c623-4064-8296-3d24b15b337b,Willem Touber,1918-10-12,1918-10-14
+https://iisg.amsterdam/id/adb-andb/aed9704d-700a-4c91-9aa6-92ab0379fcfd,Jacobus Johannes Spits,1914-03-13,1914-03-14
+https://iisg.amsterdam/id/adb-andb/cafa49b0-f490-443f-9e03-93c9d0ad4bca,Mozes Berclou,1909-07-10,1909-06-10
+https://iisg.amsterdam/id/adb-andb/6f10dc40-ee40-44bc-accb-fce29402e435,George Frederik Uriot,1907-10-20,1907-10-29
+https://iisg.amsterdam/id/adb-andb/8b237801-d362-4919-b732-2aa72890f4ec,Christiaan Evert Snabilié,1914-10-16,1915-10-12
+https://iisg.amsterdam/id/adb-andb/54cdd0f4-7723-4cb3-8d7d-7112a5c82f89,Jansje Cohen,1920-10-07,1920-11-05
+https://iisg.amsterdam/id/adb-andb/3198432a-08c4-4054-9ab0-56f33070aa29,Louis Tas,1940-04-17,1940-04-29
+https://iisg.amsterdam/id/adb-andb/5b41cedc-2f40-438d-83c4-9372dd76d516,Izak Tak,1916-09-15,1917-01-22
+https://iisg.amsterdam/id/adb-andb/bf2a0f15-6185-4592-9355-387f1897b0e9,Wilhelmus Nicolaas Snijders,1920-02-27,1920-03-09
+https://iisg.amsterdam/id/adb-andb/02bf4211-96c4-4e0f-bad7-8c6114c7a706,Joan Charles Bouter,1913-06-19,1913-06-20
+https://iisg.amsterdam/id/adb-andb/6800168f-4c7e-4368-901d-35af62964cb6,Jan Jacobus Ferdinant Lundert Vente,1916-07-08,1916-07-10
+https://iisg.amsterdam/id/adb-andb/cd9a044f-61b2-4afc-9ecb-f9a1e1f53da6,Johannes M. Steenhagen,1912-06-22,1912-07-22
+https://iisg.amsterdam/id/adb-andb/580a37ca-8906-4953-a35e-b92a8d6ac8bf,Christiaan L.Th. de Soet,1914-09-19,1915-03-26
+https://iisg.amsterdam/id/adb-andb/fad58459-fb63-44eb-aed2-f37835eacdd1,Meijer Swaab,1910-04-19,1910-04-20
+https://iisg.amsterdam/id/adb-andb/5fb4a0a2-b2c3-4cc9-a8da-e6bb038c17fd,Karel Thijssens,1916-06-02,1916-06-05
+https://iisg.amsterdam/id/adb-andb/87c9f665-d7d4-4ac7-a640-3ca96132cbbb,Volkerdina Timman,1935-06-14,1935-06-19
+https://iisg.amsterdam/id/adb-andb/0d82171e-90c1-488c-bfb7-712d723fc67b,Philip Toorenberg,1914-10-14,1915-04-29
+https://iisg.amsterdam/id/adb-andb/a86630ea-9904-4c71-b5fe-268fbceaedc1,Max Verdoner,1929-11-25,1930-01-07
+https://iisg.amsterdam/id/adb-andb/82eb2516-7fe8-4459-936a-3a9633ffd90d,Sara Theeboom,1909-02-15,1909-03-01
+https://iisg.amsterdam/id/adb-andb/dcca0c66-06af-46f9-9266-8726af8816d8,Abraham van Staveren,1913-03-10,1913-03-11
+https://iisg.amsterdam/id/adb-andb/e8a712fc-ec90-4f89-94c9-33b17c25a721,Laurens Spel,1921-09-11,1921-09-12
+https://iisg.amsterdam/id/adb-andb/e6e8887f-ae4d-468c-81b2-db709f7f9e52,Mozes Verdoner,1910-06-21,1910-06-22
+https://iisg.amsterdam/id/adb-andb/c7f805a3-3acb-44a6-a23e-98ebea1a55f8,Jacques Vetter,1937-07-01,1937-09-20
+https://iisg.amsterdam/id/adb-andb/c0bb1b34-2659-4fb4-b4cf-6099b677f175,Louis Streep,1917-11-03,1919-01-11
+https://iisg.amsterdam/id/adb-andb/2bc96aeb-b811-4537-a763-871c70d3fca0,Marcus Sturhoofd,1909-09-27,1909-10-16
+https://iisg.amsterdam/id/adb-andb/63984958-06da-4e33-ab2f-908573758ebb,Albertus Hermanus Stuster,1917-02-28,1917-03-01
+https://iisg.amsterdam/id/adb-andb/3ce9865b-d076-4036-8de4-107d69aa84ef,Levie Tulp,1917-03-10,1918-10-03
+https://iisg.amsterdam/id/adb-andb/d142b677-2055-4417-bc01-41ea654de2f9,Johannes Maria Bruijnse,1919-06-21,1919-05-21
+https://iisg.amsterdam/id/adb-andb/74cb6058-f6a5-4a9e-a99e-66a5dd0a71a2,Catharina E. van der Veen,1913-09-09,1913-09-10
+https://iisg.amsterdam/id/adb-andb/319dc60e-6acd-41a7-b751-d5378663fe7b,Jeanette Swaab,1912-03-22,1912-03-23
+https://iisg.amsterdam/id/adb-andb/a40e48b5-859a-4eec-a0ef-2804141fef47,Jeannette Uittenboogaard,1912-09-28,1912-09-30
+https://iisg.amsterdam/id/adb-andb/e28723d5-6a58-4007-8a0d-11397e0914af,Philip Turk,1908-09-21,1909-09-21
+https://iisg.amsterdam/id/adb-andb/82e2bf58-5f1d-4d0f-9238-b634f959fb83,Johannes Wilhelmus Hermanus Terwee,1912-10-29,1912-10-30
+https://iisg.amsterdam/id/adb-andb/e2fa3237-41c1-481c-be0e-4f95da7556a7,Simon Vieyra,1919-05-07,1919-08-18
+https://iisg.amsterdam/id/adb-andb/5601c433-1941-4b8f-98e0-ec836ff2347d,Jonas Soester,1909-09-24,1909-09-16
+https://iisg.amsterdam/id/adb-andb/7b9d1c2f-aff1-4364-81aa-fbbe6d8fa6ac,Wilhelm Hendrik Adriaan Sprenger,1920-01-12,1920-01-16
+https://iisg.amsterdam/id/adb-andb/40ace2d9-107d-4ce0-9639-cd9ee7a8c6e6,Johan Frederik Sorgdrager,1919-10-01,1919-10-03
+https://iisg.amsterdam/id/adb-andb/95edcb8f-687a-41df-acca-07044ab46ae6,Albertus Hendrik ter Veen,1909-11-05,1911-11-10
+https://iisg.amsterdam/id/adb-andb/011f24ee-4b17-4df9-92f8-96ad8c269809,Jonas Veffer - 20,1910-04-21,1910-04-22
+https://iisg.amsterdam/id/adb-andb/eed6aa5a-eb15-4b59-a155-1855eb706add,Johannes Christoffers,1916-07-22,1916-07-24
+https://iisg.amsterdam/id/adb-andb/478885ca-f21d-44e1-9b22-591f56f8d857,Johannes van der Valk,1914-09-08,1917-02-01
+https://iisg.amsterdam/id/adb-andb/0cd3b59c-a4ad-45fa-81bc-97a947d6aebb,Isaac van de Velde,1939-04-24,1940-01-29
+https://iisg.amsterdam/id/adb-andb/1f0d7cd7-73d6-40f5-a813-92ea0fef47d9,Marcus Swart,1909-06-22,1909-06-28
+https://iisg.amsterdam/id/adb-andb/8b3b615b-19dc-4278-b6e5-e657ac1dfefc,Cornelis Verweij,1914-10-24,1919-03-04
+https://iisg.amsterdam/id/adb-andb/9b777156-e693-469b-9340-ea84644e4795,Jacob Blik,1921-03-31,1921-04-15
+https://iisg.amsterdam/id/adb-andb/0de64b29-6e82-4bfe-91ff-450ad5a88db2,Johanna Chr_a Vegting,1914-08-22,1919-11-05
+https://iisg.amsterdam/id/adb-andb/9cf345fd-d527-4c82-bded-f1fda3348254,Jacob Speijer,1911-11-12,1911-11-13
+https://iisg.amsterdam/id/adb-andb/d41ff76f-e250-4beb-92c7-e6b6eefecc74,Joël van Sijes,1912-08-20,1912-08-21
+https://iisg.amsterdam/id/adb-andb/41f887d0-d68d-481b-a8ca-10d35f5d2dc0,Charlotte Veffer,1940-02-05,1940-02-02
+https://iisg.amsterdam/id/adb-andb/7d618c73-07a2-41d4-b234-7f74481c6445,Christiaan Vegting,1912-03-02,1912-03-04
+https://iisg.amsterdam/id/adb-andb/4de485d1-043c-477c-acb7-5f10f3c17ac2,Max Booleman,1940-03-07,1940-03-04
+https://iisg.amsterdam/id/adb-andb/3d6d3b56-5a24-479f-afee-7016b2cf2206,Salomon Turfreyer,1917-02-03,1917-02-05
+https://iisg.amsterdam/id/adb-andb/febf8a3d-6b98-4112-bb9f-abf82f9b81d5,Aäron Berklou,1909-11-11,1909-11-12
+https://iisg.amsterdam/id/adb-andb/8174d492-2f09-4f4d-82f0-13d75441662f,Joël Stouwer,1914-06-25,1914-06-27
+https://iisg.amsterdam/id/adb-andb/a9221eda-2362-4c11-b4f5-45b167304ba8,Willem Vonk,1914-07-06,1914-06-06
+https://iisg.amsterdam/id/adb-andb/4ae90919-af8d-45c7-8bb1-f445a982529e,Samuel Wagenaar,1919-10-15,1919-10-17
+https://iisg.amsterdam/id/adb-andb/cfa9f5cc-9c9b-4d1b-a579-c133993bba35,Bregje Wagenhuizen,1913-12-28,1913-12-29
+https://iisg.amsterdam/id/adb-andb/ad99047b-1b84-4205-9cc2-4afb2aae5f9d,Nathan Blom,1917-12-12,1917-12-14
+https://iisg.amsterdam/id/adb-andb/1280ed63-7d62-4a0c-ac12-fcb009de3b09,Rebecca Vos,1911-11-17,1911-11-18
+https://iisg.amsterdam/id/adb-andb/f0281ed8-4940-471c-a507-111c9620e769,Meijer Wurms,1917-12-28,1917-12-29
+https://iisg.amsterdam/id/adb-andb/91eaa48f-2d5c-45f1-af59-ffee3b4d1218,Hartog Bokkie,1909-10-01,1909-10-16
+https://iisg.amsterdam/id/adb-andb/9cbc9c29-621e-496c-8eb3-348156bafe86,Louis Hendrik Zegwaard,1912-03-28,1912-03-29
+https://iisg.amsterdam/id/adb-andb/743ea4fe-76b6-4465-8fb1-2ba0f89e76cc,Marcus de Vries,1913-12-06,1912-12-06
+https://iisg.amsterdam/id/adb-andb/6cece5d2-f264-43f2-9eb0-82b63d0d9c33,Jacqueline Boas,1913-10-22,1913-10-23
+https://iisg.amsterdam/id/adb-andb/7ce30f5a-789d-4eeb-92ec-631154aeae4e,Henri Wessel,1914-09-04,1915-02-08
+https://iisg.amsterdam/id/adb-andb/ee610f01-63a1-4262-bf9f-de07e3d11557,Frederik Volker,1913-01-15,1913-10-01
+https://iisg.amsterdam/id/adb-andb/85c0b5a7-8dde-4084-ac12-ea3f9ceb2047,Schoontje Vogel,1909-02-25,1909-02-23
+https://iisg.amsterdam/id/adb-andb/94763d42-22f7-4e8c-9aff-5bc18b441949,Hendrik Johan. Vink,1914-10-03,1914-10-12
+https://iisg.amsterdam/id/adb-andb/c9e5457b-a9b8-4477-a81a-ecaf0ca2c31a,Laurens Dirk de Vries,1909-12-17,1909-12-21
+https://iisg.amsterdam/id/adb-andb/e84a4750-835f-4b7e-9630-bd56ddefcb85,Martinus Johannes Bouquet,1937-01-28,1937-02-01
+https://iisg.amsterdam/id/adb-andb/a6c41c6d-bc61-4a28-a166-24a364814d7b,Jonas Walvis,1909-12-23,1909-12-24
+https://iisg.amsterdam/id/adb-andb/e75bab0c-1c10-406e-a0d3-f220d14ebf4a,Jan Visser,1914-07-18,1914-07-00
+https://iisg.amsterdam/id/adb-andb/2df9bcf8-1d94-43dd-a0bf-d5d4499a28d1,Sara Walg,1912-01-05,1912-01-06
+https://iisg.amsterdam/id/adb-andb/383257c4-aaff-44b2-9701-02ebe8ce37b5,Willem Zellerhof,1908-07-26,1908-07-29
+https://iisg.amsterdam/id/adb-andb/e4d40992-b7cb-485d-b4b3-0956c46de6e9,Aron Worms,1917-03-10,1917-03-12
+https://iisg.amsterdam/id/adb-andb/911274c8-5b28-46f2-b11c-96db10ff3e37,Frederik Alexander Brinkmeijer,1934-03-10,1934-03-13
+https://iisg.amsterdam/id/adb-andb/42ec61d6-f61c-4721-8e8a-17cdfea3d6dc,Jacob v.d. Woude,1914-11-05,1919-09-09
+https://iisg.amsterdam/id/adb-andb/b81bb649-2342-4af3-aaef-f1d821d0ea17,Pinas Walg,1910-11-10,1910-11-11
+https://iisg.amsterdam/id/adb-andb/5c55e020-cce2-409a-918d-7a4245244ae5,Sietze Zeinstra,1913-10-22,1913-10-23
+https://iisg.amsterdam/id/adb-andb/5655902a-bb9f-408a-8771-71c49c446696,Sophia Wijnschenk,1939-10-11,1939-11-20
+https://iisg.amsterdam/id/adb-andb/3b048034-e694-4df2-93cd-a0bc24b49f18,Willem Nathan Wertheim,1917-04-25,1919-04-14
+https://iisg.amsterdam/id/adb-andb/69c30171-1dbe-403c-8d29-ca58c901ab44,Jan Pieter Walters,1912-06-08,1912-06-10
+https://iisg.amsterdam/id/adb-andb/d8b88af8-2fc7-49b8-8953-f162aa632791,Adriana Petr_a de Vries,1914-05-07,1914-05-08
+https://iisg.amsterdam/id/adb-andb/17099cfa-8c1b-47aa-9cfd-95cbcca6a78c,Joël Trompetter,1936-03-09,1926-03-09
+https://iisg.amsterdam/id/adb-andb/08e5fac0-3cd9-4fb7-80e3-b0e67b6162e6,Benjamin Wagenhuizen,1913-05-10,1913-05-13
+https://iisg.amsterdam/id/adb-andb/63c97eb8-d3c8-4954-a7f7-b1515eb28887,Mozes IJzerman,1910-08-29,1910-08-30
+https://iisg.amsterdam/id/adb-andb/8a299db5-4eac-4b28-80fc-1b166e7e85de,Karel Witteboon,1917-02-04,1918-08-14
+https://iisg.amsterdam/id/adb-andb/5714dac1-9ff4-4326-9fd6-842340c09a28,Cosman Vos,1910-11-16,1910-11-17
+https://iisg.amsterdam/id/adb-andb/3d101a14-b350-4b50-9f80-1b7ec5ac9249,Barend Vos,1910-05-04,1910-05-06
+https://iisg.amsterdam/id/adb-andb/a5a8b7ec-9768-4d92-98d5-9ebcca267a76,Johannes Jacobus Aloysius de Vries,1916-07-08,1916-07-10
+https://iisg.amsterdam/id/adb-andb/506af70f-0a5e-4ccb-a07b-9af4cacd5bf2,Maria Wilh_a Völker,1917-06-09,1917-06-11
+https://iisg.amsterdam/id/adb-andb/6797cee6-3c15-4d77-9808-a4c15b39db93,Rozette Henny Vorst,1939-10-02,1939-10-20
+https://iisg.amsterdam/id/adb-andb/278e7ab1-ad98-45f2-a3ea-17dc9790a533,Dora Wessel,1911-12-29,1912-01-13
+https://iisg.amsterdam/id/adb-andb/bc9e4884-ba42-4cb5-9fce-a4d14564d7e8,Gerardus Jacobus Marie v.d. Woert,1909-11-05,1909-11-08
+https://iisg.amsterdam/id/adb-andb/fe37c54b-cfc7-4d4c-b0e3-c0c0faa37f52,Johannes Wilhelmus Wessels,1914-08-25,1914-10-08
+https://iisg.amsterdam/id/adb-andb/00a7e6dd-882c-4574-b7e7-ab305cc58ec9,Johannes Visser,1906-11-13,1911-11-13
+https://iisg.amsterdam/id/adb-andb/8f0416c1-76b2-48ed-9846-d46b7c75066d,Noach Wurms,1909-10-17,1909-11-01
+https://iisg.amsterdam/id/adb-andb/cdccef38-40c2-4469-b4aa-718e096fdb5a,Roelof Wijbrandts,1911-11-01,1911-11-02
+https://iisg.amsterdam/id/adb-andb/36037cb6-6954-41a1-a8ee-25aba72d107c,Henriette Vos,1914-10-01,1919-05-19
+https://iisg.amsterdam/id/adb-andb/88943294-d6a4-4134-bb7f-25c77dd7ae59,Nardus de Vries,1913-07-07,1913-06-07
+https://iisg.amsterdam/id/adb-andb/f7c3818a-0052-4cbb-8740-cc494ede068a,Hermanus Bernardus Richard van Tilburg,1914-09-20,1916-07-03
+https://iisg.amsterdam/id/adb-andb/6c88ec60-312c-4a28-a51d-9c3b38c28064,Hendrikus Petrus van der Velde,1920-04-13,1920-04-19
+https://iisg.amsterdam/id/adb-andb/5d3fe0ad-178f-42b9-bf00-0bea050edeec,Jacoba Wijgh,1913-03-10,1913-03-11
+https://iisg.amsterdam/id/adb-andb/d2ec0bf5-3ddb-46c5-8ad4-24c2404654d3,Eliazer Vogel,1905-02-19,1905-12-19
+https://iisg.amsterdam/id/adb-andb/ed8f6dce-6abf-4e92-84f1-e7dfbadad2c4,Alexander van Wezel,1910-04-01,1910-04-04
+https://iisg.amsterdam/id/adb-andb/859e0a73-180f-46c4-bb5f-de8d483753be,Max Werkendam,1938-09-13,1939-03-21
+https://iisg.amsterdam/id/adb-andb/d196e748-d420-4989-ab6e-0388c23ce8df,Izak Werkendam,1914-09-20,1915-11-20
+https://iisg.amsterdam/id/adb-andb/97cbc91f-ad0b-4827-a49e-61669b6e3c09,Franciscus Wessels,1917-08-04,1917-08-06
+https://iisg.amsterdam/id/adb-andb/cccabc0e-a862-4157-a2b5-85ba84a69718,Petrus Wilhelmus Zegwaard,1909-09-28,1909-09-30
+https://iisg.amsterdam/id/adb-andb/61f40fee-6c9a-4a14-9ba4-e4f643103fbd,Sipora Wertheim,1913-10-02,1913-10-03
+https://iisg.amsterdam/id/adb-andb/d1919b82-e38e-4cc4-93e3-85fff2681301,Joseph Asscher,1910-12-20,1911-01-17
+https://iisg.amsterdam/id/adb-andb/5956da94-9217-416e-bb7d-ca7b495ce4d0,Willem Carel de Vries,1914-07-25,1914-07-27
+https://iisg.amsterdam/id/adb-andb/4a0b5092-0035-4e79-80c8-ca9c35e11400,Levie Louis Vos,1916-10-03,1916-10-04
+https://iisg.amsterdam/id/adb-andb/4f0bb8ca-0b80-4bd2-8492-58f4501c84c2,Maria Hendrika Elisabeth Vos,1912-06-04,1912-06-05
+https://iisg.amsterdam/id/adb-andb/e0c782a4-5c07-416d-9ab1-0a8afc75614c,Maurits de Vries,1909-11-25,1909-11-27
+https://iisg.amsterdam/id/adb-andb/072e3a07-de7b-41e8-b913-8c02d147fe7f,Isidore Wachtel,1938-05-31,1939-01-02
+https://iisg.amsterdam/id/adb-andb/61108362-c11b-4982-806f-5ea681f8c9fe,Abraham de Vries,1913-07-25,1913-08-08
+https://iisg.amsterdam/id/adb-andb/7d431fe5-4e63-43d3-8875-7770e679d3f0,Maurits de Wilde,1909-10-01,1909-10-16
+https://iisg.amsterdam/id/adb-andb/3b80e7ef-a498-438a-91d3-130e54394114,Hartog Walvis,1909-12-13,1909-02-13
+https://iisg.amsterdam/id/adb-andb/1cab4135-3ba0-4844-83da-000c9dcc7d0f,Albertus Johannes Vos,1910-04-04,1910-04-05
+https://iisg.amsterdam/id/adb-andb/7b04030c-14ca-4259-83e5-89b9aadf9243,Johannes Jacobus Wijnberg,1916-07-08,1916-07-10
+https://iisg.amsterdam/id/adb-andb/a957dc47-9527-49a7-8bc3-5db124872daa,Antje Weijde,1909-04-21,1909-08-21
+https://iisg.amsterdam/id/adb-andb/4703a44f-65cb-46af-8881-665bccf292e1,Johannes P. Vlietman,1916-10-14,1918-10-07
+https://iisg.amsterdam/id/adb-andb/18e7e33e-4771-4660-9a6d-1bf4212a47ae,Meijer van West,1916-07-21,1916-07-22
+https://iisg.amsterdam/id/adb-andb/af32ebfd-79a1-4792-afa8-9bc275cc9b72,Jacob Worms,1914-08-25,1915-05-03
+https://iisg.amsterdam/id/adb-andb/c7e87d6d-ed02-492f-ad0d-01317f7a43b7,Joseph N. Wins,1914-09-20,1918-07-10
+https://iisg.amsterdam/id/adb-andb/f99a21ba-ac3f-4a67-9d72-2f30feb92c00,Samuel Zamford,1907-06-25,1907-06-26
+https://iisg.amsterdam/id/adb-andb/8173e503-c81e-4e0e-9fcb-efc567cfc323,Cornelis Wiebosch,1920-05-07,1922-10-23
+https://iisg.amsterdam/id/adb-andb/c5d9cb27-1cc9-493f-8801-c1704f15139d,Clara Wins,1912-09-02,1912-09-05
+https://iisg.amsterdam/id/adb-andb/595db29e-ea3c-4d3f-8c5d-beef377d41ff,Marcus Wolff,1912-09-25,1912-09-26
+https://iisg.amsterdam/id/adb-andb/9c83621d-7627-43a0-91f8-63fa9ed05f2c,Everdina Elizabeth Voogel,1912-09-28,1912-09-30
+https://iisg.amsterdam/id/adb-andb/b60c0af8-d1d5-4099-ae11-7c7f8304929c,Nicolaas Jan Wilders,1920-03-12,1920-03-20
+https://iisg.amsterdam/id/adb-andb/f00d6599-ebe7-44bd-8d02-b785d9e9b875,Meier Woudhuyzen,1907-04-24,1907-07-24
+https://iisg.amsterdam/id/adb-andb/bf38c3ef-57e0-47fd-853d-f0622c91e67a,Leendert Wurms,1919-10-15,1919-10-20
+https://iisg.amsterdam/id/adb-andb/5eb49424-bb78-4269-aac6-af4a5137db83,Joachim Zurel,1911-03-17,1911-03-18
+https://iisg.amsterdam/id/adb-andb/0dde0dd4-2456-424c-9439-5d6d5c0606b6,Keetje Zwartverwer,1912-09-20,1912-09-00
+https://iisg.amsterdam/id/adb-andb/03532cff-20f4-492f-878b-fc7857375c9a,Calman Bruinvels,1917-02-04,1917-02-05
+https://iisg.amsterdam/id/adb-andb/932559db-8954-42fd-872a-108d1d5612a4,Nicolaas Cornelis Zylstra,1909-11-13,1909-11-15
+https://iisg.amsterdam/id/adb-andb/ae96cdba-fdc2-4c66-a741-78f816ba12d7,Ezechiel Zwart,1910-07-26,1910-08-26
+https://iisg.amsterdam/id/adb-andb/cfae257b-bcbd-4267-888e-764c5281da28,Jacob Zwaaf,1914-11-05,1918-03-26
+https://iisg.amsterdam/id/adb-andb/5d5d6538-b1e8-432d-87d4-a71cc1752b51,Jansje la Croix,1909-10-06,1909-10-09
+https://iisg.amsterdam/id/adb-andb/77b10079-0e68-48b2-9d0d-1810acd6e433,Marinus Egbert Zwaneveld,1939-10-10,1939-10-20
+https://iisg.amsterdam/id/adb-andb/7a16d80e-44ce-4869-be01-94b98ebff865,Alexander Coppenhagen,1909-12-09,1909-12-10
+https://iisg.amsterdam/id/adb-andb/86c3640b-af9f-4f90-bf7c-8a0336f5cd36,Jacob de Zwarte,1914-08-20,1915-04-13
+https://iisg.amsterdam/id/adb-andb/c78b4b6f-bc1a-4c42-a225-c60029f565aa,Jules Boas,1917-02-11,1917-02-12
+https://iisg.amsterdam/id/adb-andb/56cdd9e7-78b7-44f2-8165-46ef028b93ed,Maurits Aronson,1920-09-04,1920-09-08
+https://iisg.amsterdam/id/adb-andb/4b4d95ed-f7fc-4af5-b8d4-95dc7b53be3a,Jacob Busnach,1917-02-23,1917-02-24
+https://iisg.amsterdam/id/adb-andb/dc26fda0-41b3-4d7f-b82b-6d8ccb06efcd,Jacques Abrahams,1916-08-16,1917-07-02
+https://iisg.amsterdam/id/adb-andb/77d47120-361a-4e56-a13b-6a8c238aa0c1,Hendrikus Johannes Gijsbertus Cramer,1916-11-25,1916-01-25
+https://iisg.amsterdam/id/adb-andb/fe8540af-0b34-4ed7-af7d-0eef72c41943,Levie Cohen,1914-09-12,1919-10-01
+https://iisg.amsterdam/id/adb-andb/6a60689c-6b41-4b79-9a5e-35107d2cea51,Rebecca Appelboom,1917-10-02,1917-10-03
+https://iisg.amsterdam/id/adb-andb/4c5f3b8d-cc44-4f41-9473-459efce702b1,Hijman Canes,1906-12-21,1906-12-22
+https://iisg.amsterdam/id/adb-andb/60d74302-5d4b-4910-bf48-b9f9fad4267c,Abraham Cohen,1912-04-26,1912-04-27
+https://iisg.amsterdam/id/adb-andb/1b3efc50-bd60-4a26-b7a6-60ecfee17701,Bertha Buijs,1938-11-00,1939-11-27
+https://iisg.amsterdam/id/adb-andb/d4f42b7c-71c9-42aa-a89f-54e87062d3de,Johannes Jacobus Brakel,1940-01-31,1940-04-31
+https://iisg.amsterdam/id/adb-andb/5958d8bc-85b7-4036-9ed8-61f56270fa77,Hijman Cozijn,1909-07-06,1916-04-04
+https://iisg.amsterdam/id/adb-andb/f0f99f39-8ca5-4c42-b06c-5770316b39ca,Gerrit Brand,1917-12-05,1918-01-02
+https://iisg.amsterdam/id/adb-andb/eeaa8320-668c-454b-8b26-b6290b0729ad,Simon d' Ancona,1915-12-22,1916-01-25
+https://iisg.amsterdam/id/adb-andb/05094230-a293-4575-b567-2474fdebc6b3,Achilles Petrus van den Berg,1912-05-28,1915-05-03
+https://iisg.amsterdam/id/adb-andb/01bc74a2-bcf5-40ca-a67d-d02fbe6672e9,Salomon Bronkhorst,1914-08-19,1915-12-20
+https://iisg.amsterdam/id/adb-andb/846e49c1-031a-43ed-b486-1d1d0dcfe281,Simon Zwaap,1908-11-24,1908-11-20
+https://iisg.amsterdam/id/adb-andb/258b38ed-1a3b-4a29-8ed8-b0c9977401fc,Teunis Jan Johannes van de Bunt,1939-10-30,1940-01-25
+https://iisg.amsterdam/id/adb-andb/ab4f0c65-7c02-425d-bfcc-558f7a31c2ef,Philip Bril,1908-11-28,1909-06-21
+https://iisg.amsterdam/id/adb-andb/5239ddfa-e0f3-4497-8a82-d68be77de089,Jeanette de Zwarte,1935-11-23,1939-03-13
+https://iisg.amsterdam/id/adb-andb/0107e833-0a69-4b37-838c-8a555f488a3b,Isaac v.d. Berg,1917-07-06,1917-07-07
+https://iisg.amsterdam/id/adb-andb/219208e7-2c80-4db9-beff-3fa273250939,Christiaan Jacobus Blok,1919-11-19,1919-11-21
+https://iisg.amsterdam/id/adb-andb/9e5ddaea-d98e-448b-b213-ee333e8fa788,Veronica Bonnettemaker,1910-02-11,1910-02-14
+https://iisg.amsterdam/id/adb-andb/118f63c0-e49b-4cc8-b988-1d3f595ab725,Joël Blom,1907-01-30,1907-01-31
+https://iisg.amsterdam/id/adb-andb/eaf9625a-9c14-4332-ae6f-8791134902bb,Johan Bouquet,1915-12-22,1916-01-04
+https://iisg.amsterdam/id/adb-andb/18454eac-86e9-4cdf-9ef2-529eb6eab4a4,Emanuel Abram,1939-07-24,1939-08-14
+https://iisg.amsterdam/id/adb-andb/81d4c0bd-c795-4248-8b9b-fe02a35240b3,Gerard Binger,1939-05-09,1939-08-17
+https://iisg.amsterdam/id/adb-andb/2eda2059-78c9-46f6-bd69-a31d5c9c501a,Hendrik Blickman,1906-07-20,1906-07-21
+https://iisg.amsterdam/id/adb-andb/1fb77f20-6b0d-4d06-84ee-11b919c11ca5,Tobias Biallostersky,1939-06-08,1939-03-07
+https://iisg.amsterdam/id/adb-andb/30629312-d1d6-4f81-9421-4c7f1654f466,Mozes Cohen,1913-05-30,1916-03-20
+https://iisg.amsterdam/id/adb-andb/1104ff18-8a82-4c7f-921e-bb3ff8b2efe2,Bernardus Hendricus Nicolaas Cornelisse,1917-02-11,1917-02-12
+https://iisg.amsterdam/id/adb-andb/67caa28d-cbd3-4783-b749-6d702b9ad61c,Alida Wilhelmina Cornelia Berendsen,1912-09-07,1912-09-09
+https://iisg.amsterdam/id/adb-andb/8973b6af-be5b-4f76-893a-df6e3a5a9171,Johannes Jacobus Christiani,1924-06-03,1924-07-03
+https://iisg.amsterdam/id/adb-andb/b90acd6c-c19b-4682-9497-e60da2682f62,Carolina Cosman,1916-08-11,1916-08-12

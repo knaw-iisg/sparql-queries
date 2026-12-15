@@ -55,8 +55,8 @@ into any SPARQL store. `lippe-sample-geo.rq` reads from the graph
 load the sample under that name, or remove the `GRAPH` clause. The RDF files in the deposits are Turtle,
 although their names end in `.nt`.
 
-The data is also to be loaded into LDMax, under the IISG organisation, so that its
-`https://iisg.amsterdam/vocab/data/lippe/` IRIs keep resolving.
+The data is not served live. Its `https://iisg.amsterdam/vocab/data/lippe/` IRIs
+are to be brought in line with the IISG URI strategy first.
 
 ## Known issues
 

@@ -1,0 +1,20 @@
+#+ summary: union-names
+#+ description: Get a count of the Union and section memberships
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/union-names/5
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 5
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2022-09-25T01:00:04.016Z
+prefix org: <http://www.w3.org/ns/org#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+
+select (str(?unionName0) as ?unionName) (count(distinct ?person) as ?n) {
+  ?person org:hasMembership/org:organization/rdfs:label ?unionName0.
+  filter(lang(?unionName0)='' || langmatches(lang(?unionName0),'nl'))
+}
+order by desc(?n)

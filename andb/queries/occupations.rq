@@ -1,0 +1,19 @@
+#+ summary: occupations
+#+ description: occupations
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/andb/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/occupations/3
+# druid-dataset: andb/andb
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-01-15T09:54:15.953Z
+# druid-story: andb/querying-andb
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+select ?occupation (count(?s) as ?n) {
+  ?s vocab:occupation/rdfs:label ?occupation.
+}
+group by ?occupation
+order by desc(?n)

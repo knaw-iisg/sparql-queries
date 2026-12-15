@@ -34,5 +34,5 @@ is deposited separately, in the same collection: *CShapes as Linked Data
 (https://doi.org/10.34894/ICPLZG). To run these two queries, load both
 deposits. The current CShapes version is at https://icr.ethz.ch/data/cshapes/.
 
-The data has `https://iisg.amsterdam/clio/` IRIs, and is to be loaded into
-LDMax, under the IISG organisation, so that they keep resolving.
+The data has `https://iisg.amsterdam/clio/` IRIs. It is not served live; it is
+kept in the deposits above.

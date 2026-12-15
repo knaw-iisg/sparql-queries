@@ -1,0 +1,639 @@
+placeName,n
+Amsterdam,20082
+Antwerpen,2322
+Borgerhout,1105
+Berchem,777
+Hilversum,670
+Deurne,587
+Watergraafsmeer,426
+Den Haag,190
+Boom,168
+Zandvoort,166
+Haarlem,157
+Scheveningen,152
+Bussum,146
+Laren,142
+Lier,141
+Schoten,126
+Turnhout,125
+Merksem,120
+Sloten,104
+Herentals,97
+Bergen op Zoom,96
+Sint-Niklaas,95
+Brasschaat,91
+Naarden,84
+Wilrijk,84
+Berlaar,78
+Mechelen,76
+Rotterdam,74
+Alkmaar,73
+Amersfoort,70
+Mortsel,70
+Tilburg,68
+Temse,68
+Laren (N.H.),67
+Den Helder,66
+Delft,64
+Uithoorn,63
+Kaatsheuvel,62
+Wijnegem,62
+Sloten (N.H.),60
+bij Haarlem,59
+Daarsen,58
+Drecht,58
+Drunen,58
+Gennep,58
+IJzermonde,58
+Kerkrade,58
+Riel (N.B.),58
+Vlasakkers bij Amersfoort,58
+fort bij Uithoorn,58
+Kontich,56
+Brussel,56
+Diksmuide,56
+Assebroek,51
+Amstelveen,49
+Anderlecht,48
+Wommelgem,48
+Sint-Truiden,47
+Utrecht,44
+Nieuwer-Amstel,43
+Hoboken,43
+Niel,41
+Kessel,40
+Vorselaar,40
+Duffel,40
+Ekeren,39
+Geel,33
+Egmond aan Zee,32
+Willebroek,32
+Essen,31
+Nijlen,29
+Jette,29
+Nederokkerzeel,29
+Herenthout,29
+Diemen,27
+Edegem,27
+Brugge,27
+Schaarbeek,26
+Boechout,26
+Molenbeek,26
+Grobbendonk,26
+Sint-Lenaarts,26
+Blaricum,25
+Hove,25
+Zaandam,24
+Schilde,24
+Broechem,23
+Heist-op-den-Berg,23
+Baarn,22
+Tienen,22
+Breda,21
+Kalmthout,21
+Ranst,21
+Gent,20
+Arendonk,20
+Emblem,20
+Schoten (Haarlem),19
+Hoog Laren,19
+Bornem,18
+Lokeren,18
+Rijkevorsel,18
+Pulle,18
+Bloemendaal,16
+Borsbeek,16
+Hemiksem,15
+Keiem,15
+Poederlee,15
+Puurs,15
+Vilvoorde,14
+Sint-Gillis,14
+Houthulst,14
+Beersel,13
+Ruisbroek,13
+Ieper,13
+Diest,13
+Rozendaal,12
+Itegem,12
+Kapellen,12
+Ganshoren,12
+Zeist,11
+Tuindorp Oostzaan,11
+Walem,11
+Klein-Willebroek,11
+Morkhoven,11
+Onze-Lieve-Vrouw (Tielt),10
+Booischot,10
+Aalsmeer,9
+Bergen (N.H.),9
+Heemstede,9
+Sint-Kruis,9
+Zele,9
+Vorst,9
+Merkem,9
+IJmuiden,8
+Oostzaan,8
+Buitenveldert,8
+Apeldoorn,8
+Leiden,8
+Bennekom,8
+Kessel-Lo,8
+Ukkel,8
+Oelegem,8
+Leuven,8
+Rumst,8
+Koningshooikt,8
+Stuivekenskerke,8
+Kortrijk-Dutsel,8
+Nieuwerkerken,8
+Huizen,7
+Wormerveer,7
+Purmerend,7
+Soestdijk,7
+Doorn,7
+Laken,7
+Westmalle,7
+Oostkamp,7
+Aalst,7
+Olen,7
+Hallaar,7
+Bouwel,7
+Sint-Andries,7
+Halle,7
+Landsmeer,6
+Aerdenhout,6
+Deventer,6
+Arnhem,6
+Beverwijk,6
+Nieuwendam,6
+Aartselaar,6
+Sint-Michiels,6
+Klerken,6
+Sint-Amandsberg,6
+Sint-Genesius-Rode,6
+Beernem,6
+Weesp,5
+onbekend,5
+Ede,5
+Soest,5
+Groningen,5
+Hellendoorn,5
+Eernegem,5
+Oude God (Mortsel),5
+Grimbergen,5
+Rupelmonde,5
+Wuustwezel,5
+Linden,5
+Puurs-Kalfort,5
+Wespelaar,5
+Etterbeek,5
+Melsbroek,5
+Zottegem,5
+Dendermonde,5
+Vremde,5
+Santpoort,4
+Weesperkarspel,4
+Princenhage (Breda),4
+Londen,4
+Muiderberg,4
+Halfweg,4
+Maarseveen,4
+Zwammerdam,4
+Berlijn,4
+Haarlemmermeer,4
+Hilvarenbeek,4
+Stabroek,4
+Zarren,4
+Oude God,4
+Sint-Joost-ten-Node,4
+Reet,4
+Sint-Jans-Molenbeek,4
+Lint,4
+Waarloos,4
+Beveren-Waas,4
+Sint-Kruis-Brugge,4
+Teteringen,3
+Abcoude,3
+Nijmegen,3
+Badhoevedorp,3
+Ouderkerk aan de Amstel,3
+Leek (Groningen),3
+Castricum,3
+Vijfhuizen,3
+Muiden,3
+Velp,3
+Leeuwarden,3
+Harderwijk,3
+Overveen,3
+Putte (N.B.),3
+Wassenaar,3
+Buiksloot,3
+Hoorn,3
+Tuindorp Nieuwendam,3
+Heiloo,3
+Zwijndrecht,3
+Burcht,3
+Sint-Lamberts-Woluwe,3
+Sint-Gillis-Waas,3
+Vosselaar,3
+Brecht,3
+Sint-Job-in-'t-Goor,3
+Roeselare,3
+Oostmalle,3
+Zichem,3
+Bevel,3
+Halmaal,3
+Neder-Over-Heembeek,3
+Sint-Agatha-Berchem,3
+Sint-Pieters-Leeuw,3
+Sint-Antonius (Zoersel),3
+Izegem,3
+Oevel,3
+Linkebeek,3
+Kallo,3
+Sint-Gillis-Dendermonde,3
+Attenhoven,3
+Schelle,3
+Hingene,3
+Kapelle-op-den-Bos,3
+Londerzeel,3
+Mol,3
+Oud-Turnhout,3
+Waasmunster,3
+Tervuren,3
+Heide (Kalmthout),3
+Baarle-Nassau,2
+Andel (N.B.),2
+Duivendrecht,2
+Nieuwer-Amstel / Buitenveldert,2
+Leek,2
+Schoonhoven,2
+Duivendrecht (Gem. Ouder-Amstel),2
+Den Dolder,2
+Voorburg,2
+Bergen,2
+Hillegersberg,2
+Buiksloterham,2
+De Rijp,2
+Zwolle,2
+Marken binnen,2
+Westbroek,2
+bij Uithoorn,2
+benoorden Purmerend,2
+Loosdrecht,2
+%vakstaal%,2
+Amstelveen (Gem. Nieuwer-Amstel),2
+Woerden,2
+Vlaardingen,2
+Maartensdijk,2
+Vreeland,2
+Doorwerth,2
+Spaarndam,2
+Zuilen,2
+Egmond aan den Hoef,2
+Bodegraven,2
+Zundert (N.B.),2
+Nieuw-Loosdrecht,2
+Noordwijk aan Zee,2
+Roosendaal,2
+IJmuiden-Oost,2
+Gouda,2
+Sneek,2
+Alphen aan den Rijn,2
+Zaan,2
+Halsteren,2
+Enkhuizen,2
+Leiderdorp,2
+Zandvoort-Bad,2
+%Zandvoort%,2
+?,2
+Gentbrugge,2
+Grembergen,2
+Oedelem,2
+Sint-Pieters-Lille,2
+Putte,2
+Rumbeke,2
+Borgloon,2
+Overhespen,2
+Ledeberg,2
+Koekelberg,2
+Beerst,2
+Machelen,2
+Hombeek,2
+Merksplas,2
+Noorderwijk,2
+Kalfort (Puurs),2
+Pulderbos,2
+Adinkerke,2
+Lubbeek,2
+Steendorp,2
+Sint-Andries (Brugge),2
+Watermaal,2
+Elsene,2
+Deinze,2
+Aartselaer,2
+Sint-Antonius,2
+Sint-Job-In-'t-Goor,2
+Webbekom,2
+Meerhout,2
+Wilsele,2
+Velm,2
+Hoegaarden,2
+Zaventem,2
+Sint-Antonius-Brecht,2
+Blankenberge,2
+Hasselt,2
+Massenhoven,2
+Zandhoven,2
+Aarschot,2
+Nieuwerkerken (bij Aalst),2
+Sint-Mariaburg,2
+Bonheiden,2
+Kortemark,2
+Hofstade,2
+Vladslo,2
+Herenthals,2
+Mariekerke,2
+Heverlee,2
+Luik,2
+Ixelles,2
+Strombeek,2
+De Panne,2
+Goorle (N.B.),1
+Andel,1
+Zeeland,1
+Oeffelt,1
+Huijbergen (N.B.),1
+Dieren,1
+Laren (Gem. Eemnes),1
+Huizen (N.H.),1
+Moergestel,1
+Noord-Holland,1
+Brunnepe bij Kampen,1
+Sint Pancras,1
+Eggelshoven,1
+Rijswijk,1
+Schure,1
+Andijk,1
+Voorschoten,1
+De Bilt,1
+N.W. Londen,1
+Zutphen,1
+Schoten bij Haarlem,1
+Schagen,1
+Schoten (N.H.),1
+Schoorl,1
+Halfweg - Zwanenburg,1
+Vijfhuizen (Gem. Haarlemmermeer),1
+Ilpendam,1
+Nigtevecht,1
+Renkum,1
+Meppel,1
+Winschoten,1
+bij Purmerend,1
+Mühlheim a/d Ruhr,1
+Halfweg (Gem. Haarlemmermeer),1
+Zwanenburg / Halfweg / Haarlem,1
+Dongen,1
+Abcoude-Proostdij,1
+Assendelft,1
+Enschede,1
+Blauwkapel,1
+Vreeswijk,1
+Putten (Gld.),1
+Steenbergen,1
+Egmond Binnen,1
+Groet (Schoorl),1
+Dortmund,1
+Schiedam,1
+Woensdrecht,1
+Zuilen (Utrecht),1
+Halfweg (N.H.),1
+Hoogerheide,1
+Broek in Waterland,1
+Velsen,1
+Slotermeer,1
+Rhenen,1
+Woudenberg,1
+Noordwijk binnen,1
+Zilverberg,1
+Edam,1
+Wormer,1
+Nieuwer-Amstel / Amsterdam-Zuid,1
+Roermond,1
+Kortenhoef,1
+"Ruhrort, Duitsland",1
+Krommenie,1
+Gestel (Eindhoven),1
+Naarden-Bussum,1
+Ossendrecht,1
+Harskamp,1
+Oldenbroek,1
+Ransdorp,1
+Bad Nauheim,1
+Tuinstad Slotermeer,1
+Den Bosch,1
+Nieuwer-Amstel / Amstelveen,1
+Middelpolder,1
+Semarang,1
+Vlieland,1
+Blerick bij Venlo,1
+Riel,1
+Wasschenaarscheslag bij Wassenaar,1
+bij Beverwijk,1
+Davos,1
+Saksen,1
+Hattem,1
+"Rijk, Haarlemmermeer",1
+Kanaal Almelo,1
+Heenvliet,1
+Barneveld,1
+Zwanenburg (Gem. Haarlemmermeer),1
+Hollandse Rading,1
+Barendrecht,1
+Heesch (N.B.),1
+Kampen,1
+Bilthoven,1
+Maarssen,1
+Ginneken,1
+Breda Prinsenhage,1
+Zunderdorp,1
+"Zwanenburg, Halfweg",1
+Langedijk,1
+Callantsoog,1
+Wijk aan Zee,1
+Hilversum (post Loosdrecht),1
+Oost@@@@@@,1
+Hellevoetsluis,1
+Oudenrijn,1
+Sloterdijk,1
+Dalfsen,1
+Nieuwersluis,1
+Velseroord,1
+Eindhoven,1
+Winterswijk,1
+%Sloten%,1
+Westerbork,1
+Nunspeet,1
+Laag Soeren,1
+Rijen,1
+Nieuwenhoorn,1
+Dusseldorf @att@,1
+Driebergen,1
+Wageningen,1
+Ermelo,1
+Lemmer,1
+Tiel,1
+Oud Nieuwendam,1
+Wernhout (Zundert),1
+Wateringen,1
+Ouderkerk aan de Amstel (Gem. Nieuwer-Amstel),1
+Oegstgeest,1
+@@@@,1
+voorm. Sloten,1
+Charlottenburg,1
+Nieuwer-Amstel / Post Buitenveldert,1
+"Moonee Ponds, Victoria - Autralië",1
+Breukelen,1
+Driehuis,1
+Zevenbergen,1
+West Kapelle,1
+%Hilversum%,1
+%Volkel (N.B)%,1
+%H'sum%,1
+Reet (Rumst),1
+Holsbeek,1
+"Locht, Koningshooikt",1
+Tongerlo,1
+Kraainem,1
+Hoevenen,1
+Oostende,1
+Namen,1
+Luchtbal Antwerpen,1
+Terhagen,1
+Putte (Heist-op-den-Berg),1
+Lembeek bij Halle,1
+Herselt,1
+Beigem,1
+Waasmont,1
+"Sint-Anna (Weert, Mechelen)",1
+Mariaburg-Ekeren,1
+Wenduine,1
+Gelrode,1
+Borgt,1
+deurne,1
+Antwerpen/ Luchtbal,1
+Evere,1
+Maleizen (Overijse),1
+Zuen,1
+Eigenbrakel,1
+Bomal,1
+Winskele,1
+Sint-Pieters-Woluwe,1
+Wemmel,1
+Wommersom,1
+Kemzeke,1
+Gelinden,1
+Heelen-Bosch,1
+Sint-Gillis (Brugge),1
+Goor (Heist-op-den-Berg),1
+Nieuwerkerken (Hasselt),1
+Lot,1
+Saint-Josse-ten-Noode,1
+Bosvoorde,1
+Wezemaal,1
+Nieuwpoort-Bad,1
+Sint-Amands,1
+Putte-Kapellen,1
+Nijvel,1
+Wilmarsdonk,1
+Lapscheure,1
+Sint-Gillis (Brussel),1
+Wintam (Bornem),1
+Zellik,1
+"Petegem, Deinze",1
+Sint-Lambrechts-Woluwe,1
+Ravels,1
+Eeklo,1
+Gorsem Schelfheide,1
+Halle-Booienhoven,1
+Kerkom,1
+Landen,1
+Neerlinter,1
+Oudergem,1
+Nieuwpoort,1
+Humbeek,1
+Uitkerke,1
+Mariakerke,1
+Pamel,1
+Beringen,1
+Grotenberge (Zottegem),1
+Massenhove,1
+Viersel (Zandhoven),1
+Liezele,1
+Rummen (Geetbets),1
+Neerhespen (Linter),1
+Heide,1
+Begijnendijk,1
+Brustem,1
+Sint-Kruis (Brugge),1
+Oedelem (Beernem),1
+Hazendonk,1
+Sint-joost-ten-Node,1
+Leke,1
+Sint-Gillis Brussel,1
+Hove (Oude God),1
+Mariekerke  (Sint-Amands),1
+Koekelare,1
+Overlaar-Hoegaarden,1
+Vorslaar,1
+Kortenbos (Sint-Truiden),1
+Beerse,1
+Sint-Michiels (Brugge),1
+Grimde-Tienen,1
+Averbode,1
+Zandvliet,1
+Watermaal-Bosvoorde,1
+Oosthoven-Turnhout,1
+Wichelen,1
+"Rossem, Wolvertem",1
+Lede,1
+Braine L'Alleud,1
+Herstal,1
+Rhode-Saint-Genèse,1
+Saint-Gilles,1
+Limelette (Brabant),1
+Corroy-le-Grand,1
+Boortmeerbeek,1
+Gorsem,1
+Gorsem Nieuwerkerke,1
+sint-Truiden,1
+Millegem (Ranst),1
+Mechelen.,1
+Buizingen,1
+Baasrode,1
+De Klinge,1
+Liedekerke,1
+Ninove,1
+Lembeek,1
+Lembeek (Halle),1
+Perk,1
+Laken (Brussel),1
+Wondelgem,1
+Sint-Joris-Winge,1
+Korbeek-Lo,1
+Profondeville,1
+Bovekerke,1
+Zedelgem,1
+Kortrijk,1
+Muizen,1
+Loenhout,1
+Hoogboom,1
+Hoogstraten,1
+Blaasveld,1
+'s-Gravenwezel,1
+'s Gravenwezel,1
+Berlaer,1
+Zillebeke,1
+Meise,1

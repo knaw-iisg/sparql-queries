@@ -1,0 +1,24 @@
+#+ summary: occupational-activity-for-given-person
+#+ description: This query allows you to search for people with a certain lastname performing some occupational activity in the previous ANDB dataset
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/andb/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/occupational-activity-for-given-person/4
+# druid-dataset: andb/andb
+# druid-version: 4
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2026-01-15T09:53:55.692Z
+# druid-story: andb/querying-andb
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+SELECT distinct ?person ?personid ?occupation WHERE {
+  ?personid rdfs:label ?person;
+            schema:familyName ?famName;
+  		  vocab:occupation/rdfs:label ?occupation.
+  FILTER(regex(?occupation, ?occActivity, 'i'))
+  FILTER(regex(?famName, ?lastName, 'i'))
+} LIMIT 10

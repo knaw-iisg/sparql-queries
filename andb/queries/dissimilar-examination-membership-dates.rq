@@ -1,0 +1,30 @@
+#+ summary: dissimilar-examination-membership-dates
+#+ description: This query checks if examination dates and membership dates for the same student are different. While examination dates and membership dates are often the same, this is not always the case.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/dissimilar-examination-membership-dates/3
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix sdo: <https://schema.org/>
+
+select distinct ?student ?name ?examinationDate ?membershipDate {
+  ?student schema:name ?name .
+  ?card rdf:type vocab:ApprenticeCard .
+  [ a vocab:Education;
+    ^vocab:education ?student;
+    vocab:duration/time:hasEnd/time:inXSDDate ?examinationDate ].
+  [ a org:Membership;
+    ^org:hasMembership ?student;
+    ^vocab:aboutMembership ?card;
+    org:memberDuring/time:hasBeginning/time:inXSDDate ?membershipDate ].
+  filter (?examinationDate != ?membershipDate)
+}

@@ -1,0 +1,23 @@
+#+ summary: occupational-activity-for-given-person-1
+#+ description: Search for people by family name to view their known occupation in the diamond industry
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/occupational-activity-for-given-person-1/3
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX schema: <https://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+SELECT distinct ?person ?personid ?occupation WHERE {
+  ?personid rdfs:label ?person;
+            schema:familyName ?famName;
+            org:hasMembership/org:organization/vocab:occupation/rdfs:label ?occupation
+  FILTER(regex(?famName, ?lastName, 'i'))
+} ORDER BY ?occupation ?person

@@ -1,0 +1,29 @@
+#+ summary: apprentices-1904
+#+ description: Apprentices starting their training as brilliant polisher in 1904. You can change the profession and year to view other results.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/apprentices-1904/11
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 11
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2026-01-14T12:01:12.355Z
+# druid-story: andb/querying-andb-1
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX schema: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix sdo: <https://schema.org/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix id: <https://iisg.amsterdam/id/adb-andb/>
+
+select distinct ?student ?name ?education ?startdate {
+  ?student schema:name ?name;
+           vocab:education/vocab:occupation/rdfs:label ?education.
+  filter regex(?education, ?input)
+  ?student vocab:education/vocab:duration/time:hasBeginning/time:inXSDDate ?startdate .
+  filter regex(?startdate, ?year) 
+}

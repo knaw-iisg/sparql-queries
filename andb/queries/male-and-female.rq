@@ -1,0 +1,21 @@
+#+ summary: male-and-female
+#+ description: Division between men and women in the diamond industry, based on what we know from their cards
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/male-and-female/7
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 7
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX schema: <https://schema.org/>
+prefix andb: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?sex (count(distinct ?person) as ?persons)
+WHERE {
+  ?person rdf:type schema:Person;
+  	      schema:gender ?sex.
+}

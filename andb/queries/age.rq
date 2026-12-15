@@ -1,0 +1,32 @@
+#+ summary: age
+#+ description: The age at which students finish their apprenticeship.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/age/9
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 9
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+prefix andb: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix sdo: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+
+select ?age (count(distinct ?person) as ?count)
+where
+{
+  ?person
+     sdo:birthDate ?birthDate;
+     andb:education/andb:duration/time:hasEnd/time:inXSDDate ?endDate .
+     bind(replace(str($birthDate),"(\\d{4})-\\d*-\\d*", "$1") as ?birthyear)
+     bind(replace(str($endDate),"(\\d{4})-\\d*-\\d*", "$1") as ?examyear)
+     filter regex(?birthyear, "^\\d{4}")
+     filter regex(?examyear, "^\\d{4}")
+     filter regex(?examyear, "[^0]{4}")
+     bind((xsd:integer(?examyear))-(xsd:integer(?birthyear)) as ?int_age)
+     bind((str(?int_age)) as ?age)
+  
+}
+order by desc (?age)

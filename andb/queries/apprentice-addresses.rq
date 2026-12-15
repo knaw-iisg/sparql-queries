@@ -1,0 +1,75 @@
+#+ summary: apprentice-addresses
+#+ description: This query shows the location of the Ed. van Dam diamond workshop combined with the (first) adresses of the apprentices that had their training at this workshop. It is possible to change the name of the workshop, but only an exact match will produce results.  * red: the workshop * orange: male apprentices * green: female apprentices  The markers are clickable and contain a link to the linked data about the apprentice.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/apprentice-addresses/20
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 20
+# druid-access: public
+# druid-visualisation: geo
+# druid-updated: 2026-12-13T16:44:29.883Z
+# druid-story: andb/querying-andb-1
+PREFIX org: <http://www.w3.org/ns/org#>
+prefix geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX hg: <http://rdf.histograph.io/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix schema: <https://schema.org/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix time: <http://www.w3.org/2006/time#>
+
+select distinct ?shape ?shapeLabel ?shapeColor
+{
+ {
+  {
+    select ?wkt ?shapeLabel ("red" as ?shapeColor) {
+      ?workshop a vocab:Workshop;
+        schema:name ?factoryLabel;
+        schema:address/owl:sameAs/geo:hasGeometry/geo:asWKT ?wkt .
+      bind(strdt(concat('<h4><a href="',str(?workshop),'" target="_blank">',?factoryLabel,'</a></h4>'),rdf:HTML) as ?shapeLabel)
+    }
+  } union
+  {
+    select ?wkt ?shapeLabel ("red" as ?shapeColor) {
+      ?workshop a vocab:Workshop;
+        schema:alternateName ?factoryLabel;
+        schema:address/owl:sameAs/geo:hasGeometry/geo:asWKT ?wkt .
+      bind(strdt(concat('<h4><a href="',str(?workshop),'" target="_blank">',?factoryLabel,'</a></h4>'),rdf:HTML) as ?shapeLabel)
+    }
+  }
+  union
+  {
+    select ?wkt ?shapeLabel ("red" as ?shapeColor) {
+      ?workshop a vocab:Workshop;
+        vocab:owner ?factoryLabel;
+        schema:address/owl:sameAs/geo:hasGeometry/geo:asWKT ?wkt .
+      bind(strdt(concat('<h4><a href="',str(?workshop),'" target="_blank">',?factoryLabel,'</a></h4>'),rdf:HTML) as ?shapeLabel)
+    }
+  }
+ union
+{
+select ?wkt ?shapeLabel ?shapeColor {
+  ?student foaf:isPrimayTopicOf ?card ;
+           schema:name ?name.
+  OPTIONAL {?student schema:gender ?gender}
+      bind(if(!bound(?gender),'black',if(?gender=<https://schema.org/Female>,'green',
+          if(?gender=<https://schema.org/Male>,'orange','black'))) as ?shapeColor)
+  ?card 
+    rdf:type vocab:ApprenticeCard ;
+    vocab:aboutEducation/vocab:internship/org:organization/schema:name ?factory ;
+    vocab:aboutResidency/schema:address/rdfs:label ?residency ;
+    vocab:aboutResidency/schema:address/owl:sameAs/geo:hasGeometry/geo:asWKT ?wkt .
+  FILTER(regex(?factory, ?factoryLabel, 'i'))
+  FILTER NOT EXISTS { ?student foaf:isPrimayTopicOf/vocab:aboutResidency/vocab:duration/time:after ?duration . }
+      bind(strdt(concat('<h4><a href="',str(?student),'" target="_blank">',?name,'</a></h4><p>',?residency,'</p>'),rdf:HTML) as ?shapeLabel)
+}
+  }
+ }
+ # the coordinates are stored as plain strings; the map needs them typed as WKT
+ bind(strdt(str(?wkt), geo:wktLiteral) as ?shape)
+}

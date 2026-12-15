@@ -1,0 +1,35 @@
+#+ summary: Name-search
+#+ description: Simple search query set up to search for persons by (part of) their name and get an overview of all cards matching to their id's
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/Name-search/9
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 9
+# druid-access: public
+# druid-visualisation: gallery
+# druid-updated: 2026-01-14T12:03:21.867Z
+# druid-story: andb/querying-andb-1
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX schema: <https://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+
+SELECT distinct *
+
+WHERE 
+{
+ ?personId schema:name ?fullName;
+           foaf:isPrimayTopicOf ?card.
+ ?card rdf:type ?type;
+       rdfs:label ?label.
+  VALUES ?type { vocab:AdbCard vocab:AndbCard }
+  OPTIONAL { ?card schema:image/schema:thumbnail/schema:contentUrl ?widgetImage}
+  OPTIONAL { ?card schema:image/schema:contentUrl ?widgetImage}
+  FILTER (LANG(?label) = "en")
+  FILTER(regex(?fullName, ?name, 'i'))  
+  bind('''<p>View <a href="{{card}}" target="_blank">{{label}}</a></p>'''^^rdf:HTML as ?widgetImageCaption)
+}

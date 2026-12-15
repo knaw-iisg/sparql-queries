@@ -1,0 +1,76 @@
+#+ summary: parents-1
+#+ description: Apprentices in the diamond industry who's father or mother was also a diamond worker, possibly with the same specialisation
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/parents-1/11
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 11
+# druid-access: public
+# druid-visualisation: Charts
+# druid-updated: 2026-01-27T12:03:31.450Z
+# druid-story: andb/querying-andb-1
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix sdo: <https://schema.org/>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+prefix id: <https://iisg.amsterdam/id/adb-andb/>
+
+select ?match  ?n
+{
+  {
+   select ?match (count(distinct ?studentParSame) as ?n) 
+    {
+  ?studentParSame foaf:isPrimayTopicOf ?card;
+           schema:parent ?par;
+           org:hasMembership/org:organization/dct:identifier ?section.
+      ?par org:hasMembership ?mmb;
+           org:hasMembership/org:organization/dct:identifier ?parsection.
+      FILTER (?section = ?parsection )
+  ?card a vocab:ApprenticeCard.
+      bind("Parent in the diamond industry with same occupation" as ?match)
+    }GROUP BY ?match
+  }
+  union 
+  {
+   select ?match (count(distinct ?studentParNotSame) as ?n) 
+    {
+  ?studentParNotSame foaf:isPrimayTopicOf ?card;
+           schema:parent ?par.
+           OPTIONAL { ?studentParNotSame   org:hasMembership/org:organization/dct:identifier ?section}
+      ?par org:hasMembership ?mmb.
+          OPTIONAL { ?par   org:hasMembership/org:organization/dct:identifier ?parsection}
+      FILTER (?section != ?parsection)
+  ?card a vocab:ApprenticeCard.
+      bind("Parent in the diamond industry with different occupation" as ?match)
+    }GROUP BY ?match
+  }
+  
+  union 
+    {
+    select ?match (count(distinct ?studentParNoMmb) as ?n) 
+     { 
+?studentParNoMmb foaf:isPrimayTopicOf ?card;
+           schema:parent ?par.
+        FILTER NOT EXISTS { ?par org:hasMembership ?mmb }
+  ?card a vocab:ApprenticeCard.
+      bind("Parent not in the diamond industry" as ?match)
+      }GROUP BY ?match
+}
+union 
+    {
+    select ?match (count(distinct ?studentNopar) as ?n) 
+     { 
+?studentNopar foaf:isPrimayTopicOf ?card.
+FILTER NOT EXISTS { ?studentNopar schema:parent ?par }
+  ?card a vocab:ApprenticeCard.      
+        bind("No parent is known" as ?match)
+      }GROUP BY ?match
+}
+  
+  }

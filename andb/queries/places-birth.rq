@@ -1,0 +1,19 @@
+#+ summary: places-birth
+#+ description: Fifty most common places of birth.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:Posthumus
+# druid-url: https://druid.datalegend.net/Posthumus/-/queries/places-birth/14
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 14
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-12-13T15:58:27.605Z
+# druid-story: Posthumus/sparqling-diamonds
+PREFIX schema: <https://schema.org/>
+
+SELECT ?Birthplace (COUNT(?ID) AS ?Frequency) WHERE {
+  ?ID schema:birthPlace ?Birthplace .
+} GROUP BY ?Birthplace
+ORDER BY DESC(?Frequency)
+LIMIT 50

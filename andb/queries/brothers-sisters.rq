@@ -1,0 +1,32 @@
+#+ summary: brothers-sisters
+#+ description: Students with brothers and sisters that were also diamond workers
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/brothers-sisters/4
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 4
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2026-01-14T12:02:06.419Z
+# druid-story: andb/querying-andb-1
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix sdo: <https://schema.org/>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+prefix id: <https://iisg.amsterdam/id/adb-andb/>
+
+select distinct ?student ?name ?sibling ?siblingName {
+  ?student schema:name ?name ;
+           vocab:membershipBrother|vocab:membershipSister ?cardId.
+  filter regex(?name, ?input, "i")
+  ?cardId ^vocab:cardId ?siblingCard.
+  ?siblingCard rdf:type vocab:ApprenticeCard;
+           foaf:primaryTopic ?sibling.
+  ?sibling schema:name ?siblingName.
+}

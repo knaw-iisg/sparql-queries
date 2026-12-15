@@ -1,0 +1,25 @@
+#+ summary: Query-2
+#+ description: Query-2
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:BotterK
+# druid-url: https://druid.datalegend.net/BotterK/-/queries/Query-2/2
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 2
+# druid-access: public
+# druid-visualisation: Charts
+# druid-updated: 2024-06-21T08:37:59.350Z
+# druid-story: BotterK/What-can-we-learn-from-gender-division-i
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+PREFIX schema: <https://schema.org/>
+PREFIX org: <http://www.w3.org/ns/org#>
+
+SELECT ?Occupation (COUNT(distinct ?M) as ?Males) (COUNT(distinct ?F) as ?Females)
+WHERE {
+  ?M org:hasMembership/org:organization/vocab:occupation/rdfs:label ?Occupation;
+     schema:gender schema:Male.
+  ?F org:hasMembership/org:organization/vocab:occupation/rdfs:label?Occupation;
+     schema:gender schema:Female.
+}

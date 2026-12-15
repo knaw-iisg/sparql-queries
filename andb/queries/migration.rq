@@ -1,0 +1,25 @@
+#+ summary: migration
+#+ description: Overview of all persons for whom any migration is registered.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:Posthumus
+# druid-url: https://druid.datalegend.net/Posthumus/-/queries/migration/10
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 10
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2026-12-13T15:58:27.831Z
+# druid-story: Posthumus/sparqling-diamonds
+PREFIX schema: <https://schema.org/>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+PREFIX sdo: <https://schema.org/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT DISTINCT ?ID ?Name ?Migration ?Start_date ?End_date {
+  ?ID schema:name ?Name;
+           vocab:migration/sdo:location ?Migration.
+  
+  ?ID vocab:migration/vocab:duration/time:hasBeginning/time:inXSDDate ?Start_date.
+  ?ID vocab:migration/vocab:duration/time:hasEnd/time:inXSDDate ?End_date.
+}

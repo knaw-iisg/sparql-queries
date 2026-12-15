@@ -1,0 +1,27 @@
+#+ summary: conflicting-occupations
+#+ description: Query that looks for diamond workers trained for a profession that is different from their later occupation as ANDB member
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:andb
+# druid-url: https://druid.datalegend.net/andb/-/queries/conflicting-occupations/3
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: table
+# druid-updated: 2022-09-25T01:00:04.016Z
+PREFIX schema: <https://schema.org/>
+prefix time: <http://www.w3.org/2006/time#>
+prefix vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+prefix org: <http://www.w3.org/ns/org#>
+prefix sdo: <https://schema.org/>
+
+select distinct ?student ?name ?education ?profession {
+  ?student schema:name ?name .
+  [ a vocab:Education;
+    ^vocab:education ?student;
+    vocab:occupation ?education ].
+  [ a org:Membership;
+    ^org:hasMembership ?student;
+    org:organization/vocab:occupation ?profession ].
+  filter (?education != ?profession)
+}

@@ -1,0 +1,29 @@
+#+ summary: Unrest-before-WWII-1933-1940
+#+ description: Unrest-before-WWII-1933-1940
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/andb/sparql
+#+ tags:
+#+   - druid:Janssen
+# druid-url: https://druid.datalegend.net/Janssen/-/queries/Unrest-before-WWII-1933-1940/3
+# druid-dataset: andb/andb
+# druid-version: 3
+# druid-access: public
+# druid-visualisation: Charts
+# druid-updated: 2026-01-27T12:27:16.197Z
+# druid-story: Janssen/Where-did-Amsterdams-diamond-workers-com
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+PREFIX schema: <http://schema.org/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?place (COUNT(?sub) as ?N) WHERE {
+  ?sub schema:birthDate ?birthDate ;
+     vocab:birthPlace/geo:sfWithin/rdfs:label ?place ;
+    vocab:membership/time:isXSDDate ?registrationYear;
+ 	FILTER(YEAR(?registrationYear) >= 1940 && YEAR(?registrationYear) < 1946)
+} 
+GROUP BY ?place
+ORDER BY DESC(?N)
+LIMIT 10000

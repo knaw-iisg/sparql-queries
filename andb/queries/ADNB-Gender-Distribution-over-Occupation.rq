@@ -1,0 +1,25 @@
+#+ summary: ADNB-Gender-Distribution-over-Occupation
+#+ description: Work in Progress - Query for finding the distibution of gender over occupation.
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/ANDB-ADB-all/sparql
+#+ tags:
+#+   - druid:MutsaersB
+# druid-url: https://druid.datalegend.net/MutsaersB/-/queries/ADNB-Gender-Distribution-over-Occupation/4
+# druid-dataset: andb/ANDB-ADB-all
+# druid-version: 4
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-01-15T10:08:16.254Z
+# druid-story: Posthumus/What-can-we-learn-from-the-ANDB-database
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+PREFIX schema: <https://schema.org/>
+PREFIX org: <http://www.w3.org/ns/org#>
+
+SELECT ?Occupation (COUNT(distinct ?M) as ?Males) (COUNT(distinct ?F) as ?Females)
+WHERE {
+  ?M org:hasMembership/org:organization/vocab:occupation/rdfs:label ?Occupation;
+     schema:gender schema:Male.
+  ?F org:hasMembership/org:organization/vocab:occupation/rdfs:label?Occupation;
+     schema:gender schema:Female.
+}

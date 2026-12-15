@@ -1,0 +1,76 @@
+#+ summary: over-the-years-line
+#+ description: over-the-years-line
+#+ endpoint: https://api.druid.datalegend.net/datasets/andb/andb/sparql
+#+ tags:
+#+   - druid:Janssen
+# druid-url: https://druid.datalegend.net/Janssen/-/queries/over-the-years-line/2
+# druid-dataset: andb/andb
+# druid-version: 2
+# druid-access: public
+# druid-visualisation: gchart
+# druid-updated: 2026-01-15T10:06:05.189Z
+# druid-story: Janssen/Where-did-Amsterdams-diamond-workers-com
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX vocab: <https://iisg.amsterdam/vocab/adb-andb/>
+PREFIX schema: <http://schema.org/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?year (COUNT (?place_NL) as ?NL) (COUNT (?place_BE) AS ?BE) (COUNT (?place_PL) AS ?PL) (COUNT (?place_DL) AS ?DL)
+
+
+
+WHERE {
+ 
+  { 
+    ?ID schema:birthDate ?birthDate ;
+     vocab:birthPlace/geo:sfWithin/rdfs:label ?place_BE ;
+    vocab:membership/time:isXSDDate ?registrationYear.
+  
+ 	FILTER(YEAR(?registrationYear) >= 1933 && YEAR(?registrationYear) < 1946)
+  BIND(xsd:integer(SUBSTR(STR(?registrationYear), 1, 4)) AS ?year) 
+  VALUES ?place_BE {"België"}
+  }
+  
+  UNION
+   { 
+    ?ID schema:birthDate ?birthDate ;
+     vocab:birthPlace/geo:sfWithin/rdfs:label ?place_NL ;
+    vocab:membership/time:isXSDDate ?registrationYear.
+  
+ 	FILTER(YEAR(?registrationYear) >= 1933 && YEAR(?registrationYear) < 1946)
+  BIND(xsd:integer(SUBSTR(STR(?registrationYear), 1, 4)) AS ?year) 
+  VALUES ?place_NL {"Nederland" "Nedeland"}
+  }
+  
+  UNION
+   { 
+    ?ID schema:birthDate ?birthDate ;
+     vocab:birthPlace/geo:sfWithin/rdfs:label ?place_PL ;
+    vocab:membership/time:isXSDDate ?registrationYear.
+  
+ 	FILTER(YEAR(?registrationYear) >= 1933 && YEAR(?registrationYear) < 1946)
+  BIND(xsd:integer(SUBSTR(STR(?registrationYear), 1, 4)) AS ?year) 
+  VALUES ?place_PL {"Polen" "Polen (nu Oekraine)" }
+  }
+  
+  UNION
+     { 
+    ?ID schema:birthDate ?birthDate ;
+     vocab:birthPlace/geo:sfWithin/rdfs:label ?place_DL ;
+    vocab:membership/time:isXSDDate ?registrationYear.
+  
+    FILTER(YEAR(?registrationYear) >= 1933 && YEAR(?registrationYear) < 1946)
+  BIND(xsd:integer(SUBSTR(STR(?registrationYear), 1, 4)) AS ?year) 
+  VALUES ?place_DL {"Duitsland"}
+  }
+  
+  
+  
+} GROUP BY ?year
+ORDER BY ASC(?year)
